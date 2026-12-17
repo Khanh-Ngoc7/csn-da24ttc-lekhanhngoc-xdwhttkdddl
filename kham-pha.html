@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khám phá - Vĩnh Long Travel</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS riêng -->
+    <link rel="stylesheet" href="css/kham-pha.css">
+</head>
+
+<body>
+
+<!-- ================= MENU ================= -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <i class="fa-solid fa-leaf"></i> VĨNH LONG TRAVEL
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                <li class="nav-item"><a class="nav-link" href="tim-kiem.html">Tìm kiếm</a></li>
+                <li class="nav-item"><a class="nav-link active" href="kham-pha.html">Khám phá</a></li>
+                <li class="nav-item"><a class="nav-link" href="ban-do.html">Bản đồ</a></li>
+                <li class="nav-item"><a class="nav-link" href="blog-du-lich.html">Blog du lịch</a></li>
+                <li class="nav-item"><a class="nav-link" href="gioi-thieu.html">Giới thiệu</a></li>
+                <li class="nav-item"><a class="nav-link" href="dang-nhap.html"><i class="fa-regular fa-user"></i> Tài khoản</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="dang-nhap.html" class="btn btn-main">Đăng nhập</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= BANNER ================= -->
+<section class="explore-hero">
+    <div class="hero-content">
+        <span>VĨNH LONG TRAVEL</span>
+        <h1>Khám phá địa điểm du lịch Vĩnh Long</h1>
+        <p>Tìm kiếm những điểm đến thú vị và trải nghiệm vẻ đẹp miền Tây</p>
+    </div>
+</section>
+
+<!-- ================= NỘI DUNG KHÁM PHÁ ================= -->
+<section class="explore-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Khám phá những điểm đến nổi bật</h2>
+            <p>Cùng khám phá thiên nhiên, văn hóa và con người Vĩnh Long</p>
+        </div>
+
+        <!-- TÌM KIẾM -->
+        <div class="search-area">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput"
+                   placeholder="Nhập tên địa điểm bạn muốn tìm...">
+        </div>
+
+        <!-- BỘ LỌC -->
+        <div class="filter-area">
+            <button class="filter-btn active" data-category="all">Tất cả</button>
+            <button class="filter-btn" data-category="tam-linh">Tâm linh</button>
+            <button class="filter-btn" data-category="sinh-thai">Sinh thái</button>
+            <button class="filter-btn" data-category="van-hoa">Văn hóa - Lịch sử</button>
+            <button class="filter-btn" data-category="lang-nghe">Làng nghề</button>
+        </div>
+
+        <!-- DANH SÁCH ĐỊA ĐIỂM -->
+        <div class="destination-grid" id="destinationList">
+
+<!-- ĐỊA ĐIỂM CHÙA ÂNG -->
+<div class="destination-item" data-category="tam-linh van-hoa">
+
+    <div class="destination-card">
+
+        <img src="Images/chua-ang.jpg" alt="Chùa Âng">
+
+        <div class="destination-content">
+
+            <span class="category">Tâm linh</span>
+
+            <h3>Chùa Âng</h3>
+
+            <p>
+                Chiêm ngưỡng kiến trúc Khmer độc đáo
+                và không gian thanh tịnh.
+            </p>
+
+                  <a href="chua-ang.html" class="detail-btn">
+                    Xem chi tiết
+                </a>
+
+        </div>
+
+    </div>
+
+</div>
+            <!-- CỒN PHỤNG -->
+            <div class="destination-item" data-category="sinh-thai van-hoa">
+                <div class="destination-card">
+                    <img src="Images/Con_Phung.jpg" alt="Cồn Phụng">
+
+                    <div class="destination-content">
+                        <span class="category-tag">Sinh thái</span>
+                        <h3>Khu du lịch Cồn Phụng</h3>
+
+                        <p class="location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Khu vực Cồn Phụng, Vĩnh Long
+                        </p>
+
+                        <p>
+                            Trải nghiệm du lịch sông nước, tham quan
+                            vườn cây ăn trái và tìm hiểu văn hóa miền Tây.
+                        </p>
+
+                        <a href="con-phung.html" class="detail-btn">
+                            Xem chi tiết <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AO BÀ OM -->
+            <div class="destination-item" data-category="sinh-thai van-hoa">
+                <div class="destination-card">
+                    <img src="Images/phong-canh-ao-ba-om.jpg" alt="Ao Bà Om">
+
+                    <div class="destination-content">
+                        <span class="category-tag">Thiên nhiên - Văn hóa</span>
+                        <h3>Ao Bà Om</h3>
+
+                        <p class="location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Trà Vinh, Vĩnh Long
+                        </p>
+
+                        <p>
+                            Địa điểm nổi bật với mặt hồ rộng, hàng cây cổ thụ
+                            và không gian thiên nhiên yên bình.
+                        </p>
+
+                        <a href="ao-ba-om.html" class="detail-btn">
+                            Xem chi tiết <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LÒ GẠCH MANG THÍT -->
+            <div class="destination-item" data-category="van-hoa lang-nghe">
+                <div class="destination-card">
+                    <img src="Images/du-lich-mang-thit.jpg" alt="Lò gạch Mang Thít">
+
+                    <div class="destination-content">
+                        <span class="category-tag">Làng nghề - Văn hóa</span>
+                        <h3>Lò gạch Mang Thít</h3>
+
+                        <p class="location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Mang Thít, Vĩnh Long
+                        </p>
+
+                        <p>
+                            Khám phá những lò gạch truyền thống với màu sắc
+                            đặc trưng và dấu ấn làng nghề lâu đời.
+                        </p>
+
+                        <a href="lo-gach-mang-thit.html" class="detail-btn">
+                            Xem chi tiết <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CÙ LAO AN BÌNH -->
+            <div class="destination-item" data-category="sinh-thai">
+                <div class="destination-card">
+                    <img src="Images/kham-pha-cu-lao-an-binh.jpg" alt="Cù lao An Bình">
+
+                    <div class="destination-content">
+                        <span class="category-tag">Du lịch sinh thái</span>
+                        <h3>Cù lao An Bình</h3>
+
+                        <p class="location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Long Hồ, Vĩnh Long
+                        </p>
+
+                        <p>
+                            Trải nghiệm miệt vườn, tham quan vườn trái cây
+                            và khám phá cuộc sống người dân miền sông nước.
+                        </p>
+
+                        <a href="cu-lao-an-binh.html" class="detail-btn">
+                            Xem chi tiết <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NHÀ CỔ CAI CƯỜNG -->
+            <div class="destination-item" data-category="van-hoa">
+                <div class="destination-card">
+                    <img src="Images/nha-co-cai-cuong.jpeg" alt="Nhà cổ Cai Cường">
+
+                    <div class="destination-content">
+                        <span class="category-tag">Văn hóa - Lịch sử</span>
+                        <h3>Nhà cổ Cai Cường</h3>
+
+                        <p class="location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Cù lao An Bình, Vĩnh Long
+                        </p>
+
+                        <p>
+                            Ngôi nhà cổ mang kiến trúc giao thoa Đông - Tây,
+                            lưu giữ nhiều giá trị văn hóa truyền thống.
+                        </p>
+
+                        <a href="nha-co-cai-cuong.html" class="detail-btn">
+                            Xem chi tiết <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+                <!-- VĂN THÁNH MIẾU -->
+                <div class="destination-item" data-category="van-hoa">
+
+                    <div class="destination-card">
+
+                        <img src="Images/van-thanh-mieu.jpg"
+                            alt="Văn Thánh Miếu Vĩnh Long">
+
+                        <div class="destination-content">
+
+                            <span class="category-tag">
+                                Văn hóa - Lịch sử
+                            </span>
+
+                            <h3>Văn Thánh Miếu Vĩnh Long</h3>
+
+                            <p class="location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Phường Phước Hậu, Vĩnh Long
+                            </p>
+
+                            <p>
+                                Khám phá công trình kiến trúc cổ kính, tìm hiểu
+                                lịch sử và truyền thống hiếu học, tôn sư trọng đạo
+                                của vùng đất Vĩnh Long.
+                            </p>
+
+                            <a href="van-thanh-mieu.html" class="detail-btn">
+                                Xem chi tiết
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            <!-- KHU LƯU NIỆM NGUYỄN ĐÌNH CHIỂU -->
+            <div class="destination-item" data-category="van-hoa">
+
+                <div class="destination-card">
+                    <img src="Images/khu-di-tich-Nguyen-Dinh-Chieu.jpg"
+                        alt="Khu lưu niệm Nguyễn Đình Chiểu">
+
+                    <div class="destination-content">
+                        <span class="category-tag">Văn hóa - Lịch sử</span>
+
+                        <h3>Khu lưu niệm Nguyễn Đình Chiểu</h3>
+
+                        <p class="location">
+                            📍 Xã Ba Tri, tỉnh Vĩnh Long
+                        </p>
+
+                        <p>
+                            Tìm hiểu cuộc đời, sự nghiệp và những giá trị
+                            văn học, yêu nước của nhà thơ Nguyễn Đình Chiểu.
+                        </p>
+
+                        <a href="khu-luu-niem-nguyen-dinh-chieu.html"
+                        class="detail-btn">
+                            Xem chi tiết
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+      
+<!-- BIỂN BA ĐỘNG -->
+<div class="destination-item" data-category="sinh-thai">
+
+    <div class="destination-card">
+        <img src="Images/bien-ba-dong.jpg"
+            alt="Biển Ba Động">
+
+        <div class="destination-content">
+            <span class="category-tag">Du lịch biển</span>
+
+            <h3>Biển Ba Động</h3>
+
+            <p class="location">
+                📍 Phường Trường Long Hòa, tỉnh Vĩnh Long (Trà Vinh cũ)
+            </p>
+
+            <p>
+                Khám phá vẻ đẹp bình dị của biển Ba Động với
+                bãi cát trải dài, hàng phi lao xanh mát và
+                không gian biển thoáng đãng. Du khách có thể
+                dạo biển, ngắm bình minh và thưởng thức
+                hải sản đặc trưng của vùng ven biển.
+            </p>
+
+            <a href="bien-ba-dong.html"
+                class="detail-btn">
+                Xem chi tiết
+            </a>
+        </div>
+    </div>
+
+</div>
+
+
+        <!-- KHÔNG CÓ KẾT QUẢ -->
+        <div id="noResult">
+            Không tìm thấy địa điểm phù hợp!
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="container">
+        <h3><i class="fa-solid fa-leaf"></i> VĨNH LONG TRAVEL</h3>
+        <p>Đồng hành cùng bạn khám phá vẻ đẹp thiên nhiên, văn hóa và con người Vĩnh Long.</p>
+        <p>© 2026 Vĩnh Long Travel. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+    const searchInput = document.getElementById("searchInput");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const destinationItems = document.querySelectorAll(".destination-item");
+    const noResult = document.getElementById("noResult");
+
+    let selectedCategory = "all";
+
+    function filterDestinations() {
+        const keyword = searchInput.value.trim().toLowerCase();
+        let count = 0;
+
+        destinationItems.forEach(item => {
+            const name = item.querySelector("h3").textContent.toLowerCase();
+            const description = item.querySelector(".destination-content").textContent.toLowerCase();
+            const categories = item.dataset.category.split(" ");
+
+            const matchesKeyword = name.includes(keyword) || description.includes(keyword);
+            const matchesCategory = selectedCategory === "all" || categories.includes(selectedCategory);
+
+            if (matchesKeyword && matchesCategory) {
+                item.style.display = "block";
+                count++;
+            } else {
+                item.style.display = "none";
+            }
+        });
+
+        noResult.style.display = count === 0 ? "block" : "none";
+    }
+
+    searchInput.addEventListener("input", filterDestinations);
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", function() {
+            filterButtons.forEach(btn => btn.classList.remove("active"));
+            this.classList.add("active");
+
+            selectedCategory = this.dataset.category;
+            filterDestinations();
+        });
+    });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

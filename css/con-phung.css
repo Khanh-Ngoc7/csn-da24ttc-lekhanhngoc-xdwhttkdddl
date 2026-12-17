@@ -1,0 +1,137 @@
+
+/* =====================================
+   BÀI GIỚI THIỆU VĂN HÓA ĐẠO DỪA
+===================================== */
+
+.dao-dua-preview {
+    width: 100%;
+    padding: 45px 20px 60px;
+    background: #f4f8f5;
+}
+
+.dao-dua-preview .container {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.dao-dua-preview-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.dao-dua-preview-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Hình ảnh */
+
+.dao-dua-preview-image {
+    flex: 0 0 45%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.dao-dua-preview-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.dao-dua-preview-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Nội dung */
+
+.dao-dua-preview-content {
+    flex: 1;
+    padding: 5px 0;
+}
+
+.preview-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #168348;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.dao-dua-preview-content h2 {
+    margin: 0 0 16px;
+    color: #263b32;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.dao-dua-preview-content p {
+    margin: 0 0 15px;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Nút xem chi tiết */
+
+.btn-dao-dua {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 5px;
+    padding: 11px 22px;
+    color: #ffffff;
+    background: #168348;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-dao-dua:hover {
+    color: #ffffff;
+    background: #105b34;
+    transform: translateY(-2px);
+}
+
+/* Điện thoại */
+
+@media (max-width: 768px) {
+    .dao-dua-preview {
+        padding: 25px 15px 40px;
+    }
+
+    .dao-dua-preview-card {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .dao-dua-preview-image {
+        flex: none;
+        width: 100%;
+        height: 240px;
+    }
+
+    .dao-dua-preview-content h2 {
+        font-size: 23px;
+    }
+
+    .dao-dua-preview-content p {
+        font-size: 14px;
+        text-align: left;
+    }
+}

@@ -1,0 +1,549 @@
+
+/* =========================================
+   1. THIẾT LẬP CHUNG
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f8f5;
+    color: #34443a;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.article-header {
+    width: 100%;
+    height: 75px;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.article-nav {
+    max-width: 1180px;
+    height: 100%;
+    margin: auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.article-nav .logo {
+    color: #176b3a;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.article-nav .logo i {
+    color: #26965b;
+    margin-right: 8px;
+}
+
+.back-home {
+    color: #176b3a;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: #e49a32;
+}
+
+.back-home i {
+    margin-right: 6px;
+}
+
+/* =========================================
+   3. BANNER BÀI VIẾT
+========================================= */
+
+.article-banner {
+    width: 100%;
+    min-height: 390px;
+
+    background:
+        linear-gradient(
+            rgba(9, 45, 27, 0.65),
+            rgba(9, 45, 27, 0.70)
+        ),
+        url("../Images/khu-di-tich-dao-dua.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner-content {
+    max-width: 850px;
+    color: #ffffff;
+}
+
+.banner-content span {
+    display: inline-block;
+    padding: 7px 18px;
+    margin-bottom: 20px;
+
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.banner-content h1 {
+    font-size: 43px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.banner-content p {
+    font-size: 18px;
+    color: #e8f4eb;
+}
+
+/* =========================================
+   4. KHUNG NỘI DUNG CHÍNH
+========================================= */
+
+.article-container {
+    max-width: 1000px;
+    margin: -35px auto 60px;
+    padding: 40px 55px;
+
+    position: relative;
+    z-index: 2;
+
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+}
+
+/* =========================================
+   5. THÔNG TIN BÀI VIẾT
+========================================= */
+
+.article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+
+    border-bottom: 1px solid #e8eee9;
+}
+
+.article-meta span {
+    color: #718077;
+    font-size: 13px;
+}
+
+.article-meta i {
+    color: #19834a;
+    margin-right: 6px;
+}
+
+/* =========================================
+   6. TIÊU ĐỀ VÀ GIỚI THIỆU
+========================================= */
+
+.article-title {
+    color: #174b32;
+    font-size: 32px;
+    line-height: 1.4;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.article-intro {
+    padding: 20px 24px;
+    margin-bottom: 30px;
+
+    color: #496052;
+    background: #eff7f0;
+
+    border-left: 5px solid #21864d;
+    border-radius: 5px;
+
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   7. ẢNH ĐẠI DIỆN BÀI VIẾT
+========================================= */
+
+.article-main-image {
+    width: 100%;
+    height: 430px;
+    display: block;
+
+    object-fit: cover;
+    border-radius: 12px;
+
+    margin: 25px 0 40px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* =========================================
+   8. NỘI DUNG CHI TIẾT
+========================================= */
+
+.article-content {
+    color: #46544b;
+    font-size: 16px;
+    line-height: 1.95;
+}
+
+.article-content h2 {
+    position: relative;
+
+    color: #176b3a;
+    font-size: 24px;
+    line-height: 1.45;
+
+    margin-top: 42px;
+    margin-bottom: 18px;
+    padding-left: 17px;
+}
+
+.article-content h2::before {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    top: 5px;
+    bottom: 5px;
+
+    width: 5px;
+    background: #249657;
+    border-radius: 5px;
+}
+
+.article-content p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.article-content strong {
+    color: #176b3a;
+}
+
+/* Ảnh minh họa trong bài */
+
+.article-sub-image {
+    display: block;
+    width: 100%;
+    height: 390px;
+
+    object-fit: cover;
+    border-radius: 12px;
+
+    margin: 22px 0 25px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.09);
+}
+
+/* Danh sách trải nghiệm */
+
+.article-content ul {
+    margin: 15px 0 30px;
+    padding: 22px 30px 22px 50px;
+
+    background: #f2f8f3;
+    border-radius: 10px;
+}
+
+.article-content li {
+    padding: 5px 0;
+    color: #46594b;
+}
+
+.article-content li::marker {
+    color: #168348;
+}
+
+/* =========================================
+   9. KHUNG TRÍCH DẪN
+========================================= */
+
+.article-highlight {
+    margin: 40px 0;
+    padding: 30px 35px;
+
+    background: linear-gradient(
+        135deg,
+        #e9f6ed,
+        #f5faf6
+    );
+
+    border-radius: 12px;
+    border-left: 5px solid #21864d;
+}
+
+.article-highlight i {
+    color: #26965b;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.article-highlight p {
+    color: #245b3b;
+    font-size: 18px;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+/* =========================================
+   10. CHIA SẺ BÀI VIẾT
+========================================= */
+
+.article-share {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 25px 0;
+    margin-top: 45px;
+
+    border-top: 1px solid #e6eee8;
+    border-bottom: 1px solid #e6eee8;
+}
+
+.article-share h3 {
+    color: #344b3b;
+    font-size: 16px;
+}
+
+.article-share a {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    background: #1877f2;
+    border-radius: 50%;
+
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+.article-share a:hover {
+    background: #1059b5;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   11. NÚT QUAY LẠI
+========================================= */
+
+.article-bottom {
+    margin-top: 35px;
+}
+
+.article-bottom a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    color: #ffffff;
+    background: #176b3a;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.article-bottom a:hover {
+    background: #10512d;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+.article-footer {
+    padding: 28px 15px;
+    text-align: center;
+
+    color: #e6f1e9;
+    background: #124b2d;
+
+    font-size: 14px;
+}
+
+/* =========================================
+   13. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    .article-banner {
+        min-height: 300px;
+    }
+
+    .banner-content h1 {
+        font-size: 31px;
+    }
+
+    .banner-content p {
+        font-size: 15px;
+    }
+
+    .article-container {
+        width: calc(100% - 24px);
+        padding: 25px 20px;
+        margin-top: -20px;
+    }
+
+    .article-title {
+        font-size: 26px;
+    }
+
+    .article-main-image {
+        height: 300px;
+    }
+
+    .article-sub-image {
+        height: 280px;
+    }
+
+    .article-content h2 {
+        font-size: 21px;
+    }
+
+    .article-content {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   14. RESPONSIVE - ĐIỆN THOẠI
+========================================= */
+
+@media (max-width: 480px) {
+
+    .article-header {
+        height: 65px;
+    }
+
+    .article-nav {
+        padding: 0 13px;
+    }
+
+    .article-nav .logo {
+        font-size: 17px;
+    }
+
+    .back-home {
+        font-size: 12px;
+    }
+
+    .article-banner {
+        min-height: 260px;
+        padding: 35px 15px;
+    }
+
+    .banner-content h1 {
+        font-size: 25px;
+    }
+
+    .banner-content p {
+        font-size: 14px;
+    }
+
+    .article-container {
+        width: calc(100% - 20px);
+        padding: 22px 16px;
+    }
+
+    .article-meta {
+        gap: 10px 18px;
+    }
+
+    .article-title {
+        font-size: 23px;
+    }
+
+    .article-intro {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .article-main-image {
+        height: 230px;
+    }
+
+    .article-sub-image {
+        height: 220px;
+    }
+
+    .article-content h2 {
+        font-size: 19px;
+        margin-top: 30px;
+    }
+
+    .article-content p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .article-content ul {
+        padding: 18px 18px 18px 35px;
+        font-size: 14px;
+    }
+
+    .article-highlight {
+        padding: 22px;
+    }
+
+    .article-highlight p {
+        font-size: 15px;
+    }
+}

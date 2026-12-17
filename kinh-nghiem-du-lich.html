@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinh nghiệm du lịch miền Tây | Vĩnh Long Travel</title>
+    <meta name="description" content="Chia sẻ kinh nghiệm du lịch Vĩnh Long và miền Tây: thời điểm tham quan, ăn uống, lưu trú, phương tiện và lịch trình gợi ý.">
+
+    <link rel="stylesheet" href="css/kinh-nghiem-du-lich.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-leaf"></i>
+                <span>Vĩnh Long <b>Travel</b></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="navbar" id="navbar">
+                <a href="index.html">Trang chủ</a>
+                <a href="tim-kiem.html">Tìm kiếm</a>
+                <a href="kham-pha.html">Khám phá</a>
+                <a href="ban-do.html">Bản đồ</a>
+                <a href="blog-du-lich.html">Blog du lịch</a>
+                <a href="kinh-nghiem-du-lich-mien-tay.html" class="active">Kinh nghiệm</a>
+                <a href="gioi-thieu.html">Giới thiệu</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <span class="hero-label">
+                <i class="fa-solid fa-compass"></i>
+                CẨM NANG DU LỊCH MIỀN TÂY
+            </span>
+
+            <h1>Bỏ túi kinh nghiệm<br>khám phá miền Tây</h1>
+
+            <p>
+                Những thông tin hữu ích giúp bạn chuẩn bị cho chuyến đi,
+                khám phá cảnh đẹp, thưởng thức đặc sản và trải nghiệm
+                cuộc sống bình dị của miền sông nước.
+            </p>
+
+            <a href="#cam-nang" class="btn-primary">
+                Khám phá ngay
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- GIỚI THIỆU -->
+    <section class="intro-section container" id="cam-nang">
+        <div class="intro-image">
+            <img
+                src="Images/cam-nang-du-lich.jpg"
+                alt="Khung cảnh thiên nhiên trong chuyến du lịch"
+            >
+            <div class="image-note">
+                <i class="fa-solid fa-location-dot"></i>
+                Trải nghiệm miền Tây sông nước
+            </div>
+        </div>
+
+        <div class="intro-content">
+            <span class="section-label">CẨM NANG DU LỊCH</span>
+            <h2>Chuẩn bị tốt để chuyến đi trọn vẹn hơn</h2>
+
+            <p>
+                Miền Tây Nam Bộ hấp dẫn du khách bởi hệ thống sông ngòi,
+                vườn cây ăn trái, những công trình văn hóa đặc sắc và
+                con người thân thiện, hiếu khách.
+            </p>
+
+            <p>
+                Để chuyến đi thuận lợi, bạn nên tìm hiểu trước thời điểm
+                tham quan, phương tiện di chuyển, nơi lưu trú, món ăn
+                đặc sản và những vật dụng cần thiết.
+            </p>
+
+            <div class="intro-features">
+                <div>
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>Địa điểm thú vị</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>Ẩm thực địa phương</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-camera"></i>
+                    <span>Trải nghiệm đáng nhớ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MỤC LỤC -->
+    <section class="quick-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">NỘI DUNG HỮU ÍCH</span>
+                <h2>Cẩm nang dành cho bạn</h2>
+                <p>Chọn chủ đề bạn muốn tìm hiểu trước chuyến đi.</p>
+            </div>
+
+            <div class="quick-grid">
+                <a href="#thoi-diem" class="quick-card">
+                    <i class="fa-solid fa-cloud-sun"></i>
+                    <span>Thời điểm du lịch</span>
+                </a>
+
+                <a href="#am-thuc" class="quick-card">
+                    <i class="fa-solid fa-bowl-food"></i>
+                    <span>Ẩm thực miền Tây</span>
+                </a>
+
+                <a href="#luu-tru" class="quick-card">
+                    <i class="fa-solid fa-hotel"></i>
+                    <span>Kinh nghiệm lưu trú</span>
+                </a>
+
+                <a href="#di-chuyen" class="quick-card">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <span>Phương tiện di chuyển</span>
+                </a>
+
+                <a href="#dia-diem" class="quick-card">
+                    <i class="fa-solid fa-map-marked-alt"></i>
+                    <span>Địa điểm tham quan</span>
+                </a>
+
+                <a href="#hanh-ly" class="quick-card">
+                    <i class="fa-solid fa-suitcase"></i>
+                    <span>Hành lý cần chuẩn bị</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. THỜI ĐIỂM -->
+    <section class="content-section container" id="thoi-diem">
+        <div class="section-heading">
+            <span class="section-label">01 / THỜI ĐIỂM</span>
+            <h2>Nên du lịch miền Tây vào thời gian nào?</h2>
+            <p>Mỗi thời điểm trong năm đều mang đến những trải nghiệm riêng.</p>
+        </div>
+
+        <div class="season-grid">
+            <article class="season-card">
+                <img
+                    src="Images/du-lich-mtay-mua-nang.webp"
+                    alt="Khung cảnh mùa nắng"
+                >
+                <div class="season-body">
+                    <span class="season-time">Khoảng tháng 12 – tháng 4</span>
+                    <h3>Mùa khô</h3>
+                    <p>
+                        Thời tiết thường ít mưa, thuận lợi cho việc tham quan,
+                        chụp ảnh và di chuyển giữa các địa điểm.
+                    </p>
+                    <div class="tip">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        Nên chuẩn bị nón, kính mát và kem chống nắng.
+                    </div>
+                </div>
+            </article>
+
+            <article class="season-card">
+                <img
+                    src="Images/du-lich-mien-tay-mua-mua.png"
+                    alt="Cánh đồng xanh miền quê"
+                >
+                <div class="season-body">
+                    <span class="season-time">Khoảng tháng 5 – tháng 11</span>
+                    <h3>Mùa mưa</h3>
+                    <p>
+                        Cảnh vật xanh tươi, không khí mát mẻ. Tuy nhiên,
+                        một số ngày có thể xuất hiện mưa lớn.
+                    </p>
+                    <div class="tip">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        Nên mang áo mưa và kiểm tra dự báo thời tiết.
+                    </div>
+                </div>
+            </article>
+
+            <article class="season-card">
+                <img
+                    src="Images/le-hoi-tai-cay-ben-tre.jpg"
+                    alt="Vườn cây xanh và hoa"
+                >
+                <div class="season-body">
+                    <span class="season-time">Tùy mùa lễ hội và mùa trái cây</span>
+                    <h3>Mùa trải nghiệm</h3>
+                    <p>
+                        Bạn có thể tìm hiểu lịch lễ hội, mùa trái cây và
+                        các hoạt động văn hóa đặc trưng tại địa phương.
+                    </p>
+                    <div class="tip">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        Nên tìm hiểu lịch hoạt động trước khi khởi hành.
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 2. ẨM THỰC -->
+    <section class="content-section food-section" id="am-thuc">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">02 / ẨM THỰC</span>
+                <h2>Đừng bỏ lỡ hương vị miền Tây</h2>
+                <p>Thưởng thức những món ăn dân dã mang đậm nét văn hóa địa phương.</p>
+            </div>
+
+            <div class="food-grid">
+                <article class="food-card">
+                    <img
+                        src="Images/bun-nuoc-leo.jpg"
+                        alt="Món ăn đặc sản"
+                    >
+                    <div class="food-info">
+                        <h3>Món ăn địa phương</h3>
+                        <p>
+                            Tìm hiểu các món đặc sản tại nơi bạn ghé thăm.
+                            Ưu tiên những quán ăn có thông tin rõ ràng và
+                            được nhiều thực khách đánh giá tốt.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img
+                        src="Images/banh-dan-gian.jpg"
+                        alt="Món bánh ngọt"
+                    >
+                    <div class="food-info">
+                        <h3>Bánh và món ăn vặt</h3>
+                        <p>
+                            Khám phá các loại bánh dân gian, món ăn vặt
+                            và thức quà đặc trưng của từng địa phương.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img
+                        src="Images/trai-cay-miet-vuon.jpg"
+                        alt="Trái cây tươi"
+                    >
+                    <div class="food-info">
+                        <h3>Trái cây miệt vườn</h3>
+                        <p>
+                            Nếu ghé thăm các vườn trái cây, hãy hỏi trước
+                            về mùa thu hoạch, giá vé và quy định tham quan.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="food-note">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>
+                    <strong>Mẹo nhỏ:</strong> Hãy hỏi giá trước khi gọi món,
+                    lựa chọn thực phẩm phù hợp và giữ gìn vệ sinh chung
+                    tại nơi ăn uống.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. LƯU TRÚ -->
+    <section class="content-section container" id="luu-tru">
+        <div class="section-heading">
+            <span class="section-label">03 / LƯU TRÚ</span>
+            <h2>Kinh nghiệm chọn nơi nghỉ ngơi</h2>
+            <p>Lựa chọn chỗ ở phù hợp giúp chuyến đi thoải mái và tiết kiệm hơn.</p>
+        </div>
+
+        <div class="stay-layout">
+            <div class="stay-image">
+                <img
+                    src="Images/coco-island-con-phung-ben-tre3.avif"
+                    alt="Không gian khách sạn"
+                >
+            </div>
+
+            <div class="stay-content">
+                <div class="stay-item">
+                    <span class="stay-icon"><i class="fa-solid fa-hotel"></i></span>
+                    <div>
+                        <h3>Khách sạn</h3>
+                        <p>
+                            Phù hợp với du khách cần tiện nghi, dịch vụ
+                            và vị trí thuận tiện di chuyển.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="stay-item">
+                    <span class="stay-icon"><i class="fa-solid fa-house"></i></span>
+                    <div>
+                        <h3>Homestay</h3>
+                        <p>
+                            Lựa chọn thích hợp để trải nghiệm không gian
+                            sinh hoạt gần gũi với người dân địa phương.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="stay-item">
+                    <span class="stay-icon"><i class="fa-solid fa-bed"></i></span>
+                    <div>
+                        <h3>Nhà nghỉ</h3>
+                        <p>
+                            Có thể phù hợp với chuyến đi ngắn ngày
+                            hoặc du khách muốn tối ưu chi phí.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="check-note">
+                    <strong>Trước khi đặt phòng, hãy kiểm tra:</strong>
+                    <ul>
+                        <li>Vị trí và khoảng cách đến điểm tham quan.</li>
+                        <li>Giá phòng, phụ phí và giờ nhận phòng.</li>
+                        <li>Hình ảnh thực tế và đánh giá của khách.</li>
+                        <li>Chính sách hủy hoặc thay đổi đặt phòng.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DI CHUYỂN -->
+    <section class="content-section transport-section" id="di-chuyen">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-label">04 / DI CHUYỂN</span>
+                <h2>Lựa chọn phương tiện phù hợp</h2>
+                <p>Tùy theo khoảng cách, ngân sách và số lượng người đi cùng.</p>
+            </div>
+
+            <div class="transport-grid">
+                <article class="transport-card">
+                    <i class="fa-solid fa-bus"></i>
+                    <h3>Xe khách</h3>
+                    <p>
+                        Phù hợp khi di chuyển từ các tỉnh, thành phố
+                        đến khu vực miền Tây.
+                    </p>
+                    <span>Gợi ý: Đặt vé trước vào dịp lễ.</span>
+                </article>
+
+                <article class="transport-card">
+                    <i class="fa-solid fa-car"></i>
+                    <h3>Ô tô</h3>
+                    <p>
+                        Thuận tiện cho gia đình hoặc nhóm bạn,
+                        có thể chủ động thời gian và lịch trình.
+                    </p>
+                    <span>Gợi ý: Kiểm tra tuyến đường và bãi đỗ.</span>
+                </article>
+
+                <article class="transport-card">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <h3>Xe máy</h3>
+                    <p>
+                        Phù hợp với những chuyến khám phá gần,
+                        giúp linh hoạt khi ghé thăm nhiều địa điểm.
+                    </p>
+                    <span>Gợi ý: Đội mũ bảo hiểm và kiểm tra xe.</span>
+                </article>
+
+                <article class="transport-card">
+                    <i class="fa-solid fa-ship"></i>
+                    <h3>Phương tiện đường thủy</h3>
+                    <p>
+                        Một số điểm du lịch có hoạt động đi thuyền,
+                        giúp bạn trải nghiệm cảnh quan sông nước.
+                    </p>
+                    <span>Gợi ý: Tuân thủ hướng dẫn an toàn.</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ĐỊA ĐIỂM -->
+    <section class="content-section container" id="dia-diem">
+        <div class="section-heading">
+            <span class="section-label">05 / ĐỊA ĐIỂM</span>
+            <h2>Những nơi bạn có thể khám phá</h2>
+            <p>Một vài gợi ý để bắt đầu hành trình tìm hiểu vùng đất Vĩnh Long.</p>
+        </div>
+
+        <div class="destination-grid">
+            <article class="destination-card">
+                <div class="destination-image">
+                    <img
+                        src="Images/cay-co-thu.jpg"
+                        alt="Khu di tích Ao Bà Om"
+                    >
+                    <span class="destination-tag">Văn hóa - Lịch sử</span>
+                </div>
+
+                <div class="destination-info">
+                    <h3>Khu di tích Ao Bà Om</h3>
+                    <p>
+                        Địa điểm nổi bật với mặt ao rộng, hàng cây cổ thụ
+                        và không gian gắn liền với văn hóa Khmer.
+                    </p>
+                    <a href="ao-ba-om.html" class="detail-link">
+                        Xem chi tiết
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article class="destination-card">
+                <div class="destination-image">
+                    <img
+                        src="Images/lang-nghe.webp"
+                        alt="Không gian làng quê miền Tây"
+                    >
+                    <span class="destination-tag">Làng nghề</span>
+                </div>
+
+                <div class="destination-info">
+                    <h3>Làng gạch Mang Thít</h3>
+                    <p>
+                        Khám phá nét đặc trưng của nghề làm gạch,
+                        những lò gạch đỏ và cảnh quan vùng quê.
+                    </p>
+                    <a href="lo-gach-mang-thit.html" class="detail-link">
+                        Xem chi tiết
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+           
+            <article class="destination-card">
+
+                <div class="destination-image">
+                    <img
+                        src="Images/bien-ba-dong.jpg"
+                        alt="Biển Ba Động Trà Vinh"
+                    >
+                    <span class="destination-tag">Du lịch biển</span>
+                </div>
+
+                <div class="destination-info">
+                    <h3>Biển Ba Động</h3>
+
+                    <p>
+                        Khám phá bãi biển hoang sơ với bờ cát trải dài,
+                        hàng phi lao xanh mát và vẻ đẹp bình dị của
+                        vùng biển miền Tây.
+                    </p>
+
+                    <a href="bien-ba-dong.html" class="detail-link">
+                        Xem chi tiết
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </article>
+
+                    </div>
+                </section>
+
+    <!-- 6. HÀNH LÝ -->
+    <section class="content-section luggage-section" id="hanh-ly">
+        <div class="container luggage-layout">
+            <div class="luggage-content">
+                <span class="section-label">06 / CHUẨN BỊ HÀNH LÝ</span>
+                <h2>Đừng quên những vật dụng cần thiết</h2>
+                <p>
+                    Trước khi khởi hành, hãy kiểm tra lại hành lý
+                    để tránh bỏ sót những món đồ quan trọng.
+                </p>
+
+                <div class="luggage-list">
+                    <div><i class="fa-solid fa-check"></i> Giấy tờ tùy thân</div>
+                    <div><i class="fa-solid fa-check"></i> Điện thoại và sạc dự phòng</div>
+                    <div><i class="fa-solid fa-check"></i> Quần áo phù hợp thời tiết</div>
+                    <div><i class="fa-solid fa-check"></i> Kem chống nắng và nón</div>
+                    <div><i class="fa-solid fa-check"></i> Thuốc và vật dụng cá nhân</div>
+                    <div><i class="fa-solid fa-check"></i> Tiền mặt và thẻ ngân hàng</div>
+                    <div><i class="fa-solid fa-check"></i> Áo mưa hoặc ô dù</div>
+                    <div><i class="fa-solid fa-check"></i> Máy ảnh nếu cần</div>
+                </div>
+            </div>
+
+            <div class="luggage-image">
+                <img
+                    src="Images/hanh-ly-va-balo-du-lich.jpg"
+                    alt="Balo và hành lý du lịch"
+                >
+            </div>
+        </div>
+    </section>
+
+    <!-- LỊCH TRÌNH -->
+    <section class="content-section container" id="lich-trinh">
+        <div class="section-heading">
+            <span class="section-label">GỢI Ý HÀNH TRÌNH</span>
+            <h2>Lịch trình tham khảo</h2>
+            <p>Bạn có thể điều chỉnh lịch trình theo thời gian và sở thích cá nhân.</p>
+        </div>
+
+        <div class="itinerary-grid">
+            <article class="itinerary-card">
+                <div class="itinerary-top">
+                    <i class="fa-solid fa-sun"></i>
+                    <span>01 NGÀY</span>
+                </div>
+
+                <h3>Khám phá trong ngày</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <b>Buổi sáng</b>
+                        <p>Khởi hành, tham quan địa điểm văn hóa và chụp ảnh.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <b>Buổi trưa</b>
+                        <p>Thưởng thức món ăn địa phương và nghỉ ngơi.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <b>Buổi chiều</b>
+                        <p>Tham quan làng nghề, mua đặc sản và kết thúc hành trình.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="itinerary-card">
+                <div class="itinerary-top">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span>02 NGÀY 01 ĐÊM</span>
+                </div>
+
+                <h3>Chuyến đi thư thả</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <b>Ngày 1 - Buổi sáng</b>
+                        <p>Di chuyển đến điểm du lịch và tham quan các địa danh nổi bật.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <b>Ngày 1 - Buổi chiều</b>
+                        <p>Trải nghiệm văn hóa địa phương, nhận phòng và nghỉ ngơi.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <b>Ngày 2</b>
+                        <p>Thưởng thức đặc sản, tham quan thêm một địa điểm và trở về.</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <p class="itinerary-note">
+            <i class="fa-solid fa-circle-info"></i>
+            Đây là lịch trình gợi ý. Hãy kiểm tra thời gian di chuyển,
+            giờ hoạt động và tình hình thời tiết trước chuyến đi.
+        </p>
+    </section>
+
+    <!-- LƯU Ý -->
+    <section class="travel-note">
+        <div class="container travel-note-content">
+            <div class="note-icon">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <div>
+                <h2>Du lịch văn minh - Trải nghiệm có trách nhiệm</h2>
+                <p>
+                    Giữ gìn vệ sinh môi trường, tôn trọng văn hóa địa phương,
+                    không xả rác và tuân thủ quy định tại các điểm tham quan.
+                    Hãy cùng góp phần bảo vệ vẻ đẹp miền Tây.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="content-section container" id="cau-hoi">
+        <div class="section-heading">
+            <span class="section-label">GIẢI ĐÁP THẮC MẮC</span>
+            <h2>Câu hỏi thường gặp</h2>
+            <p>Một số thông tin bạn có thể cần trước khi đi du lịch.</p>
+        </div>
+
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>Đi du lịch miền Tây cần chuẩn bị những gì?</summary>
+                <p>
+                    Bạn nên chuẩn bị giấy tờ tùy thân, quần áo phù hợp,
+                    điện thoại, sạc dự phòng, thuốc cá nhân và các vật dụng
+                    cần thiết theo thời tiết.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Nên đi du lịch miền Tây trong bao lâu?</summary>
+                <p>
+                    Bạn có thể lựa chọn chuyến đi trong ngày nếu chỉ tham quan
+                    một vài địa điểm, hoặc 2 ngày 1 đêm nếu muốn có thêm thời
+                    gian trải nghiệm và nghỉ ngơi.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Có nên tìm hiểu giá dịch vụ trước chuyến đi không?</summary>
+                <p>
+                    Có. Bạn nên tham khảo giá vé, giá phòng, chi phí ăn uống
+                    và phương tiện di chuyển để chủ động ngân sách.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Làm sao để chuyến đi an toàn hơn?</summary>
+                <p>
+                    Hãy kiểm tra phương tiện, theo dõi thời tiết, bảo quản
+                    tài sản cá nhân và tuân thủ hướng dẫn tại điểm tham quan.
+                </p>
+            </details>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container cta-content">
+            <span>HÀNH TRÌNH ĐANG CHỜ BẠN</span>
+            <h2>Bạn đã sẵn sàng khám phá Vĩnh Long?</h2>
+            <p>
+                Bắt đầu tìm kiếm những địa điểm thú vị và lên kế hoạch
+                cho chuyến đi tiếp theo của bạn.
+            </p>
+            <a href="kham-pha.html" class="btn-primary">
+                Khám phá địa điểm
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-about">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>Vĩnh Long <b>Travel</b></span>
+                </a>
+
+                <p>
+                    Đồng hành cùng bạn trên hành trình khám phá
+                    vẻ đẹp thiên nhiên, văn hóa và con người miền Tây.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Liên kết nhanh</h3>
+                <a href="index.html">Trang chủ</a>
+                <a href="kham-pha.html">Khám phá</a>
+                <a href="blog-du-lich.html">Blog du lịch</a>
+                <a href="kinh-nghiem-du-lich-mien-tay.html">Kinh nghiệm du lịch</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Khám phá</h3>
+                <a href="ao-ba-om.html">Ao Bà Om</a>
+                <a href="lo-gach-mang-thit.html">Lò gạch Mang Thít</a>
+                <a href="ban-do.html">Bản đồ du lịch</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Vĩnh Long Travel. Cùng khám phá vẻ đẹp miền Tây.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT MENU -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navbar = document.getElementById("navbar");
+
+        menuToggle.addEventListener("click", function () {
+            navbar.classList.toggle("show");
+
+            const icon = menuToggle.querySelector("i");
+
+            if (navbar.classList.contains("show")) {
+                icon.classList.replace("fa-bars", "fa-xmark");
+            } else {
+                icon.classList.replace("fa-xmark", "fa-bars");
+            }
+        });
+
+        document.querySelectorAll(".navbar a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navbar.classList.remove("show");
+
+                const icon = menuToggle.querySelector("i");
+                icon.classList.remove("fa-xmark");
+                icon.classList.add("fa-bars");
+            });
+        });
+    </script>
+
+</body>
+</html>

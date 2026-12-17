@@ -1,0 +1,418 @@
+
+/* =========================================
+   TRANG ĐỌC BÀI VIẾT - NHÀ CỔ CAI CƯỜNG
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.8;
+    background: #f5f8f4;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.site-header {
+    background: #fff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1300px;
+    min-height: 75px;
+    margin: auto;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: #176b3a;
+    font-size: 21px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.main-nav a {
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    color: #198754;
+}
+
+/* BANNER */
+
+.article-hero {
+    min-height: 320px;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("../Images/nha-co-cai-cuong.jpg") center/cover no-repeat;
+}
+
+.article-hero-content {
+    max-width: 850px;
+}
+
+.article-hero-content span {
+    color: #f5d98d;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.article-hero-content h1 {
+    font-size: 39px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.article-hero-content p {
+    font-size: 16px;
+    color: #eee;
+}
+
+/* BỐ CỤC */
+
+.article-layout {
+    max-width: 1200px;
+    margin: 55px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 35px;
+    align-items: start;
+}
+
+.article-main {
+    min-width: 0;
+    padding: 35px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.article-breadcrumb {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.article-breadcrumb a {
+    color: #198754;
+}
+
+.article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 15px;
+    color: #888;
+    font-size: 12px;
+}
+
+.article-meta span:first-child {
+    color: #198754;
+    font-weight: 800;
+}
+
+.article-title {
+    color: #176b3a;
+    font-size: 32px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.article-summary {
+    color: #777;
+    font-size: 16px;
+    font-style: italic;
+    border-left: 4px solid #198754;
+    padding: 12px 18px;
+    margin-bottom: 25px;
+    background: #f3f8f3;
+}
+
+.article-cover {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+/* NỘI DUNG BÀI */
+
+.article-content h2 {
+    color: #176b3a;
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 30px 0 13px;
+}
+
+.article-content p {
+    color: #555;
+    font-size: 15px;
+    text-align: justify;
+    margin-bottom: 16px;
+}
+
+.article-content img {
+    width: 100%;
+    max-height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.article-content ul {
+    padding-left: 25px;
+    margin: 15px 0 20px;
+}
+
+.article-content li {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* GHI CHÚ CUỐI BÀI */
+
+.article-note {
+    margin-top: 35px;
+    padding: 22px;
+    border-radius: 12px;
+    background: #eff7ef;
+    border-left: 5px solid #198754;
+}
+
+.article-note strong {
+    color: #176b3a;
+    font-size: 17px;
+}
+
+.article-note p {
+    color: #666;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.article-back {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.article-back a {
+    color: #198754;
+    font-weight: 700;
+}
+
+.article-back a:hover {
+    color: #104e2e;
+}
+
+/* SIDEBAR */
+
+.article-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.sidebar-box {
+    background: #fff;
+    padding: 23px;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.sidebar-box h3 {
+    color: #176b3a;
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.sidebar-box img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.sidebar-box p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.sidebar-box > a:not(.related-link) {
+    color: #198754;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.related-link {
+    display: block;
+    color: #666;
+    font-size: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.related-link:last-child {
+    border-bottom: none;
+}
+
+.related-link:hover {
+    color: #198754;
+    padding-left: 5px;
+}
+
+.sidebar-tip {
+    background: #edf6ed;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #123d2a;
+    color: #fff;
+    padding: 45px 25px 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-logo {
+    color: #fff;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.footer-container p {
+    color: #d2e0d6;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.footer-container h3 {
+    color: #f5d98d;
+    margin-bottom: 15px;
+}
+
+.footer-container div:not(:first-child) a:not(.footer-logo) {
+    display: block;
+    color: #d2e0d6;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.footer-container a:hover {
+    color: #f5d98d;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    text-align: center;
+    padding: 18px 10px;
+    font-size: 13px;
+    color: #d2e0d6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .article-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .article-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .article-hero {
+        min-height: 250px;
+    }
+
+    .article-hero-content h1 {
+        font-size: 28px;
+    }
+
+    .article-main {
+        padding: 20px;
+    }
+
+    .article-title {
+        font-size: 25px;
+    }
+
+    .article-cover {
+        height: 250px;
+    }
+
+    .article-content h2 {
+        font-size: 20px;
+    }
+
+    .article-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}

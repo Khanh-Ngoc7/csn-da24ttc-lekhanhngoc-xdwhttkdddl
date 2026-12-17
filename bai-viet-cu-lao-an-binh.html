@@ -1,0 +1,905 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bài viết du lịch Cù lao An Bình - Vĩnh Long Travel</title>
+
+    <link rel="stylesheet" href="css/bai-viet-cu-lao-an-binh.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <div class="header-container">
+
+        <a href="index.html" class="logo">
+            🌿 VĨNH LONG TRAVEL
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="tim-kiem.html">Tìm kiếm</a>
+            <a href="kham-pha.html">Khám phá</a>
+            <a href="ban-do.html">Bản đồ</a>
+            <a href="blog-du-lich.html">Blog du lịch</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- ================= BANNER ================= -->
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <span class="hero-label">
+            CẨM NANG DU LỊCH VĨNH LONG
+        </span>
+
+        <h1>KHÁM PHÁ CÙ LAO AN BÌNH</h1>
+
+        <p>
+            Chạm vào vẻ đẹp miệt vườn, khám phá văn hóa
+            và tận hưởng nhịp sống bình yên miền Tây.
+        </p>
+
+        <a href="cu-lao-an-binh.html" class="hero-button">
+            Khám phá địa điểm
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+
+</section>
+
+
+<!-- ================= BREADCRUMB ================= -->
+<div class="breadcrumb">
+
+    <a href="index.html">Trang chủ</a>
+
+    <i class="fa-solid fa-angle-right"></i>
+
+    <a href="blog-du-lich.html">Blog du lịch</a>
+
+    <i class="fa-solid fa-angle-right"></i>
+
+    <a href="cu-lao-an-binh.html">Cù lao An Bình</a>
+
+    <i class="fa-solid fa-angle-right"></i>
+
+    <span>Bài viết</span>
+
+</div>
+
+
+<!-- ================= MAIN ================= -->
+<main class="main-container">
+
+    <!-- NỘI DUNG BÀI VIẾT -->
+    <article class="article" id="articleContent">
+        <!-- JavaScript tự động hiển thị bài viết -->
+    </article>
+
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-card destination-card">
+
+            <div class="sidebar-image">
+                <img src="Images/kham-pha-cu-lao-an-binh.jpg"
+                     alt="Cù lao An Bình">
+            </div>
+
+            <div class="sidebar-content">
+
+                <span class="small-label">ĐIỂM ĐẾN NỔI BẬT</span>
+
+                <h3>Cù lao An Bình</h3>
+
+                <p>
+                    Vùng đất miệt vườn nổi bật với cảnh quan
+                    sông nước, vườn cây ăn trái và nét sinh hoạt
+                    bình dị của người dân miền Tây.
+                </p>
+
+                <a href="cu-lao-an-binh.html" class="sidebar-button">
+                    Xem chi tiết
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="sidebar-card">
+
+            <h3 class="sidebar-title">
+                <i class="fa-solid fa-book-open"></i>
+                Khám phá chủ đề
+            </h3>
+
+            <a href="bai-viet-cu-lao-an-binh.html?id=van-hoa"
+               class="topic-link">
+                <span>Văn hóa miệt vườn</span>
+                <i class="fa-solid fa-angle-right"></i>
+            </a>
+
+            <a href="bai-viet-cu-lao-an-binh.html?id=vuon-trai-cay"
+               class="topic-link">
+                <span>Vườn cây ăn trái</span>
+                <i class="fa-solid fa-angle-right"></i>
+            </a>
+
+            <a href="bai-viet-cu-lao-an-binh.html?id=am-thuc"
+               class="topic-link">
+                <span>Ẩm thực miền Tây</span>
+                <i class="fa-solid fa-angle-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-card green-card">
+
+            <i class="fa-solid fa-leaf"></i>
+
+            <h3>Du lịch xanh</h3>
+
+            <p>
+                Hãy cùng chung tay bảo vệ môi trường,
+                gìn giữ cảnh quan và lan tỏa những giá trị
+                tốt đẹp của du lịch địa phương.
+            </p>
+
+        </div>
+
+    </aside>
+
+</main>
+
+
+<!-- ================= RELATED ARTICLE ================= -->
+<section class="related-section">
+
+    <div class="section-heading">
+
+        <span>ĐỌC THÊM</span>
+
+        <h2>Có thể bạn quan tâm</h2>
+
+        <p>
+            Một câu chuyện khác dành cho hành trình
+            khám phá Cù lao An Bình.
+        </p>
+
+    </div>
+
+    <div class="related-container" id="relatedArticle">
+        <!-- Chỉ một thẻ liên quan được hiển thị -->
+    </div>
+
+</section>
+
+
+<!-- ================= CALL TO ACTION ================= -->
+<section class="explore-banner">
+
+    <div class="explore-content">
+
+        <span>HÀNH TRÌNH ĐANG CHỜ BẠN</span>
+
+        <h2>Đến và cảm nhận vẻ đẹp Cù lao An Bình</h2>
+
+        <p>
+            Không chỉ đọc về miền Tây, hãy tự mình trải nghiệm
+            cảnh đẹp, con người và những điều thú vị nơi đây.
+        </p>
+
+        <a href="cu-lao-an-binh.html">
+            Bắt đầu khám phá
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>🌿 VĨNH LONG TRAVEL</h2>
+
+            <p>
+                Đồng hành cùng bạn trên hành trình khám phá
+                vẻ đẹp thiên nhiên, văn hóa và con người
+                vùng đất Vĩnh Long.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Khám phá</h3>
+
+            <a href="index.html">Trang chủ</a>
+            <a href="tim-kiem.html">Tìm kiếm</a>
+            <a href="kham-pha.html">Địa điểm du lịch</a>
+            <a href="ban-do.html">Bản đồ</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Thông tin</h3>
+
+            <a href="blog.html">Blog du lịch</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+            <a href="cu-lao-an-binh.html">Cù lao An Bình</a>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Vĩnh Long Travel. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+
+// =================================================
+// DỮ LIỆU CÁC BÀI VIẾT
+// =================================================
+
+const articles = {
+
+    // ---------------------------------------------
+    // BÀI 1: VĂN HÓA
+    // ---------------------------------------------
+
+    "van-hoa": {
+
+        category: "VĂN HÓA ĐỊA PHƯƠNG",
+
+        title: "Nét đẹp văn hóa miệt vườn Cù lao An Bình",
+
+        date: "05/12/2026",
+
+        author: "Ban biên tập Vĩnh Long Travel",
+
+        readTime: "7 phút đọc",
+
+        image: "Images/cu-lao-miet-vuon.jpg",
+
+        intro: "Giữa dòng sông Tiền hiền hòa, Cù lao An Bình hiện lên như một bức tranh miền quê yên bình với những vườn cây xanh mát, những con rạch nhỏ quanh co và cuộc sống chân chất của người dân Nam Bộ. Nơi đây không chỉ hấp dẫn bởi cảnh quan thiên nhiên mà còn lưu giữ những nét văn hóa miệt vườn gần gũi, mộc mạc.",
+
+        quote: "Vẻ đẹp của miền Tây không chỉ nằm ở cảnh sắc sông nước, mà còn được tạo nên từ nụ cười thân thiện và tấm lòng hiếu khách của người dân.",
+
+        sections: [
+
+            {
+                heading: "1. Cù lao An Bình – Nét duyên bình dị giữa dòng sông Tiền",
+
+                paragraphs: [
+                    "Cù lao An Bình là điểm đến mang đậm dấu ấn của vùng sông nước Nam Bộ. Được bao bọc bởi những dòng sông và hệ thống kênh rạch, nơi đây sở hữu cảnh quan xanh tươi, không khí trong lành cùng nhịp sống chậm rãi.",
+                    "Đặt chân đến cù lao, du khách dễ dàng bắt gặp những con đường nhỏ rợp bóng cây, những ngôi nhà nằm giữa vườn trái cây và hình ảnh ghe xuồng di chuyển trên sông. Tất cả tạo nên một không gian gần gũi, khiến con người có cảm giác như đang trở về với miền quê thân thuộc."
+                ],
+                image: "Images/kham-pha-cu-lao-an-binh.jpg",
+                imageCaption: "Không gian xanh mát đặc trưng của vùng Cù lao An Bình."
+            },
+
+            {
+                heading: "2. Cuộc sống gắn bó với sông nước",
+
+                paragraphs: [
+                    "Đối với người dân miền Tây, sông nước không chỉ là cảnh quan thiên nhiên mà còn gắn liền với cuộc sống và sinh kế. Những con rạch nhỏ là tuyến đường giao thông quen thuộc, đồng thời cung cấp nguồn nước phục vụ sản xuất và sinh hoạt.",
+                    "Hình ảnh chiếc xuồng len lỏi qua những hàng cây, bến nước trước nhà hay những buổi sáng người dân bắt đầu công việc trên sông đã trở thành một phần của bức tranh đời sống nơi đây.",
+                    "Chính sự gắn bó mật thiết với thiên nhiên đã tạo nên nét văn hóa riêng, thể hiện sự thích nghi và tình yêu của người dân dành cho vùng đất quê hương."
+                ]
+            },
+
+            {
+                heading: "3. Nét chân chất và lòng hiếu khách của người dân",
+
+                paragraphs: [
+                    "Một trong những điều để lại ấn tượng sâu sắc trong lòng du khách chính là sự thân thiện của người dân địa phương. Không cần những lời giới thiệu cầu kỳ, sự đón tiếp chân thành và những câu chuyện giản dị cũng đủ khiến chuyến đi trở nên gần gũi.",
+                    "Du khách có thể trò chuyện cùng chủ vườn, tìm hiểu cách chăm sóc cây ăn trái hoặc nghe kể về những thay đổi của vùng cù lao qua nhiều thế hệ.",
+                    "Những trải nghiệm giao lưu như vậy giúp hành trình không chỉ đơn thuần là tham quan mà còn là dịp để tìm hiểu đời sống và con người địa phương."
+                ]
+            },
+
+            {
+                heading: "4. Văn hóa miệt vườn qua những hoạt động thường ngày",
+
+                paragraphs: [
+                    "Văn hóa miệt vườn được hình thành từ những hoạt động bình dị như trồng cây, chăm sóc vườn, thu hoạch trái cây và chế biến nông sản. Những công việc tưởng chừng quen thuộc ấy lại phản ánh sự cần cù, khéo léo của người dân.",
+                    "Không gian nhà vườn với những hàng cây xanh, chiếc võng dưới bóng mát và bữa cơm gia đình mang đến cảm giác bình yên. Đây cũng là nét hấp dẫn riêng khiến nhiều du khách muốn quay lại để tận hưởng không khí miền quê."
+                ],
+                image: "Images/khong-gian-miet-vuon-clab.jpg",
+                imageCaption: "Không gian sinh hoạt gần gũi với thiên nhiên tại vùng miệt vườn."
+            },
+
+            {
+                heading: "5. Những trải nghiệm văn hóa không nên bỏ lỡ",
+
+                paragraphs: [
+                    "Khi đến Cù lao An Bình, du khách có thể lựa chọn nhiều hoạt động để cảm nhận rõ hơn nét văn hóa địa phương. Tham quan nhà vườn, đi thuyền trên sông, tìm hiểu nghề làm vườn và thưởng thức món ăn dân dã là những trải nghiệm đáng thử.",
+                    "Nếu có cơ hội, hãy dành thời gian trò chuyện với người dân. Những câu chuyện về mùa trái cây, kinh nghiệm canh tác và cuộc sống thường ngày sẽ giúp bạn hiểu thêm về vùng đất này.",
+                    "Du khách cũng có thể kết hợp chụp ảnh tại các khu vườn, khám phá những con đường nhỏ và tận hưởng không khí yên bình của vùng cù lao."
+                ]
+            },
+
+            {
+                heading: "6. Gìn giữ bản sắc văn hóa trong phát triển du lịch",
+
+                paragraphs: [
+                    "Du lịch phát triển mang đến cơ hội quảng bá hình ảnh địa phương và cải thiện đời sống người dân. Tuy nhiên, việc bảo vệ môi trường và gìn giữ bản sắc văn hóa cần luôn được quan tâm.",
+                    "Mỗi du khách có thể góp phần bằng cách không xả rác, tôn trọng không gian sinh hoạt của người dân, lựa chọn các hoạt động du lịch có trách nhiệm và ủng hộ sản phẩm địa phương.",
+                    "Khi thiên nhiên được bảo vệ và những giá trị truyền thống được trân trọng, Cù lao An Bình sẽ tiếp tục là điểm đến hấp dẫn đối với những người yêu thích vẻ đẹp miền Tây."
+                ]
+            }
+
+        ],
+
+        conclusion: "Cù lao An Bình không chỉ là một điểm đến để ngắm cảnh mà còn là nơi để cảm nhận nhịp sống miền quê, tìm hiểu văn hóa và gặp gỡ những con người chân thành. Những điều bình dị ấy chính là nét duyên riêng làm nên sức hấp dẫn của vùng đất miệt vườn Vĩnh Long.",
+
+        tips: [
+            "Dành thời gian trò chuyện với người dân địa phương.",
+            "Tôn trọng không gian sinh hoạt và phong tục của người dân.",
+            "Giữ gìn vệ sinh tại các khu vườn và điểm tham quan.",
+            "Kết hợp tham quan vườn cây với trải nghiệm sông nước."
+        ]
+
+    },
+
+
+    // ---------------------------------------------
+    // BÀI 2: VƯỜN CÂY ĂN TRÁI
+    // ---------------------------------------------
+
+    "vuon-trai-cay": {
+
+        category: "DU LỊCH SINH THÁI",
+
+        title: "Khám phá vườn cây ăn trái tại Cù lao An Bình",
+
+        date: "05/12/2026",
+
+        author: "Ban biên tập Vĩnh Long Travel",
+
+        readTime: "8 phút đọc",
+
+        image: "Images/cu-lao-vuon-trai-cay.jpg",
+
+        intro: "Nhắc đến du lịch miền Tây, hình ảnh những khu vườn cây ăn trái xanh tươi luôn là điều khiến nhiều người nhớ đến. Cù lao An Bình là nơi du khách có thể hòa mình vào không gian miệt vườn, tìm hiểu hoạt động làm nông và thưởng thức hương vị trái cây theo mùa.",
+
+        quote: "Một khu vườn đẹp không chỉ có những trái cây ngọt lành mà còn chứa đựng công sức, sự chăm chút và tình yêu thiên nhiên của người làm vườn.",
+
+        sections: [
+
+            {
+                heading: "1. Không gian miệt vườn xanh mát",
+
+                paragraphs: [
+                    "Cù lao An Bình mang đặc trưng của vùng đất phù sa với nhiều khu vườn cây ăn trái và không gian xanh rộng mở. Những hàng cây nối tiếp nhau, lối đi nhỏ dưới tán lá và bầu không khí trong lành tạo nên một khung cảnh thư giãn.",
+                    "Khác với sự náo nhiệt của đô thị, nơi đây mang đến cảm giác bình yên. Du khách có thể thong thả dạo bước, lắng nghe âm thanh thiên nhiên và tận hưởng khoảng thời gian nghỉ ngơi giữa khu vườn."
+                ],
+                image: "Images/vuon_trai_cay.jpg",
+                imageCaption: "Những khu vườn xanh là điểm nhấn của du lịch miệt vườn."
+            },
+
+            {
+                heading: "2. Sự phong phú của trái cây miền Tây",
+
+                paragraphs: [
+                    "Vùng đất Vĩnh Long nổi tiếng với hoạt động trồng cây ăn trái. Tùy theo từng nhà vườn và mùa vụ, du khách có thể bắt gặp nhiều loại trái cây như chôm chôm, nhãn, sầu riêng, măng cụt và các loại nông sản khác.",
+                    "Mỗi loại cây có thời gian sinh trưởng và mùa thu hoạch khác nhau. Vì vậy, mỗi thời điểm ghé thăm có thể mang đến một trải nghiệm riêng.",
+                    "Đây cũng là cơ hội để du khách tìm hiểu thêm về đặc điểm của từng loại cây và cách người dân chăm sóc vườn."
+                ],
+                image: "Images/chom-chom-cu-lao-an-binh.jpg",
+                imageCaption: "Trái cây theo mùa góp phần tạo nên sức hấp dẫn của du lịch nhà vườn."
+            },
+
+            {
+                heading: "3. Tìm hiểu công việc của người làm vườn",
+
+                paragraphs: [
+                    "Đằng sau những vườn cây xanh tốt là quá trình chăm sóc lâu dài và sự cần cù của người nông dân. Từ việc chọn giống, làm đất, tưới nước đến tỉa cành và chăm sóc cây đều đòi hỏi kinh nghiệm.",
+                    "Khi tham quan, du khách có thể tìm hiểu quy trình chăm sóc cây trồng và nghe chủ vườn chia sẻ những kinh nghiệm thực tế.",
+                    "Những kiến thức tưởng chừng đơn giản này giúp chuyến đi trở nên ý nghĩa hơn, đặc biệt đối với các gia đình có trẻ nhỏ."
+                ]
+            },
+
+            {
+                heading: "4. Thưởng thức trái cây tươi tại vườn",
+
+                paragraphs: [
+                    "Một trong những điều thú vị nhất khi tham quan nhà vườn là được thưởng thức trái cây tươi ngay tại nơi trồng. Hương vị tự nhiên cùng không gian thoáng đãng tạo nên cảm giác khác biệt so với việc thưởng thức trái cây trong nhà hàng hay cửa hàng.",
+                    "Tùy theo thời điểm và dịch vụ của từng nhà vườn, du khách có thể được giới thiệu các loại trái cây đang vào mùa. Đây cũng là dịp để tìm hiểu thêm về cách lựa chọn và bảo quản nông sản."
+                ],
+                image: "Images/vuon-sau-rieng-tai-clab.png",
+                imageCaption: "Trải nghiệm tìm hiểu và thưởng thức nông sản tại nhà vườn."
+            },
+
+            {
+                heading: "5. Kết hợp trải nghiệm sông nước và miệt vườn",
+
+                paragraphs: [
+                    "Ngoài tham quan vườn cây, du khách có thể kết hợp trải nghiệm đi thuyền trên sông, khám phá những con rạch nhỏ và quan sát cảnh sinh hoạt của người dân.",
+                    "Sự kết hợp giữa cảnh quan sông nước và không gian nhà vườn tạo nên hành trình đa dạng. Du khách vừa được thư giãn giữa thiên nhiên vừa có cơ hội tìm hiểu đời sống nông nghiệp của vùng đất cù lao.",
+                    "Đối với những người yêu thích chụp ảnh, các khu vườn xanh cũng là không gian lý tưởng để lưu giữ những khoảnh khắc đẹp."
+                ],
+                image: "Images/trai-nghiem-cheo-thuyen-tren-song.jpg",
+                imageCaption: "Khám phá vùng sông nước và những con rạch miền Tây."
+            },
+
+            {
+                heading: "6. Kinh nghiệm tham quan nhà vườn",
+
+                paragraphs: [
+                    "Trước chuyến đi, bạn nên tìm hiểu thời điểm trái cây vào mùa và liên hệ nhà vườn để biết lịch đón khách, dịch vụ cũng như các hoạt động trải nghiệm.",
+                    "Khi tham quan, hãy đi theo lối được hướng dẫn, không tự ý hái trái hoặc làm ảnh hưởng đến cây trồng. Nên chuẩn bị trang phục thoải mái, giày dép dễ di chuyển và mang theo nước uống.",
+                    "Nếu đi cùng gia đình hoặc nhóm đông người, bạn nên thống nhất trước lịch trình để có đủ thời gian trải nghiệm mà không phải di chuyển vội vàng."
+                ]
+            }
+
+        ],
+
+        conclusion: "Vườn cây ăn trái tại Cù lao An Bình mang đến trải nghiệm du lịch gần gũi với thiên nhiên và đời sống nông nghiệp. Không chỉ được ngắm nhìn cảnh đẹp, du khách còn có cơ hội tìm hiểu công việc làm vườn, thưởng thức trái cây theo mùa và cảm nhận sự bình dị của miền Tây.",
+
+        tips: [
+            "Nên tìm hiểu mùa trái cây trước khi đến.",
+            "Liên hệ nhà vườn để xác nhận dịch vụ và giờ đón khách.",
+            "Không tự ý hái trái hoặc làm hư hại cây trồng.",
+            "Chuẩn bị trang phục thoải mái và giày dép dễ di chuyển."
+        ]
+
+    },
+
+
+    // ---------------------------------------------
+    // BÀI 3: ẨM THỰC
+    // ---------------------------------------------
+
+    "am-thuc": {
+
+        category: "ẨM THỰC MIỀN TÂY",
+
+        title: "Hương vị dân dã của vùng đất Vĩnh Long",
+
+        date: "05/12/2026",
+
+        author: "Ban biên tập Vĩnh Long Travel",
+
+        readTime: "8 phút đọc",
+
+        image: "Images/cu-lao-am-thuc.jpg",
+
+        intro: "Một hành trình khám phá miền Tây sẽ chưa thật sự trọn vẹn nếu thiếu những trải nghiệm ẩm thực địa phương. Từ nguyên liệu dân dã của vườn nhà đến nguồn sản vật sông nước, ẩm thực vùng đất Vĩnh Long mang đến hương vị gần gũi, đậm đà và gắn liền với đời sống người dân Nam Bộ.",
+
+        quote: "Ẩm thực miền Tây không chỉ là món ngon trên bàn ăn mà còn là câu chuyện về vùng đất, con người và những giá trị được gìn giữ qua nhiều thế hệ.",
+
+        sections: [
+
+            {
+                heading: "1. Dấu ấn ẩm thực miền Tây",
+
+                paragraphs: [
+                    "Ẩm thực miền Tây được hình thành từ điều kiện tự nhiên phong phú của vùng đồng bằng sông Cửu Long. Sông ngòi, vườn cây và đồng ruộng cung cấp nhiều loại nguyên liệu tươi ngon, góp phần tạo nên sự đa dạng trong bữa ăn hằng ngày.",
+                    "Điểm đặc trưng của món ăn Nam Bộ là sự gần gũi, cách chế biến linh hoạt và hương vị đậm đà. Mỗi món ăn đều gắn với thói quen sinh hoạt và nguồn nguyên liệu sẵn có tại địa phương."
+                ],
+                image: "Images/cu-lao-am-thuc.jpg",
+                imageCaption: "Ẩm thực dân dã là một phần hấp dẫn trong hành trình khám phá miền Tây."
+            },
+
+            {
+                heading: "2. Nguyên liệu tươi ngon từ thiên nhiên",
+
+                paragraphs: [
+                    "Vườn cây, ao hồ và hệ thống sông rạch mang đến nguồn nguyên liệu phong phú cho người dân. Rau xanh, trái cây theo mùa, cá đồng và các sản vật địa phương thường xuất hiện trong những bữa ăn gia đình.",
+                    "Việc tận dụng nguyên liệu sẵn có giúp món ăn giữ được nét tự nhiên và tạo nên sự gắn kết giữa ẩm thực với môi trường sống."
+                ]
+            },
+
+            {
+                heading: "3. Những món ăn mang hương vị quê nhà",
+
+                paragraphs: [
+                    "Khi tìm hiểu ẩm thực Vĩnh Long, du khách có thể khám phá nhiều món ăn quen thuộc của miền Tây như cá kho, canh chua, các món cá đồng, rau vườn và những món ăn chế biến từ nguyên liệu theo mùa.",
+                    "Mỗi món ăn có cách chế biến và nêm nếm riêng. Sự kết hợp giữa vị chua, ngọt, mặn và hương thơm của các loại rau gia vị tạo nên nét đặc trưng trong ẩm thực Nam Bộ.",
+                    "Tùy từng địa điểm phục vụ, du khách có thể lựa chọn những món ăn phù hợp với sở thích và khẩu vị của mình."
+                ],
+                image: "Images/lau-cu-lao.jpg",
+                imageCaption: "Những bữa ăn dân dã mang đậm phong vị miền Tây."
+            },
+
+            {
+                heading: "4. Trái cây miệt vườn – Hương vị ngọt lành",
+
+                paragraphs: [
+                    "Bên cạnh những món ăn truyền thống, trái cây cũng là điểm nhấn không thể thiếu khi nhắc đến vùng đất miệt vườn. Những loại trái cây theo mùa mang hương vị tự nhiên và thường được thưởng thức trực tiếp hoặc chế biến thành các món tráng miệng.",
+                    "Du khách có thể kết hợp tham quan nhà vườn, tìm hiểu mùa vụ và thưởng thức trái cây tại các điểm đón khách. Đây là trải nghiệm giúp chuyến đi thêm phong phú."
+                ],
+                image: "Images/chom-chom-cu-lao-an-binh.jpg",
+                imageCaption: "Trái cây theo mùa là món quà đặc trưng của vùng miệt vườn."
+            },
+
+            {
+                heading: "5. Thưởng thức ẩm thực trong không gian nhà vườn",
+
+                paragraphs: [
+                    "Thưởng thức món ăn giữa không gian xanh mát của nhà vườn mang lại cảm giác thư thái và gần gũi. Tiếng gió, bóng cây và không khí trong lành khiến bữa ăn trở thành một trải nghiệm đáng nhớ.",
+                    "Đây cũng là dịp để du khách tìm hiểu cách người dân địa phương lựa chọn nguyên liệu, chế biến món ăn và chia sẻ những câu chuyện về văn hóa ẩm thực.",
+                    "Nếu đi theo nhóm, bạn có thể lựa chọn các điểm phục vụ có không gian phù hợp và hỏi trước về thực đơn."
+                ]
+            },
+
+            {
+                heading: "6. Ẩm thực gắn với văn hóa và lòng hiếu khách",
+
+                paragraphs: [
+                    "Trong văn hóa Nam Bộ, bữa ăn không chỉ là thời gian thưởng thức món ngon mà còn là dịp để mọi người gặp gỡ, trò chuyện và chia sẻ. Sự chân thành trong cách đón tiếp khách đã góp phần tạo nên nét đẹp riêng của ẩm thực miền Tây.",
+                    "Nhiều món ăn truyền thống được lưu giữ qua cách chế biến của gia đình và cộng đồng địa phương. Mỗi món ăn vì vậy không chỉ có giá trị về hương vị mà còn chứa đựng những câu chuyện về quê hương."
+                ]
+            },
+
+            {
+                heading: "7. Gợi ý để có trải nghiệm ẩm thực trọn vẹn",
+
+                paragraphs: [
+                    "Du khách nên tìm hiểu trước thực đơn, giá cả và dịch vụ tại địa điểm dự định ghé thăm. Nếu đi theo nhóm đông người, việc đặt trước sẽ giúp nhà vườn hoặc cơ sở phục vụ chuẩn bị chu đáo hơn.",
+                    "Hãy ưu tiên thưởng thức món ăn theo mùa, hỏi rõ thành phần nếu có yêu cầu riêng về ăn uống và lựa chọn lượng thức ăn phù hợp để tránh lãng phí.",
+                    "Đừng quên tìm hiểu thêm về những sản phẩm địa phương để có thể lựa chọn quà mang về sau chuyến đi."
+                ]
+            }
+
+        ],
+
+        conclusion: "Ẩm thực Vĩnh Long là sự hòa quyện giữa nguồn nguyên liệu phong phú, cách chế biến dân dã và sự hiếu khách của người dân. Khám phá những món ăn địa phương không chỉ giúp chuyến đi thêm trọn vẹn mà còn là cách để hiểu hơn về văn hóa và cuộc sống miền Tây.",
+
+        tips: [
+            "Tìm hiểu thực đơn và giá cả trước khi sử dụng dịch vụ.",
+            "Ưu tiên món ăn theo mùa và sản vật địa phương.",
+            "Thông báo trước nếu có yêu cầu riêng về ăn uống.",
+            "Không lãng phí thức ăn và giữ gìn vệ sinh nơi dùng bữa."
+        ]
+
+    }
+
+};
+
+
+// =================================================
+// LẤY BÀI VIẾT THEO ĐƯỜNG DẪN
+// =================================================
+
+const params = new URLSearchParams(window.location.search);
+const articleId = params.get("id");
+
+const article = articles[articleId];
+
+const articleContent = document.getElementById("articleContent");
+const relatedArticle = document.getElementById("relatedArticle");
+
+
+// =================================================
+// HIỂN THỊ BÀI VIẾT
+// =================================================
+
+if (article) {
+
+    let sectionsHTML = "";
+
+    article.sections.forEach((section, index) => {
+
+        let paragraphsHTML = "";
+
+        section.paragraphs.forEach(paragraph => {
+            paragraphsHTML += `<p>${paragraph}</p>`;
+        });
+
+        let imageHTML = "";
+
+        if (section.image) {
+            imageHTML = `
+                <figure class="content-figure">
+
+                    <img
+                        src="${section.image}"
+                        alt="${section.heading}"
+                        onerror="this.parentElement.style.display='none'"
+                    >
+
+                    <figcaption>
+                        ${section.imageCaption || ""}
+                    </figcaption>
+
+                </figure>
+            `;
+        }
+
+        sectionsHTML += `
+            <section class="article-section">
+
+                <h2>${section.heading}</h2>
+
+                ${paragraphsHTML}
+
+                ${imageHTML}
+
+            </section>
+        `;
+
+    });
+
+
+    let tipsHTML = "";
+
+    article.tips.forEach(tip => {
+        tipsHTML += `
+            <li>
+                <i class="fa-solid fa-circle-check"></i>
+                <span>${tip}</span>
+            </li>
+        `;
+    });
+
+
+    articleContent.innerHTML = `
+
+        <div class="article-category">
+            <i class="fa-solid fa-leaf"></i>
+            ${article.category}
+        </div>
+
+        <h1 class="article-title">
+            ${article.title}
+        </h1>
+
+        <div class="article-meta">
+
+            <span>
+                <i class="fa-regular fa-calendar"></i>
+                ${article.date}
+            </span>
+
+            <span>
+                <i class="fa-solid fa-user"></i>
+                ${article.author}
+            </span>
+
+            <span>
+                <i class="fa-regular fa-clock"></i>
+                ${article.readTime}
+            </span>
+
+        </div>
+
+
+        <figure class="main-image">
+
+            <img
+                src="${article.image}"
+                alt="${article.title}"
+                onerror="this.style.display='none'"
+            >
+
+            <figcaption>
+                Khám phá vẻ đẹp và những trải nghiệm đáng nhớ tại Cù lao An Bình.
+            </figcaption>
+
+        </figure>
+
+
+        <div class="article-intro">
+            ${article.intro}
+        </div>
+
+
+        <div class="article-body">
+
+            ${sectionsHTML}
+
+        </div>
+
+
+        <blockquote class="article-quote">
+
+            <i class="fa-solid fa-quote-left"></i>
+
+            <p>${article.quote}</p>
+
+        </blockquote>
+
+
+        <section class="tips-box">
+
+            <div class="tips-heading">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <div>
+                    <h2>Gợi ý dành cho du khách</h2>
+                    <p>Một vài lưu ý giúp chuyến đi của bạn trọn vẹn hơn</p>
+                </div>
+
+            </div>
+
+            <ul>
+                ${tipsHTML}
+            </ul>
+
+        </section>
+
+
+        <div class="article-conclusion">
+
+            <div class="conclusion-icon">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div>
+                <h2>Lời kết</h2>
+                <p>${article.conclusion}</p>
+            </div>
+
+        </div>
+
+
+        <div class="article-share">
+
+            <span>Chia sẻ bài viết</span>
+
+            <button onclick="copyArticleLink()" type="button">
+                <i class="fa-solid fa-link"></i>
+                Sao chép liên kết
+            </button>
+
+        </div>
+
+    `;
+
+
+    // CẬP NHẬT TIÊU ĐỀ TAB TRÌNH DUYỆT
+    document.title = article.title + " - Vĩnh Long Travel";
+
+
+    // =================================================
+    // CHỈ HIỂN THỊ MỘT BÀI VIẾT LIÊN QUAN
+    // =================================================
+
+    const relatedText = {
+
+        "van-hoa": {
+            title: "Nét đẹp văn hóa miệt vườn Cù lao An Bình",
+            intro: "Tìm hiểu đời sống, phong tục và nét văn hóa bình dị của người dân miền Tây.",
+            image: "Images/cu-lao-miet-vuon.jpg",
+            category: "VĂN HÓA"
+        },
+
+        "vuon-trai-cay": {
+            title: "Khám phá vườn cây ăn trái tại Cù lao An Bình",
+            intro: "Trải nghiệm không gian xanh mát và tìm hiểu những khu vườn trái cây miền Tây.",
+            image: "Images/cu-lao-vuon-trai-cay.jpg",
+            category: "DU LỊCH SINH THÁI"
+        },
+
+        "am-thuc": {
+            title: "Hương vị dân dã của vùng đất Vĩnh Long",
+            intro: "Khám phá những món ăn gần gũi và nét đặc sắc trong văn hóa ẩm thực Nam Bộ.",
+            image: "Images/cu-lao-am-thuc.jpg",
+            category: "ẨM THỰC"
+        }
+
+    };
+
+
+    const related = relatedText[articleId];
+
+    relatedArticle.innerHTML = `
+
+        <a href="cu-lao-an-binh.html#bai-viet" class="related-card">
+
+            <img
+                src="${related.image}"
+                alt="${related.title}"
+                onerror="this.style.display='none'"
+            >
+
+            <div class="related-content">
+
+                <span>${related.category}</span>
+
+                <h3>${related.title}</h3>
+
+                <p>${related.intro}</p>
+
+                <strong>
+                    Khám phá thêm
+                    <i class="fa-solid fa-arrow-right"></i>
+                </strong>
+
+            </div>
+
+        </a>
+
+    `;
+
+} else {
+
+    articleContent.innerHTML = `
+
+        <div class="not-found">
+
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+
+            <h1>Không tìm thấy bài viết</h1>
+
+            <p>
+                Nội dung bạn đang tìm kiếm không tồn tại
+                hoặc đường dẫn chưa chính xác.
+            </p>
+
+            <a href="cu-lao-an-binh.html#bai-viet">
+                Quay lại trang Cù lao An Bình
+            </a>
+
+        </div>
+
+    `;
+
+    relatedArticle.innerHTML = "";
+
+}
+
+
+// =================================================
+// CHỨC NĂNG SAO CHÉP LIÊN KẾT
+// =================================================
+
+function copyArticleLink() {
+
+    if (navigator.clipboard && window.isSecureContext) {
+
+        navigator.clipboard.writeText(window.location.href)
+            .then(() => {
+                alert("Đã sao chép liên kết bài viết!");
+            })
+            .catch(() => {
+                alert("Không thể sao chép tự động. Hãy sao chép đường dẫn trên trình duyệt.");
+            });
+
+    } else {
+
+        alert("Bạn hãy sao chép đường dẫn trên thanh địa chỉ trình duyệt.");
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1012 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vĩnnh Long Travel - Khám phá miền đất phương Nam</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+        :root {
+            --main-color: #168568;
+            --dark-green: #105d49;
+            --light-green: #eaf6f0;
+            --text-color: #333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: var(--text-color);
+            background: #fff;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* MENU */
+        .navbar {
+            padding: 15px 0;
+            background: white;
+            z-index: 1000;
+        }
+
+        .navbar-brand {
+            color: var(--main-color) !important;
+            font-size: 23px;
+            font-weight: 800;
+        }
+
+        .navbar .nav-link {
+            color: #333;
+            font-weight: 500;
+            margin: 0 5px;
+            transition: 0.3s;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: var(--main-color);
+        }
+
+        .btn-main {
+            background: var(--main-color);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 11px 22px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-main:hover {
+            background: var(--dark-green);
+            color: white;
+        }
+
+        /* BANNER */
+        .hero {
+            min-height: 580px;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.48),
+                                rgba(0, 0, 0, 0.48)),
+                url("Images/du-lich-vinh-long.jpg")
+                center/cover no-repeat;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            margin: auto;
+            padding: 70px 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(34px, 5vw, 58px);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        /* TÌM KIẾM */
+        .search-box {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 15px;
+            background: white;
+            border-radius: 12px;
+            display: flex;
+            gap: 10px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .search-box input {
+            flex: 1;
+            min-width: 0;
+            border: none;
+            outline: none;
+            padding: 12px;
+            color: #333;
+        }
+
+        /* TIÊU ĐỀ SECTION */
+        .section-padding {
+            padding: 75px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--dark-green);
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            color: #777;
+            margin-bottom: 0;
+        }
+
+        /* DANH MỤC */
+        .category-card {
+            display: block;
+            text-align: center;
+            background: white;
+            padding: 25px 12px;
+            border-radius: 12px;
+            border: 1px solid #eee;
+            color: #333;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            color: var(--main-color);
+        }
+
+        .category-icon {
+            width: 65px;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--light-green);
+            color: var(--main-color);
+            border-radius: 50%;
+            font-size: 25px;
+            margin: 0 auto 15px;
+        }
+
+        .category-card h5 {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 0;
+        }
+
+        /* ĐỊA ĐIỂM */
+        .destination-card {
+            height: 100%;
+            background: white;
+            border-radius: 13px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.13);
+        }
+
+        .destination-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .destination-content {
+            padding: 20px;
+        }
+
+        .destination-content h5 {
+            color: var(--dark-green);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .destination-content p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .destination-location {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .destination-location i {
+            color: var(--main-color);
+        }
+
+        .text-main {
+            color: var(--main-color);
+        }
+
+        /* KHÁM PHÁ */
+        .explore-section {
+            background: var(--light-green);
+        }
+
+        .explore-card {
+            position: relative;
+            height: 300px;
+            border-radius: 13px;
+            overflow: hidden;
+        }
+
+        .explore-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .explore-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .explore-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: end;
+            padding: 25px;
+            color: white;
+            background: linear-gradient(transparent, rgba(0,0,0,0.75));
+        }
+
+        .explore-overlay h4 {
+            font-weight: 700;
+        }
+
+        /* GIỚI THIỆU */
+        .about-image {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+
+        .about-content h2 {
+            color: var(--dark-green);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            line-height: 1.8;
+            color: #666;
+        }
+
+        /* BLOG */
+        .blog-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            height: 100%;
+            background: white;
+        }
+
+        .blog-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .blog-content {
+            padding: 20px;
+        }
+
+        .blog-content h5 {
+            font-weight: 700;
+            color: var(--dark-green);
+        }
+
+        .blog-content p {
+            font-size: 14px;
+            color: #777;
+            line-height: 1.6;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #104c3e;
+            color: white;
+            padding: 55px 0 20px;
+        }
+
+        footer h5 {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        footer p,
+        footer a {
+            color: #d6e8df;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            margin-top: 30px;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+            /* =====================================
+   NÚT TÌM HIỂU VỀ CHÚNG TÔI
+===================================== */
+
+.about-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 26px;
+    margin-top: 18px;
+
+    background: #168568;
+    color: #ffffff !important;
+
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none !important;
+
+    border: 2px solid #168568;
+    border-radius: 9px;
+
+    transition: all 0.3s ease;
+}
+
+.about-button:hover {
+    background: #105744;
+    border-color: #105744;
+    color: #ffffff !important;
+
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+}
+    </style>
+</head>
+<body>
+
+<!-- ================= MENU ================= -->
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <i class="fa-solid fa-leaf"></i>
+            VĨNH LONG TRAVEL
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainMenu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Trang chủ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="tim-kiem.html">Tìm kiếm</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="kham-pha.html">Khám phá</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="ban-do.html">Bản đồ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="blog-du-lich.html">Blog du lịch</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gioi-thieu.html">Giới thiệu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="dang-nhap.html">
+                        <i class="fa-regular fa-user"></i> Tài khoản
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-2">
+                    <a href="dang-nhap.html" class="btn btn-main">
+                        Đăng nhập
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= BANNER ================= -->
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <h1>Khám phá vẻ đẹp du lịch Vĩnh Long</h1>
+
+            <p>
+                Về miền sông nước, trải nghiệm miệt vườn xanh mát,
+                khám phá văn hóa, con người và những nét đẹp đặc trưng
+                của vùng đất Vĩnh Long.
+            </p>
+
+            <a href="kham-pha.html" class="btn btn-main mb-4">
+                Khám phá ngay
+                <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+
+            <!-- FORM TÌM KIẾM -->
+            <form class="search-box" action="tim-kiem.html" method="GET">
+
+                <input type="text"
+                       name="keyword"
+                       placeholder="Bạn muốn khám phá địa điểm nào?">
+
+                <button type="submit" class="btn btn-main">
+                    <i class="fa-solid fa-magnifying-glass me-2"></i>
+                    Tìm kiếm
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= DANH MỤC DU LỊCH ================= -->
+<section class="section-padding">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Khám phá theo loại hình</h2>
+            <p>Lựa chọn loại hình du lịch mà bạn yêu thích</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-6 col-md-4 col-lg">
+                <a href="tim-kiem.html?category=sinh-thai" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <h5>Sinh thái - Miệt vườn</h5>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg">
+                <a href="tim-kiem.html?category=van-hoa" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h5>Văn hóa - Lịch sử</h5>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg">
+                <a href="tim-kiem.html?category=lang-nghe" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-hammer"></i>
+                    </div>
+                    <h5>Làng nghề</h5>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg">
+                <a href="tim-kiem.html?category=tam-linh" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-place-of-worship"></i>
+                    </div>
+                    <h5>Tâm linh</h5>
+                </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg">
+                <a href="tim-kiem.html?category=cong-dong" class="category-card">
+                    <div class="category-icon">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h5>Du lịch cộng đồng</h5>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= ĐỊA ĐIỂM NỔI BẬT ================= -->
+<section class="section-padding bg-light">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Địa điểm du lịch nổi bật</h2>
+            <p>Những điểm đến hấp dẫn không thể bỏ qua tại Vĩnh Long</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Địa điểm 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="destination-card">
+
+                    <img src="Images/Con_Phung.jpg"
+                         alt="Khu du lịch Cồn Phụng">
+
+                    <div class="destination-content">
+
+                        <h5>Khu du lịch Cồn Phụng</h5>
+
+                        <div class="destination-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Vĩnh Long
+                        </div>
+
+                        <p>
+                            Trải nghiệm không gian thiên nhiên xanh mát,
+                            khám phá nét đặc trưng của miền sông nước.
+                        </p>
+
+                        <a href="con-phung.html" class="text-main fw-bold">
+                            Xem chi tiết
+                            <i class="fa-solid fa-arrow-right ms-1"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Địa điểm 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="destination-card">
+
+                    <img src="Images/phong-canh-ao-ba-om.jpg"
+                         alt="Cảnh sông nước">
+
+                    <div class="destination-content">
+
+                        <h5>Ao bà om</h5>
+
+                        <div class="destination-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Khu vực Vĩnh Long
+                        </div>
+
+                        <p>
+                            Tham quan và tìm hiểu về sự giao thoa độc đáo giữa 
+                            thiên nhiên nguyên sơ, văn hóa Khmer đặc trưng và ẩm thực địa phương.
+                        </p>
+
+                        <a href="ao-ba-om.html" class="text-main fw-bold">
+                            Xem chi tiết
+                            <i class="fa-solid fa-arrow-right ms-1"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Địa điểm 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="destination-card">
+
+                    <img src="Images/du-lich-mang-thit.jpg"
+                         alt="Vẻ đẹp lưu dấu thời gian">
+
+                    <div class="destination-content">
+
+                        <h5>Lò gạch Mang Thít</h5>
+
+                        <div class="destination-location">
+                            <i class="fa-solid fa-location-dot"></i>
+                            Vĩnh Long
+                        </div>
+
+                        <p>
+                            Mang vẻ đẹp độc đáo
+                            nơi vẫn giũ nguyên những giá trị văn hóa.
+                        </p>
+
+                        <a href="lo-gach-mang-thit.html" class="text-main fw-bold">
+                            Xem chi tiết
+                            <i class="fa-solid fa-arrow-right ms-1"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="tim-kiem.html" class="btn btn-main">
+                Xem tất cả địa điểm
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= KHÁM PHÁ VĨNH LONG ================= -->
+<section class="section-padding explore-section">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Khám phá vùng đất Vĩnh Long</h2>
+            <p>Mỗi vùng đất là một trải nghiệm, mỗi hành trình là một kỷ niệm</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <a href="kham-pha.html" class="explore-card d-block">
+
+                    <img src="Images/mien-tay-song-nuoc.jpg"
+                         alt="Khám phá thiên nhiên">
+
+                    <div class="explore-overlay">
+                        <div>
+                            <h4>Thiên nhiên</h4>
+                            <p>Khám phá cảnh sắc miền sông nước</p>
+                        </div>
+                    </div>
+
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="kham-pha.html" class="explore-card d-block">
+
+                    <img src="Images/le-hoi-vinh-long-thumb.jpg"
+                         alt="Khám phá văn hóa">
+
+                    <div class="explore-overlay">
+                        <div>
+                            <h4>Văn hóa</h4>
+                            <p>Tìm hiểu bản sắc văn hóa địa phương</p>
+                        </div>
+                    </div>
+
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <a href="kham-pha.html" class="explore-card d-block">
+
+                    <img src="Images/am-thuc-vinh-long.png"
+                         alt="Khám phá ẩm thực">
+
+                    <div class="explore-overlay">
+                        <div>
+                            <h4>Ẩm thực</h4>
+                            <p>Thưởng thức hương vị miền Tây</p>
+                        </div>
+                    </div>
+
+                </a>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="kham-pha.html" class="btn btn-main">
+                Khám phá thêm
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= GIỚI THIỆU WEBSITE ================= -->
+<section class="section-padding">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <img class="about-image"
+                     src="Images/chao-mung-den-voi-vinh-long.jpg"
+                     alt="Vẻ đẹp thiên nhiên">
+
+            </div>
+
+            <div class="col-lg-6 about-content">
+
+                <h2>Chào mừng đến với Vĩnh Long Travel</h2>
+
+                <p>
+                    Vĩnh Long Travel là website hỗ trợ người dùng tìm kiếm,
+                    khám phá và tra cứu thông tin các địa điểm du lịch
+                    trên địa bàn tỉnh Vĩnh Long sau sáp nhập.
+                </p>
+
+                <p>
+                    Website cung cấp thông tin về địa điểm, hình ảnh,
+                    địa chỉ, loại hình du lịch, mô tả và vị trí trên bản đồ.
+                    Qua đó giúp người dùng dễ dàng lựa chọn điểm đến
+                    phù hợp cho hành trình của mình.
+                </p>
+                <a href="gioi-thieu.html" class="about-button">
+                    Tìm hiểu về chúng tôi
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= BLOG DU LỊCH ================= -->
+<section class="section-padding bg-light">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Cẩm nang du lịch</h2>
+            <p>Những câu chuyện và kinh nghiệm dành cho chuyến đi của bạn</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- BÀI VIẾT 1 -->
+            <div class="col-md-4">
+                <div class="blog-card">
+
+                    <img src="Images/kinh-nghiem-kham-pha-du-lich-mtay.webp"
+                         alt="Kinh nghiệm du lịch">
+
+                    <div class="blog-content">
+                        <small class="text-main">Kinh nghiệm du lịch</small>
+
+                        <h5 class="mt-2">
+                            Kinh nghiệm khám phá miền Tây sông nước
+                        </h5>
+
+                        <p>
+                            Một số gợi ý giúp bạn chuẩn bị hành trình
+                            khám phá miền Tây thuận tiện hơn.
+                        </p>
+
+                        <a href="kinh-nghiem-du-lich.html">
+                            Đọc thêm
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- BÀI VIẾT 2 -->
+            <div class="col-md-4">
+                <div class="blog-card">
+
+                    <img src="Images/vh-khmer.jpg"
+                         alt="Văn hóa địa phương">
+
+                    <div class="blog-content">
+                        <small class="text-main">Văn hóa địa phương</small>
+
+                        <h5 class="mt-2">
+                            Khám phá nét đẹp văn hóa miền Tây
+                        </h5>
+
+                        <p>
+                            Tìm hiểu những nét sinh hoạt và phong tục
+                            đặc trưng của người dân địa phương.
+                        </p>
+
+                        <a href="van-hoa-mien-tay.html">
+                            Đọc thêm
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- BÀI VIẾT 3 -->
+            <div class="col-md-4">
+                <div class="blog-card">
+
+                    <img src="Images/dac_san_mien_tay_song-nuoc.webp"
+                         alt="Ẩm thực miền Tây">
+
+                    <div class="blog-content">
+                        <small class="text-main">Ẩm thực</small>
+
+                        <h5 class="mt-2">
+                            Những hương vị đặc sắc miền sông nước
+                        </h5>
+
+                        <p>
+                            Cùng khám phá những món ăn mang hương vị
+                            đặc trưng của vùng đất phương Nam.
+                        </p>
+
+                       <a href="am-thuc-mien-tay.html">
+                            Đọc thêm
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+            <div class="text-center mt-5">
+            <a href="blog-du-lich.html" class="btn btn-main">
+                Xem tất cả bài viết
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= LỜI MỜI KHÁM PHÁ ================= -->
+<section class="section-padding text-center"
+         style="background: var(--main-color); color: white;">
+
+    <div class="container">
+
+        <h2 class="fw-bold mb-3">
+            Bắt đầu hành trình khám phá Vĩnh Long ngay hôm nay!
+        </h2>
+
+        <p class="mb-4">
+            Tìm kiếm điểm đến yêu thích và lên kế hoạch cho chuyến đi của bạn.
+        </p>
+
+        <a href="tim-kiem.html"
+           class="btn btn-light px-4 py-2 fw-bold"
+           style="color: var(--main-color);">
+            Tìm địa điểm du lịch
+        </a>
+
+    </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+
+                <h5>
+                    <i class="fa-solid fa-leaf"></i>
+                    VĨNH LONG TRAVEL
+                </h5>
+
+                <p>
+                    Website hỗ trợ tìm kiếm và khám phá các địa điểm
+                    du lịch trên địa bàn tỉnh Vĩnh Long sau sáp nhập.
+                </p>
+
+                <p>
+                    Cùng khám phá vẻ đẹp thiên nhiên, văn hóa
+                    và con người miền Tây.
+                </p>
+
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+
+                <h5>Liên kết</h5>
+
+                <p><a href="index.html">Trang chủ</a></p>
+                <p><a href="tim-kiem.html">Tìm kiếm</a></p>
+                <p><a href="kham-pha.html">Khám phá</a></p>
+                <p><a href="gioi-thieu.html">Giới thiệu</a></p>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+
+                <h5>Khám phá</h5>
+
+                <p><a href="ban-do.html">Bản đồ địa điểm</a></p>
+                <p><a href="blog-du-lich.html">Blog du lịch</a></p>
+                <p><a href="ca-nhan.html">Trang cá nhân</a></p>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+
+                <h5>Liên hệ</h5>
+
+                <p>
+                    <i class="fa-solid fa-location-dot me-2"></i>
+                    Tỉnh Vĩnh Long, Việt Nam
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope me-2"></i>
+                    Email liên hệ: example@email.com
+                </p>
+
+                <div class="mt-3">
+                    <a href="#" class="me-3 fs-5">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#" class="me-3 fs-5">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="fs-5">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Vĩnh Long Travel.
+                Website phục vụ mục đích giới thiệu và tra cứu du lịch.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

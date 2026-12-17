@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài khoản - Vĩnh Long Travel</title>
+
+    <link rel="stylesheet" href="css/dang-nhap.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                🌿 VĨNH LONG TRAVEL
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <a href="index.html">Trang chủ</a>
+                <a href="tim-kiem.html">Tìm kiếm</a>
+                <a href="kham-pha.html">Khám phá</a>
+                <a href="ban-do.html">Bản đồ</a>
+                <a href="blog-du-lich.html">Blog du lịch</a>
+                <a href="gioi-thieu.html">Giới thiệu</a>
+                <a href="dang-nhap.html" class="active">Tài khoản</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle"
+                    type="button" aria-label="Mở menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- BANNER -->
+    <section class="account-banner">
+        <div class="banner-overlay"></div>
+
+        <div class="banner-content">
+            <span>VINH LONG TRAVEL</span>
+            <h1>TÀI KHOẢN CỦA BẠN</h1>
+            <p>
+                Đăng nhập để quản lý thông tin và đồng hành
+                cùng những hành trình khám phá Vĩnh Long.
+            </p>
+        </div>
+    </section>
+
+    <!-- NỘI DUNG TÀI KHOẢN -->
+    <main class="account-section">
+        <div class="account-container">
+
+            <!-- ĐĂNG NHẬP / ĐĂNG KÝ -->
+            <section class="auth-card" id="authSection">
+
+                <div class="auth-heading">
+                    <span class="section-label">CHÀO MỪNG BẠN</span>
+
+                    <h2 id="authTitle">
+                        Đăng nhập tài khoản
+                    </h2>
+
+                    <p id="authDescription">
+                        Đăng nhập để quản lý thông tin cá nhân của bạn.
+                    </p>
+                </div>
+
+                <!-- TAB ĐĂNG NHẬP / ĐĂNG KÝ -->
+                <div class="auth-tabs">
+                    <button type="button"
+                            class="auth-tab active"
+                            id="loginTab">
+                        Đăng nhập
+                    </button>
+
+                    <button type="button"
+                            class="auth-tab"
+                            id="registerTab">
+                        Đăng ký
+                    </button>
+                </div>
+
+                <!-- FORM ĐĂNG NHẬP -->
+                <form id="loginForm" class="auth-form">
+
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+
+                        <div class="input-wrap">
+                            <i class="fa-regular fa-envelope input-icon"></i>
+
+                            <input type="email"
+                                   id="loginEmail"
+                                   placeholder="Nhập địa chỉ email"
+                                   autocomplete="email"
+                                   required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Mật khẩu</label>
+
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-lock input-icon"></i>
+
+                            <input type="password"
+                                   id="loginPassword"
+                                   placeholder="Nhập mật khẩu"
+                                   autocomplete="current-password"
+                                   required>
+
+                            <button type="button"
+                                    class="toggle-password"
+                                    data-target="loginPassword"
+                                    aria-label="Hiện hoặc ẩn mật khẩu">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="form-message"
+                       id="loginMessage"
+                       aria-live="polite"></p>
+
+                    <button type="submit" class="submit-btn">
+                        ĐĂNG NHẬP
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <p class="switch-text">
+                        Chưa có tài khoản?
+                        <button type="button" id="goRegister">
+                            Đăng ký ngay
+                        </button>
+                    </p>
+
+                </form>
+
+                <!-- FORM ĐĂNG KÝ -->
+                <form id="registerForm" class="auth-form hidden">
+
+                    <div class="form-group">
+                        <label for="registerName">Họ và tên</label>
+
+                        <div class="input-wrap">
+                            <i class="fa-regular fa-user input-icon"></i>
+
+                            <input type="text"
+                                   id="registerName"
+                                   placeholder="Nhập họ và tên"
+                                   autocomplete="name"
+                                   required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerEmail">Email</label>
+
+                        <div class="input-wrap">
+                            <i class="fa-regular fa-envelope input-icon"></i>
+
+                            <input type="email"
+                                   id="registerEmail"
+                                   placeholder="Nhập địa chỉ email"
+                                   autocomplete="email"
+                                   required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPhone">Số điện thoại</label>
+
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-phone input-icon"></i>
+
+                            <input type="tel"
+                                   id="registerPhone"
+                                   placeholder="Nhập số điện thoại"
+                                   autocomplete="tel">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPassword">Mật khẩu</label>
+
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-lock input-icon"></i>
+
+                            <input type="password"
+                                   id="registerPassword"
+                                   placeholder="Tạo mật khẩu (ít nhất 6 ký tự)"
+                                   autocomplete="new-password"
+                                   minlength="6"
+                                   required>
+
+                            <button type="button"
+                                    class="toggle-password"
+                                    data-target="registerPassword"
+                                    aria-label="Hiện hoặc ẩn mật khẩu">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">
+                            Xác nhận mật khẩu
+                        </label>
+
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-shield-halved input-icon"></i>
+
+                            <input type="password"
+                                   id="confirmPassword"
+                                   placeholder="Nhập lại mật khẩu"
+                                   autocomplete="new-password"
+                                   required>
+                        </div>
+                    </div>
+
+                    <p class="form-message"
+                       id="registerMessage"
+                       aria-live="polite"></p>
+
+                    <button type="submit" class="submit-btn">
+                        TẠO TÀI KHOẢN
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <p class="switch-text">
+                        Đã có tài khoản?
+                        <button type="button" id="goLogin">
+                            Đăng nhập
+                        </button>
+                    </p>
+
+                </form>
+            </section>
+
+            <!-- KHU VỰC HỒ SƠ SAU ĐĂNG NHẬP -->
+            <section class="profile-section hidden" id="profileSection">
+
+                <div class="profile-welcome">
+                    <div class="avatar" id="profileAvatar">U</div>
+
+                    <div>
+                        <span class="section-label">
+                            TÀI KHOẢN CỦA BẠN
+                        </span>
+
+                        <h2>
+                            Xin chào,
+                            <span id="welcomeName">Bạn</span>!
+                        </h2>
+
+                        <p>
+                            Chúc bạn có những hành trình khám phá
+                            Vĩnh Long thật đáng nhớ.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="profile-layout">
+
+                    <!-- MENU TÀI KHOẢN -->
+                    <aside class="profile-sidebar">
+
+                        <button type="button"
+                                class="profile-menu active"
+                                data-panel="personalPanel">
+                            <i class="fa-regular fa-user"></i>
+                            Thông tin cá nhân
+                        </button>
+
+                        <button type="button"
+                                class="profile-menu"
+                                data-panel="passwordPanel">
+                            <i class="fa-solid fa-lock"></i>
+                            Đổi mật khẩu
+                        </button>
+
+                        <button type="button"
+                                class="profile-menu logout-menu"
+                                id="logoutBtn">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            Đăng xuất
+                        </button>
+
+                    </aside>
+
+                    <!-- NỘI DUNG BÊN PHẢI -->
+                    <div class="profile-content">
+
+                        <!-- THÔNG TIN CÁ NHÂN -->
+                        <div class="profile-panel" id="personalPanel">
+
+                            <div class="panel-heading">
+                                <h3>Thông tin cá nhân</h3>
+
+                                <p>
+                                    Quản lý và cập nhật thông tin
+                                    tài khoản của bạn.
+                                </p>
+                            </div>
+
+                            <form id="profileForm">
+
+                                <div class="form-group">
+                                    <label for="profileName">
+                                        Họ và tên
+                                    </label>
+
+                                    <input type="text"
+                                           id="profileName"
+                                           placeholder="Nhập họ và tên"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="profileEmail">
+                                        Email
+                                    </label>
+
+                                    <input type="email"
+                                           id="profileEmail"
+                                           disabled>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="profilePhone">
+                                        Số điện thoại
+                                    </label>
+
+                                    <input type="tel"
+                                           id="profilePhone"
+                                           placeholder="Nhập số điện thoại">
+                                </div>
+
+                                <p class="form-message"
+                                   id="profileMessage"
+                                   aria-live="polite"></p>
+
+                                <button type="submit"
+                                        class="submit-btn profile-save-btn">
+                                    LƯU THAY ĐỔI
+                                </button>
+
+                            </form>
+                        </div>
+
+                        <!-- ĐỔI MẬT KHẨU -->
+                        <div class="profile-panel hidden"
+                             id="passwordPanel">
+
+                            <div class="panel-heading">
+                                <h3>Đổi mật khẩu</h3>
+
+                                <p>
+                                    Đặt mật khẩu mới để bảo vệ
+                                    tài khoản của bạn.
+                                </p>
+                            </div>
+
+                            <form id="passwordForm">
+
+                                <div class="form-group">
+                                    <label for="oldPassword">
+                                        Mật khẩu hiện tại
+                                    </label>
+
+                                    <input type="password"
+                                           id="oldPassword"
+                                           autocomplete="current-password"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="newPassword">
+                                        Mật khẩu mới
+                                    </label>
+
+                                    <input type="password"
+                                           id="newPassword"
+                                           minlength="6"
+                                           autocomplete="new-password"
+                                           required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="confirmNewPassword">
+                                        Xác nhận mật khẩu mới
+                                    </label>
+
+                                    <input type="password"
+                                           id="confirmNewPassword"
+                                           autocomplete="new-password"
+                                           required>
+                                </div>
+
+                                <p class="form-message"
+                                   id="passwordMessage"
+                                   aria-live="polite"></p>
+
+                                <button type="submit"
+                                        class="submit-btn profile-save-btn">
+                                    ĐỔI MẬT KHẨU
+                                </button>
+
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <h3>🌿 VĨNH LONG TRAVEL</h3>
+
+                <p>
+                    Cùng bạn khám phá vẻ đẹp thiên nhiên,
+                    văn hóa và con người Vĩnh Long.
+                </p>
+            </div>
+
+            <div>
+                <h4>Liên kết nhanh</h4>
+                <a href="index.html">Trang chủ</a>
+                <a href="kham-pha.html">Khám phá</a>
+                <a href="blog-du-lich.html">Blog du lịch</a>
+            </div>
+
+            <div>
+                <h4>Hỗ trợ</h4>
+                <a href="gioi-thieu.html">Giới thiệu</a>
+                <a href="dang-nhap.html">Tài khoản</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Vĩnh Long Travel.
+            Khám phá và gìn giữ giá trị quê hương.
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT TÀI KHOẢN -->
+    <script src="js/dang-nhap.js"></script>
+
+</body>
+</html>

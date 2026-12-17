@@ -1,0 +1,485 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bản đồ du lịch - Vĩnh Long Travel</title>
+
+    <link rel="stylesheet" href="css/ban-do.css">
+
+    <!-- Thư viện bản đồ Leaflet -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-container">
+        <a href="index.html" class="logo">🌿 VĨNH LONG TRAVEL</a>
+
+        <nav class="main-nav">
+            <a href="index.html">Trang chủ</a>
+            <a href="tim-kiem.html">Tìm kiếm</a>
+            <a href="kham-pha.html">Khám phá</a>
+            <a href="ban-do.html" class="active">Bản đồ</a>
+            <a href="blog-du-lich.html">Blog du lịch</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+        </nav>
+    </div>
+</header>
+
+<section class="map-hero">
+    <div class="hero-content">
+        <span>VĨNH LONG TRAVEL</span>
+        <h1>BẢN ĐỒ DU LỊCH VĨNH LONG</h1>
+        <p>Khám phá 9 điểm đến nổi bật trên vùng đất Vĩnh Long.</p>
+    </div>
+</section>
+
+<section class="intro-section">
+    <div class="container">
+        <span class="section-label">KHÁM PHÁ MIỀN TÂY</span>
+        <h2>Tìm điểm đến yêu thích của bạn</h2>
+        <p>
+            Khám phá vị trí các địa danh văn hóa, lịch sử, làng nghề,
+            sinh thái và du lịch biển. Bạn có thể chuyển đổi giữa
+            bản đồ vệ tinh và bản đồ đường phố.
+        </p>
+
+        <div class="stats">
+            <div><strong>09</strong><span>Địa điểm du lịch</span></div>
+            <div><strong>04</strong><span>Nhóm trải nghiệm</span></div>
+            <div><strong>01</strong><span>Bản đồ tương tác</span></div>
+        </div>
+    </div>
+</section>
+
+<main class="map-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">BẢN ĐỒ TƯƠNG TÁC</span>
+            <h2>Vị trí 9 điểm đến du lịch</h2>
+            <p>Chọn một địa điểm để xem vị trí trên bản đồ vệ tinh.</p>
+        </div>
+
+        <div class="filter-list">
+            <button class="filter-btn active" data-filter="all">Tất cả</button>
+            <button class="filter-btn" data-filter="van-hoa">Văn hóa - Lịch sử</button>
+            <button class="filter-btn" data-filter="sinh-thai">Sinh thái - Miệt vườn</button>
+            <button class="filter-btn" data-filter="lang-nghe">Làng nghề</button>
+            <button class="filter-btn" data-filter="bien">Du lịch biển</button>
+        </div>
+
+        <div class="map-layout">
+
+            <!-- BẢN ĐỒ -->
+            <section class="map-card">
+                <div class="map-card-header">
+                    <div>
+                        <h3>Bản đồ các điểm đến</h3>
+                        <p>Ảnh vệ tinh và vị trí địa danh</p>
+                    </div>
+                    <span class="online-status">● Bản đồ trực tuyến</span>
+                </div>
+
+                <div id="touristMap"></div>
+
+                <div class="map-footer-note">
+                    📍 Chọn dấu ghim để xem tên, thông tin và chỉ đường.
+                </div>
+            </section>
+
+            <!-- DANH SÁCH ĐỊA ĐIỂM -->
+            <aside class="destination-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Danh sách địa điểm</h3>
+                        <p>Chọn địa điểm muốn khám phá</p>
+                    </div>
+                    <span id="destinationCount">09</span>
+                </div>
+
+                <div id="destinationList" class="destination-list"></div>
+            </aside>
+
+        </div>
+
+        <p class="coordinate-note">
+            <strong>Lưu ý:</strong> Các ghim đại diện cho vị trí địa danh hoặc khu vực tham quan.
+            Với những điểm du lịch trải rộng như Cù Lao An Bình và vùng lò gạch Mang Thít,
+            ghim không đại diện cho toàn bộ ranh giới khu vực.
+        </p>
+
+    </div>
+</main>
+
+<section class="guide-section">
+    <div class="container guide-content">
+        <div>
+            <span class="section-label">BẮT ĐẦU HÀNH TRÌNH</span>
+            <h2>Mỗi điểm đến là một trải nghiệm đáng nhớ</h2>
+            <p>
+                Từ những ngôi chùa Khmer cổ kính, làng nghề gạch gốm
+                đến cù lao xanh mát và bãi biển yên bình,
+                hãy bắt đầu hành trình khám phá Vĩnh Long.
+            </p>
+        </div>
+        <a href="kham-pha.html" class="guide-button">KHÁM PHÁ ĐIỂM ĐẾN →</a>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <div>
+            <a href="index.html" class="footer-logo">🌿 VĨNH LONG TRAVEL</a>
+            <p>Đồng hành cùng bạn trên hành trình khám phá vẻ đẹp miền Tây.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Trang chủ</a>
+            <a href="kham-pha.html">Khám phá</a>
+            <a href="blog-du-lich.html">Blog du lịch</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Vĩnh Long Travel. All rights reserved.
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+
+<script>
+/* =====================================================
+   DỮ LIỆU 9 ĐỊA ĐIỂM DU LỊCH
+   Tọa độ theo thứ tự: vĩ độ (lat), kinh độ (lng)
+===================================================== */
+
+const destinations = [
+    {
+        id: 1,
+        name: "Chùa Âng",
+        category: "van-hoa",
+        type: "Văn hóa - Lịch sử",
+        address: "Khu vực Chùa Âng, phường Nguyệt Hóa, tỉnh Vĩnh Long (Trà Vinh cũ).",
+        description: "Ngôi chùa Khmer cổ kính, nổi bật với kiến trúc và hoa văn truyền thống.",
+        lat: 9.9158,
+        lng: 106.3036,
+        mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Chua+Ang+Nguyet+Hoa+Vinh+Long+Vietnam",
+        icon: "🛕"
+    },
+    {
+        id: 2,
+        name: "Cồn Phụng",
+        category: "sinh-thai",
+        type: "Du lịch sinh thái",
+        address: "Khu du lịch Cồn Phụng, khu vực Phú Túc, tỉnh Vĩnh Long (Bến Tre cũ).",
+        description: "Điểm du lịch trên cù lao sông Tiền, nổi tiếng với trải nghiệm miệt vườn và văn hóa Đạo Dừa.",
+        lat: 10.33363,
+        lng: 106.35728,
+        mapUrl: "https://www.google.com/maps/search/?api=1&query=Khu+du+lich+Con+Phung+Phu+Tuc+Vinh+Long",
+        icon: "🌴"
+    },
+    {
+        id: 3,
+        name: "Ao Bà Om",
+        category: "van-hoa",
+        type: "Văn hóa - Sinh thái",
+        address: "Khu di tích Ao Bà Om, phường Nguyệt Hóa, tỉnh Vĩnh Long (Trà Vinh cũ).",
+        description: "Danh thắng nổi tiếng với mặt ao và những hàng cây cổ thụ có bộ rễ độc đáo.",
+        lat: 9.9180,
+        lng: 106.3040,
+        mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Ao+Ba+Om+Tra+Vinh",
+        icon: "🌳"
+    },
+    {
+        id: 4,
+        name: "Lò gạch Mang Thít",
+        category: "lang-nghe",
+        type: "Làng nghề truyền thống",
+        address: "Khu vực làng nghề gạch gốm Mang Thít, tỉnh Vĩnh Long.",
+        description: "Vùng làng nghề gạch gốm đỏ với nhiều lò gạch truyền thống ven sông, kênh rạch.",
+        lat: 10.22472,
+        lng: 106.06875,
+        mapUrl: "https://www.google.com/maps/search/?api=1&query=Lo+gach+Mang+Thit+Vinh+Long",
+        icon: "🧱",
+        approximate: true
+    },
+    {
+        id: 5,
+        name: "Cù Lao An Bình",
+        category: "sinh-thai",
+        type: "Du lịch sinh thái",
+        address: "Khu vực Cù Lao An Bình, tỉnh Vĩnh Long.",
+        description: "Vùng cù lao xanh với vườn trái cây, homestay và trải nghiệm sông nước.",
+        lat: 10.28874,
+        lng: 105.97670,
+        mapUrl: "https://www.google.com/maps/search/?api=1&query=Cu+Lao+An+Binh+Vinh+Long+Vietnam",
+        icon: "🌿",
+        approximate: true
+    },
+    {
+        id: 6,
+        name: "Nhà cổ Cai Cường",
+        category: "van-hoa",
+        type: "Văn hóa - Kiến trúc",
+        address: "Khu vực xã Bình Hòa Phước, tỉnh Vĩnh Long.",
+        description: "Ngôi nhà cổ có kiến trúc giao thoa Đông - Tây, nằm trên Cù Lao An Bình.",
+        lat: 10.2805677,
+        lng: 106.0056167,
+        mapUrl: "https://www.google.com/maps/search/?api=1&query=Nh%C3%A0+c%E1%BB%95+Cai+C%C6%B0%E1%BB%9Dng+V%C4%A9nh+Long",
+        icon: "🏠"
+    },
+   
+{
+    id: 7,
+    name: "Văn Thánh Miếu",
+    category: "van-hoa",
+    type: "Văn hóa - Lịch sử",
+    address: "Đường Trần Phú, phường Phước Hậu, tỉnh Vĩnh Long.",
+    description: "Di tích văn hóa lịch sử nổi tiếng, được xây dựng từ thế kỷ XIX, gắn liền với truyền thống hiếu học của người dân Vĩnh Long.",
+    lat: 10.2427,
+    lng: 105.9844,
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Van+Thanh+Mieu+Vinh+Long",
+    icon: "🏛️"
+},
+
+    {
+        id: 8,
+        name: "Khu lưu niệm Nguyễn Đình Chiểu",
+        category: "van-hoa",
+        type: "Văn hóa - Lịch sử",
+        address: "Xã Ba Tri, tỉnh Vĩnh Long (Bến Tre cũ).",
+        description: "Khu di tích tưởng niệm nhà thơ, nhà giáo và thầy thuốc Nguyễn Đình Chiểu.",
+        lat: 10.0371,
+        lng: 106.5823,
+        mapUrl: "https://www.google.com/maps/dir/?api=1&destination=10.0371,106.5823",
+        icon: "📜"
+    },
+    {
+        id: 9,
+        name: "Biển Ba Động",
+        category: "bien",
+        type: "Du lịch biển",
+        address: "Khu vực Trường Long Hòa, tỉnh Vĩnh Long (Trà Vinh cũ).",
+        description: "Điểm du lịch ven biển với bãi cát, hàng dương và không gian thoáng đãng.",
+        lat: 9.62472,
+        lng: 106.55917,
+        mapUrl: "https://www.google.com/maps/search/?api=1&query=Bien+Ba+Dong+Truong+Long+Hoa+Vinh+Long",
+        icon: "🏖️"
+    }
+];
+
+/* =====================================================
+   KHỞI TẠO BẢN ĐỒ
+===================================================== */
+
+const map = L.map("touristMap", {
+    center: [10.05, 106.20],
+    zoom: 8,
+    scrollWheelZoom: true
+});
+
+/* Lớp ảnh vệ tinh Esri */
+const satelliteLayer = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    {
+        maxZoom: 19,
+        attribution: "Tiles © Esri, Maxar, Earthstar Geographics"
+    }
+);
+
+/* Lớp tên địa danh trên ảnh vệ tinh */
+const labelsLayer = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+    {
+        maxZoom: 19,
+        attribution: "Labels © Esri"
+    }
+);
+
+/* Bản đồ đường phố để người dùng chuyển đổi khi cần */
+const streetLayer = L.tileLayer(
+    "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    {
+        maxZoom: 19,
+        attribution: "© OpenStreetMap contributors"
+    }
+);
+
+/* Mặc định hiển thị ảnh vệ tinh + tên địa danh */
+satelliteLayer.addTo(map);
+labelsLayer.addTo(map);
+
+/* Bộ chọn lớp bản đồ */
+L.control.layers(
+    {
+        "Ảnh vệ tinh": satelliteLayer,
+        "Bản đồ đường phố": streetLayer
+    },
+    {
+        "Tên địa danh": labelsLayer
+    },
+    {
+        collapsed: false
+    }
+).addTo(map);
+
+/* =====================================================
+   TẠO DẤU GHIM
+===================================================== */
+
+const markers = {};
+
+destinations.forEach(place => {
+
+    const customIcon = L.divIcon({
+        className: "custom-map-marker",
+        html: `<div class="marker-symbol">${place.icon}</div>`,
+        iconSize: [38, 38],
+        iconAnchor: [19, 19],
+        popupAnchor: [0, -18]
+    });
+
+    const marker = L.marker(
+        [place.lat, place.lng],
+        { icon: customIcon }
+    ).addTo(map);
+
+    const caution = place.approximate
+        ? "<p class='popup-warning'>📍 Ghim đại diện khu vực, cần đối chiếu điểm tham quan cụ thể.</p>"
+        : "";
+
+    marker.bindPopup(`
+        <div class="popup-content">
+            <h3>${place.icon} ${place.name}</h3>
+            <p class="popup-type">${place.type}</p>
+            <p>${place.address}</p>
+            <p>${place.description}</p>
+            ${caution}
+            <a target="_blank" rel="noopener"
+               href="${place.mapUrl}">
+               Mở chỉ đường →
+            </a>
+        </div>
+    `);
+
+    markers[place.id] = marker;
+});
+
+/* =====================================================
+   HIỂN THỊ DANH SÁCH ĐỊA ĐIỂM
+===================================================== */
+
+const destinationList = document.getElementById("destinationList");
+const destinationCount = document.getElementById("destinationCount");
+
+function renderDestinations(filter = "all") {
+
+    destinationList.innerHTML = "";
+
+    const filtered = destinations.filter(place =>
+        filter === "all" || place.category === filter
+    );
+
+    destinationCount.textContent =
+        String(filtered.length).padStart(2, "0");
+
+    filtered.forEach(place => {
+
+        const card = document.createElement("article");
+        card.className = "destination-card";
+
+        card.innerHTML = `
+            <div class="destination-icon">${place.icon}</div>
+
+            <div class="destination-info">
+                <span class="destination-type">${place.type}</span>
+                <h4>${place.name}</h4>
+                <p>${place.address}</p>
+
+                ${place.approximate
+                    ? '<small class="approx-label">Ghim đại diện khu vực</small>'
+                    : ''
+                }
+
+                <div class="destination-actions">
+                    <button type="button" class="view-map-btn">
+                        Xem vị trí
+                    </button>
+
+                    <a target="_blank" rel="noopener"
+                       href="${place.mapUrl}">
+                       Tìm trên Google Maps ↗
+                    </a>
+                </div>
+            </div>
+        `;
+
+        card.querySelector(".view-map-btn").addEventListener("click", () => {
+
+            map.flyTo([place.lat, place.lng], 15, {
+                duration: 1.2
+            });
+
+            markers[place.id].openPopup();
+
+            document.querySelectorAll(".destination-card")
+                .forEach(item => item.classList.remove("selected"));
+
+            card.classList.add("selected");
+        });
+
+        destinationList.appendChild(card);
+    });
+}
+
+/* Hiển thị 9 địa điểm ban đầu */
+renderDestinations();
+
+/* =====================================================
+   BỘ LỌC ĐỊA ĐIỂM
+===================================================== */
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        document.querySelectorAll(".filter-btn")
+            .forEach(item => item.classList.remove("active"));
+
+        button.classList.add("active");
+
+        renderDestinations(button.dataset.filter);
+    });
+});
+
+/* =====================================================
+   TỰ ĐỘNG HIỂN THỊ TOÀN BỘ 9 ĐỊA ĐIỂM
+===================================================== */
+
+const allCoordinates = destinations.map(place => [
+    place.lat,
+    place.lng
+]);
+
+map.fitBounds(allCoordinates, {
+    padding: [35, 35]
+});
+
+/* Sửa kích thước bản đồ sau khi trình duyệt hiển thị */
+setTimeout(() => {
+    map.invalidateSize();
+}, 300);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1145 @@
+
+/* =========================================
+   1. CÀI ĐẶT CHUNG
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #30443a;
+    background: #fff;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-kicker {
+    display: inline-block;
+    color: #16845e;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.section-heading {
+    max-width: 780px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: #174b38;
+    font-size: 35px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.section-heading p {
+    color: #75827a;
+    font-size: 15px;
+}
+
+.heading-line {
+    width: 65px;
+    height: 4px;
+    background: #16845e;
+    border-radius: 5px;
+    margin: 22px 0;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.07);
+}
+
+.header-inner {
+    width: 94%;
+    max-width: 1380px;
+    min-height: 78px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    color: #16734e;
+    font-size: 21px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.main-nav a {
+    color: #405248;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #16845e;
+}
+
+
+/* =========================================
+   3. HERO BANNER
+========================================= */
+
+.about-hero {
+    position: relative;
+    min-height: 590px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        url("../Images/mien-tay-song-nuoc.jpg")
+        center 48% / cover no-repeat;
+}
+
+.hero-shade {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 47, 34, 0.91),
+            rgba(9, 70, 48, 0.72),
+            rgba(9, 70, 48, 0.12)
+        );
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    color: #fff;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    color: #c5eed7;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.hero-inner h1 {
+    max-width: 850px;
+    font-size: clamp(36px, 5vw, 62px);
+    line-height: 1.18;
+    margin-bottom: 22px;
+}
+
+.hero-inner p {
+    max-width: 650px;
+    color: #edf5ef;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 23px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    color: #fff;
+    background: #16845e;
+    border: 2px solid #16845e;
+}
+
+.btn-primary:hover {
+    background: #105c41;
+    border-color: #105c41;
+    transform: translateY(-3px);
+}
+
+.btn-light {
+    color: #fff;
+    background: transparent;
+    border: 2px solid #fff;
+}
+
+.btn-light:hover {
+    color: #174b38;
+    background: #fff;
+}
+
+.hero-bottom-note {
+    position: absolute;
+    right: 5%;
+    bottom: 30px;
+    z-index: 2;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hero-bottom-note i {
+    margin-right: 7px;
+    color: #bde8d0;
+}
+
+
+/* =========================================
+   4. BREADCRUMB
+========================================= */
+
+.breadcrumb {
+    background: #f4f8f5;
+    padding: 15px 0;
+}
+
+.breadcrumb .container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: #16845e;
+    font-weight: 700;
+}
+
+.breadcrumb i {
+    color: #a2aea5;
+    font-size: 11px;
+}
+
+.breadcrumb span {
+    color: #75827a;
+}
+
+
+/* =========================================
+   5. GIỚI THIỆU DỰ ÁN
+========================================= */
+
+.intro-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.intro-visual {
+    position: relative;
+    min-width: 0;
+}
+
+.intro-visual > img {
+    height: 510px;
+    border-radius: 15px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.13);
+}
+
+.intro-stamp {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    width: 125px;
+    height: 125px;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    background: rgba(20, 94, 65, 0.88);
+    color: #fff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transform: rotate(-9deg);
+}
+
+.intro-stamp span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.intro-stamp strong {
+    font-size: 16px;
+}
+
+.intro-stamp i {
+    font-size: 17px;
+    margin-top: 4px;
+}
+
+.intro-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    padding: 14px 17px;
+    color: #fff;
+    background: rgba(12, 60, 42, 0.86);
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.intro-caption i {
+    margin-right: 8px;
+}
+
+.intro-copy h2 {
+    color: #174b38;
+    font-size: 36px;
+    line-height: 1.3;
+}
+
+.intro-copy p {
+    color: #6c7b71;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #16845e;
+    font-size: 14px;
+    font-weight: 800;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.text-link:hover {
+    gap: 16px;
+    color: #0d553b;
+}
+
+
+/* =========================================
+   6. THÔNG ĐIỆP
+========================================= */
+
+.quote-section {
+    padding: 75px 20px;
+    background: #174b38;
+    color: #fff;
+    text-align: center;
+}
+
+.quote-content {
+    max-width: 850px;
+}
+
+.quote-icon {
+    color: #8bd4a9;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.quote-content h2 {
+    font-size: 29px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+.quote-content p {
+    color: #bde8d0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-top: 24px;
+}
+
+
+/* =========================================
+   7. BA VÙNG ĐẤT
+========================================= */
+
+.region-section {
+    background: #f5f8f5;
+}
+
+.region-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.region-card {
+    overflow: hidden;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.region-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.1);
+}
+
+.region-image {
+    position: relative;
+    height: 245px;
+    overflow: hidden;
+}
+
+.region-image img {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.region-card:hover .region-image img {
+    transform: scale(1.07);
+}
+
+.region-number {
+    position: absolute;
+    top: 15px;
+    left: 16px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #16845e;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.region-body {
+    padding: 25px;
+}
+
+.region-label {
+    color: #16845e;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.region-body h3 {
+    color: #174b38;
+    font-size: 22px;
+    margin: 9px 0;
+}
+
+.region-body p {
+    color: #738078;
+    font-size: 14px;
+    min-height: 95px;
+}
+
+.region-body a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 16px;
+    color: #16845e;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.region-body a:hover {
+    gap: 15px;
+}
+
+
+/* =========================================
+   8. VĂN HÓA VÀ CON NGƯỜI
+========================================= */
+
+.culture-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.culture-copy h2 {
+    color: #174b38;
+    font-size: 35px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.culture-copy > p {
+    color: #718078;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.culture-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.culture-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.culture-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #16845e;
+    background: #e8f5ed;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.culture-item h3 {
+    color: #174b38;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.culture-item p {
+    color: #75827a;
+    font-size: 13px;
+}
+
+.culture-gallery {
+    position: relative;
+    min-height: 530px;
+}
+
+.culture-gallery img {
+    border-radius: 13px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.culture-img-large {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 78%;
+    height: 400px;
+}
+
+.culture-img-small {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 52%;
+    height: 220px;
+    border: 8px solid #fff;
+}
+
+.culture-note {
+    position: absolute;
+    right: 0;
+    bottom: 25px;
+    padding: 13px 18px;
+    color: #fff;
+    background: #16845e;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.culture-note i {
+    margin-right: 8px;
+}
+
+
+/* =========================================
+   9. LOẠI HÌNH DU LỊCH
+========================================= */
+
+.tourism-section {
+    background: #f5f8f5;
+}
+
+.tourism-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 19px;
+}
+
+.tourism-card {
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 11px;
+    background: #174b38;
+}
+
+.tourism-card img {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.tourism-card:hover img {
+    transform: scale(1.09);
+}
+
+.tourism-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(5, 39, 26, 0.94),
+        rgba(5, 39, 26, 0.05) 80%
+    );
+}
+
+.tourism-content {
+    position: absolute;
+    z-index: 2;
+    left: 20px;
+    right: 20px;
+    bottom: 23px;
+    color: #fff;
+}
+
+.tourism-content span {
+    color: #a8e3bd;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.tourism-content h3 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.tourism-content p {
+    color: #e0ede4;
+    font-size: 12px;
+}
+
+.center-action {
+    text-align: center;
+    margin-top: 38px;
+}
+
+
+/* =========================================
+   10. CHỨC NĂNG WEBSITE
+========================================= */
+
+.project-section {
+    background: #fff;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    padding: 30px 25px;
+    background: #fff;
+    border: 1px solid #e7eee8;
+    border-radius: 11px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #16845e;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
+}
+
+.project-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f5ed;
+    color: #16845e;
+    border-radius: 11px;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    color: #174b38;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #75827a;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   11. HƯỚNG DẪN SỬ DỤNG
+========================================= */
+
+.guide-section {
+    background: #f5f8f5;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.guide-item {
+    position: relative;
+    padding: 30px 20px;
+    text-align: center;
+    background: #fff;
+    border-radius: 11px;
+    border: 1px solid #e9efea;
+}
+
+.guide-number {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    color: #dcebe1;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.guide-icon {
+    width: 65px;
+    height: 65px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #16845e;
+    background: #e8f5ed;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.guide-item h3 {
+    color: #174b38;
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.guide-item p {
+    color: #75827a;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   12. TẦM NHÌN
+========================================= */
+
+.vision-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.vision-card {
+    padding: 36px 27px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e6eee8;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.vision-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.vision-icon {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: #16845e;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.vision-card h3 {
+    color: #174b38;
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.vision-card p {
+    color: #75827a;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   13. LỜI KẾT
+========================================= */
+
+.closing-section {
+    position: relative;
+    min-height: 420px;
+    padding: 85px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        url("../Images/bien-ba-dong-toan-canh.jpg")
+        center / cover no-repeat;
+}
+
+.closing-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 61, 42, 0.86);
+}
+
+.closing-content {
+    position: relative;
+    z-index: 2;
+    max-width: 790px;
+    color: #fff;
+    text-align: center;
+}
+
+.closing-content > span {
+    color: #bcebd0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.closing-content h2 {
+    font-size: 38px;
+    line-height: 1.35;
+    margin: 17px 0;
+}
+
+.closing-content p {
+    color: #e2eee6;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+.site-footer {
+    padding: 65px 0 20px;
+    color: #d9e6dd;
+    background: #123d2d;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.4fr;
+    gap: 35px;
+    padding-bottom: 38px;
+}
+
+.footer-brand {
+    display: inline-block;
+    color: #fff;
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 17px;
+}
+
+.footer-about p {
+    color: #c4d5ca;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.footer-grid h3 {
+    color: #fff;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    display: block;
+    color: #c4d5ca;
+    font-size: 13px;
+    margin-bottom: 11px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #8de0ad;
+    padding-left: 5px;
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #c4d5ca;
+    font-size: 13px;
+    margin-bottom: 13px;
+}
+
+.footer-contact i {
+    color: #8de0ad;
+    margin-top: 5px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 11px;
+}
+
+.footer-social a {
+    width: 37px;
+    height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #123d2d;
+    background: #8de0ad;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: #a9c2b3;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   15. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .header-inner {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 13px 18px;
+    }
+
+    .tourism-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   16. RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .about-hero {
+        min-height: 510px;
+        background-position: center;
+    }
+
+    .hero-inner h1 {
+        font-size: 35px;
+    }
+
+    .hero-inner p {
+        font-size: 14px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .intro-layout,
+    .culture-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .intro-visual > img {
+        height: 340px;
+    }
+
+    .intro-copy h2,
+    .culture-copy h2 {
+        font-size: 28px;
+    }
+
+    .quote-content h2 {
+        font-size: 22px;
+    }
+
+    .region-grid,
+    .project-grid,
+    .vision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .region-body p {
+        min-height: auto;
+    }
+
+    .culture-gallery {
+        min-height: 380px;
+    }
+
+    .culture-img-large {
+        height: 290px;
+    }
+
+    .culture-img-small {
+        height: 160px;
+    }
+
+    .tourism-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tourism-card {
+        height: 330px;
+    }
+
+    .guide-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .closing-content h2 {
+        font-size: 28px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .main-nav {
+        gap: 10px 13px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+}

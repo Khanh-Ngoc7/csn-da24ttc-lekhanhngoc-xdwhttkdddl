@@ -1,0 +1,1296 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+/* =========================
+   1. CÀI ĐẶT CHUNG
+========================= */
+
+:root {
+    --green: #16866e;
+    --dark-green: #104b38;
+    --deep-green: #0b3025;
+    --gold: #e5ae56;
+    --light-bg: #f6f8f5;
+    --text: #263c32;
+    --gray: #758179;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   2. HEADER
+========================= */
+
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(255,255,255,.98);
+    box-shadow: 0 3px 18px rgba(0,0,0,.06);
+}
+
+.main-header .navbar {
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.main-header .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--green);
+    font-size: 23px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.main-header .logo i {
+    color: #f1a33d;
+}
+
+.main-header nav {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.main-header nav a {
+    color: #39483f;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.main-header nav a:hover {
+    color: var(--green);
+}
+
+.header-btn {
+    background: var(--green);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.header-btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    color: var(--green);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* =========================
+   3. BANNER
+========================= */
+
+.hero {
+    position: relative;
+    min-height: 540px;
+    height: 540px;
+    display: flex;
+    align-items: center;
+
+    background:
+        url("../Images/khu-di-tich-ao-ba-om.jpg")
+        center 55% / cover no-repeat;
+
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(5,43,31,.91) 0%,
+        rgba(5,43,31,.73) 43%,
+        rgba(5,43,31,.18) 100%
+    );
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    max-width: 600px;
+    text-align: left;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 30px;
+    background: rgba(255,255,255,.18);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(48px, 6vw, 72px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin: 22px 0 12px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero-content > p {
+    max-width: 570px;
+    color: #eef5f0;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 22px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--green);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #0c6b55;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background: white;
+    color: var(--dark-green);
+}
+
+.btn-secondary:hover {
+    background: var(--gold);
+}
+
+.hero-location {
+    margin-top: 22px;
+    font-size: 12px;
+    color: white;
+    font-weight: 600;
+}
+
+.hero-location i {
+    color: var(--gold);
+    margin-right: 6px;
+}
+
+/* =========================
+   4. THANH ĐIỂM NỔI BẬT
+========================= */
+
+.feature-bar {
+    position: absolute;
+    z-index: 5;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 84%;
+    max-width: 1100px;
+    min-height: 85px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 20px;
+
+    padding: 17px 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.12);
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.feature-item > i {
+    color: var(--green);
+    font-size: 25px;
+    min-width: 28px;
+}
+
+.feature-item h4 {
+    color: #293b31;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.feature-item p {
+    color: #8a948d;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* =========================
+   5. TIÊU ĐỀ CÁC SECTION
+========================= */
+
+.section {
+    padding: 90px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    color: var(--dark-green);
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 12px 0;
+    line-height: 1.3;
+}
+
+.section-title > p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.line {
+    width: 60px;
+    height: 3px;
+    margin: 17px auto;
+    background: var(--gold);
+}
+
+/* =========================
+   6. GIỚI THIỆU
+========================= */
+
+.intro {
+    padding-top: 120px;
+    background: white;
+}
+
+.intro-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.section-label {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.intro-text h2 {
+    color: var(--dark-green);
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    line-height: 1.4;
+    margin: 18px 0;
+}
+
+.line-left {
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin-bottom: 25px;
+}
+
+.intro-text p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.intro-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: 12px;
+    transition: .3s;
+}
+
+.intro-link:hover {
+    color: var(--gold);
+}
+
+.intro-photo {
+    position: relative;
+    height: 440px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.12);
+}
+
+.intro-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.intro-photo:hover img {
+    transform: scale(1.06);
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(0,0,0,.8)
+    );
+}
+
+.photo-caption span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.photo-caption h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+.photo-caption p {
+    font-size: 12px;
+}
+
+/* =========================
+   7. CÁC THẺ ĐỊA ĐIỂM
+========================= */
+
+.explore {
+    background: var(--light-bg);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    overflow: hidden;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 22px rgba(0,0,0,.06);
+    transition: .35s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    color: var(--dark-green);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.card-content .read-more {
+    display: inline-block;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+    margin-top: 17px;
+}
+
+/* =========================
+   8. THƯ VIỆN ẢNH
+========================= */
+
+.gallery-section {
+    background: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 230px 230px;
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery-large {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    background: linear-gradient(
+        transparent,
+        rgba(0,0,0,.65)
+    );
+}
+
+/* =========================
+   9. VĂN HÓA KHMER
+========================= */
+
+.culture {
+    background:
+        linear-gradient(
+            rgba(8,48,34,.87),
+            rgba(8,48,34,.87)
+        ),
+        url("images/van-hoa-khmer.jpg")
+        center / cover no-repeat fixed;
+
+    color: white;
+    text-align: center;
+}
+
+.culture-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.culture .sub-title {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.culture h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    margin: 20px 0;
+}
+
+.culture p {
+    color: #e0e9e2;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.culture .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 25px;
+    background: var(--gold);
+    color: var(--deep-green);
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 5px;
+}
+
+/* =========================
+   10. ĐỊA ĐIỂM LÂN CẬN
+========================= */
+
+.nearby-section {
+    background: var(--light-bg);
+}
+
+/* =========================
+   11. KINH NGHIỆM
+========================= */
+
+.information {
+    background: white;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-box {
+    padding: 35px 28px;
+    background: #f6f8f5;
+    border-radius: 9px;
+    border-bottom: 3px solid var(--gold);
+    transition: .3s;
+}
+
+.info-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(0,0,0,.08);
+}
+
+.info-box > i {
+    color: var(--green);
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.info-box h3 {
+    color: var(--dark-green);
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.info-box p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================
+   12. BẢN ĐỒ
+========================= */
+
+.map-section {
+    padding: 90px 0;
+    background: var(--light-bg);
+}
+
+.map-content {
+    display: grid;
+    grid-template-columns: .8fr 1.5fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.map-info {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+}
+
+.map-info .sub-title {
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.map-info h3 {
+    color: var(--dark-green);
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin: 15px 0 22px;
+}
+
+.map-info p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-bottom: 18px;
+    line-height: 1.9;
+}
+
+.map-info p i {
+    color: var(--green);
+    margin-right: 8px;
+}
+
+.map-btn {
+    display: inline-block;
+    padding: 14px 20px;
+    margin-top: 12px;
+    background: var(--green);
+    color: white;
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.map-btn:hover {
+    background: var(--gold);
+    color: var(--dark-green);
+}
+
+.map-frame {
+    overflow: hidden;
+    min-height: 400px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+}
+
+.map-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    border: none;
+}
+
+/* =========================
+   13. LIÊN HỆ
+========================= */
+
+.contact {
+    padding: 85px 0;
+    background:
+        linear-gradient(
+            rgba(9,58,40,.9),
+            rgba(9,58,40,.9)
+        ),
+        url("images/ao-ba-om-banner.jpg")
+        center / cover no-repeat;
+
+    text-align: center;
+    color: white;
+}
+
+.contact .sub-title {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.contact h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin: 18px 0;
+}
+
+.contact p {
+    color: #e1ebe3;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.contact .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gold);
+    color: var(--dark-green);
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.contact .btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   14. FOOTER
+========================= */
+
+footer {
+    background: #102f24;
+    color: white;
+    padding: 55px 0 25px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 35px;
+    text-align: left;
+}
+
+.footer-about h2 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: #c6d3c9;
+    font-size: 13px;
+    max-width: 330px;
+    line-height: 1.9;
+}
+
+.footer-links h3 {
+    color: var(--gold);
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.footer-links a {
+    display: block;
+    color: #c6d3c9;
+    font-size: 13px;
+    margin: 10px 0;
+    transition: .3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding-top: 20px;
+    text-align: center;
+    color: #aebdb1;
+    font-size: 12px;
+}
+
+/* =========================
+   15. NÚT LÊN ĐẦU TRANG
+========================= */
+
+#backToTop {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 999;
+
+    width: 45px;
+    height: 45px;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+    font-size: 16px;
+
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+#backToTop.show {
+    display: flex;
+}
+
+/* =========================
+   16. HIỆU ỨNG CHUYỂN ĐỘNG
+========================= */
+
+.btn-primary,
+.btn-secondary,
+.header-btn,
+.map-btn,
+.card,
+.info-box {
+    transition: all .3s ease;
+}
+
+/* =========================
+   17. RESPONSIVE TABLET
+========================= */
+
+@media(max-width: 1000px) {
+
+    .main-header nav {
+        gap: 12px;
+    }
+
+    .main-header nav a {
+        font-size: 10px;
+    }
+
+    .feature-bar {
+        width: 92%;
+    }
+
+    .intro-layout {
+        gap: 35px;
+    }
+
+    .intro-text h2 {
+        font-size: 32px;
+    }
+}
+
+/* =========================
+   18. RESPONSIVE MOBILE
+========================= */
+
+@media(max-width: 768px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .main-header .navbar {
+        min-height: 70px;
+    }
+
+    .main-header .logo {
+        font-size: 20px;
+    }
+
+    .header-btn {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .main-header nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        box-shadow: 0 10px 20px rgba(0,0,0,.1);
+    }
+
+    .main-header nav.active {
+        display: flex;
+    }
+
+    .main-header nav a {
+        padding: 14px 20px;
+        border-top: 1px solid #eee;
+        font-size: 12px;
+    }
+
+    .hero {
+        height: 560px;
+        min-height: 560px;
+        background-attachment: scroll;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+    }
+
+    .feature-bar {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        transform: none;
+
+        width: 90%;
+        margin: -25px auto 0;
+
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .intro {
+        padding-top: 65px;
+    }
+
+    .intro-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .intro-photo {
+        height: 330px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 180px 180px 180px;
+    }
+
+    .gallery-large {
+        grid-row: auto;
+        grid-column: span 2;
+    }
+
+    .culture h2 {
+        font-size: 32px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .map-content {
+        grid-template-columns: 1fr;
+    }
+
+    .map-frame iframe {
+        min-height: 330px;
+    }
+
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+/* =========================
+   19. RESPONSIVE ĐIỆN THOẠI NHỎ
+========================= */
+
+@media(max-width: 450px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        padding: 12px 14px;
+        font-size: 11px;
+    }
+
+    .feature-bar {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-text h2 {
+        font-size: 29px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 170px 150px 150px;
+    }
+}
+
+/* ================= LỄ HỘI OK OM BOK ================= */
+
+.okombok-section {
+    background: #f5faf6;
+    padding: 90px 0;
+}
+
+.okombok-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-top: 45px;
+}
+
+.okombok-image {
+    height: 480px;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+}
+
+.okombok-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.okombok-image img:hover {
+    transform: scale(1.05);
+}
+
+.okombok-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #125b47;
+    line-height: 1.4;
+    margin: 15px 0 20px;
+}
+
+.okombok-text p {
+    font-size: 15px;
+    color: #626b67;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.okombok-text h4 {
+    color: #16866e;
+    font-size: 18px;
+    margin: 25px 0 15px;
+}
+
+.festival-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.festival-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #45534d;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.festival-list i {
+    color: #d99b32;
+    font-size: 17px;
+    width: 22px;
+}
+
+@media (max-width: 768px) {
+    .okombok-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .okombok-image {
+        height: 300px;
+    }
+
+    .okombok-text h3 {
+        font-size: 24px;
+    }
+}
+/* HOẠT ĐỘNG TẠI AO BÀ OM */
+.activities-section {
+    padding: 80px 0;
+    background: #f8f7f2;
+}
+
+.activities-section .section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.activities-section .section-label {
+    color: #a47b42;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.activities-section .section-heading h2 {
+    font-size: 34px;
+    color: #284b36;
+    margin: 12px 0;
+}
+
+.activities-section .section-heading p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.activity-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.13);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-content {
+    padding: 25px;
+}
+
+.activity-number {
+    color: #a47b42;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.activity-content h3 {
+    color: #284b36;
+    font-size: 21px;
+    margin: 14px 0 10px;
+}
+
+.activity-content p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .activities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-card img {
+        height: 230px;
+    }
+}

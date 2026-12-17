@@ -1,0 +1,712 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cù lao An Bình - Vĩnh Long Travel</title>
+    <link rel="stylesheet" href="css/cu-lao-an-binh.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Thư viện Leaflet -->
+<link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <div class="header-container">
+        <a href="index.html" class="logo">🌿 VĨNH LONG TRAVEL</a>
+
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="tim-kiem.html">Tìm kiếm</a>
+            <a href="kham-pha.html">Khám phá</a>
+            <a href="ban-do.html">Bản đồ</a>
+            <a href="blog-du-lich.html">Blog du lịch</a>
+            <a href="gioi-thieu.html">Giới thiệu</a>
+            <a href="ca-nhan.html">Tài khoản</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ================= BANNER ================= -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <span class="hero-label">DU LỊCH SINH THÁI MIỆT VƯỜN</span>
+        <h1>KHÁM PHÁ CÙ LAO AN BÌNH</h1>
+        <p>
+            Trải nghiệm vẻ đẹp miền Tây sông nước, vườn cây trĩu quả
+            và cuộc sống bình dị của người dân Nam Bộ.
+        </p>
+        <div class="hero-buttons">
+            <a href="#dich-vu" class="btn-primary">Khám phá dịch vụ</a>
+            <a href="#gioi-thieu" class="btn-outline">Tìm hiểu thêm</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= BREADCRUMB ================= -->
+<div class="breadcrumb">
+    <a href="index.html">Trang chủ</a>
+    <span>/</span>
+    <a href="tim-kiem.html">Tìm kiếm</a>
+    <span>/</span>
+    <strong>Cù lao An Bình</strong>
+</div>
+
+<!-- ================= GIỚI THIỆU ================= -->
+<section class="intro-section section" id="gioi-thieu">
+    <div class="intro-image">
+        <img src="Images/kham-pha-cu-lao-an-binh.jpg" alt="Cảnh đẹp Cù lao An Bình">
+        <span class="image-tag">Điểm đến sinh thái nổi bật</span>
+    </div>
+
+    <div class="intro-content">
+        <span class="section-label">CHÀO MỪNG ĐẾN CÙ LAO AN BÌNH</span>
+        <h2>Miền quê xanh giữa dòng sông Tiền</h2>
+
+        <p>
+            Cù lao An Bình là điểm đến mang đậm nét đặc trưng của
+            vùng sông nước Vĩnh Long. Nơi đây hấp dẫn du khách bởi
+            những vườn cây ăn trái, hệ thống kênh rạch và không gian
+            miệt vườn yên bình.
+        </p>
+
+        <p>
+            Đến với Cù lao An Bình, du khách có thể trải nghiệm
+            đi thuyền trên sông, tham quan vườn trái cây, thưởng thức
+            món ăn dân dã và tìm hiểu đời sống sinh hoạt của người dân.
+        </p>
+
+        <p>
+            Đây là lựa chọn phù hợp cho chuyến đi nghỉ dưỡng,
+            tham quan gia đình hoặc khám phá văn hóa miền Tây.
+        </p>
+
+        <div class="intro-features">
+            <div><i class="fa-solid fa-leaf"></i> Không gian xanh</div>
+            <div><i class="fa-solid fa-ship"></i> Du lịch sông nước</div>
+            <div><i class="fa-solid fa-utensils"></i> Ẩm thực miệt vườn</div>
+        </div>
+
+        <a href="#dat-tour" class="btn-primary">Đặt trải nghiệm ngay</a>
+    </div>
+</section>
+
+<!-- ================= ĐIỂM NỔI BẬT ================= -->
+<section class="highlight-section">
+    <div class="section-heading">
+        <span class="section-label">VÌ SAO NÊN ĐẾN ĐÂY?</span>
+        <h2>Điểm nổi bật tại Cù lao An Bình</h2>
+        <p>Khám phá những trải nghiệm gần gũi với thiên nhiên và văn hóa miền Tây.</p>
+    </div>
+
+    <div class="highlight-grid">
+        <div class="highlight-card">
+            <i class="fa-solid fa-tree"></i>
+            <h3>Vườn cây ăn trái</h3>
+            <p>Tham quan những khu vườn xanh mát và tìm hiểu các loại trái cây theo mùa.</p>
+        </div>
+
+        <div class="highlight-card">
+            <i class="fa-solid fa-water"></i>
+            <h3>Cảnh quan sông nước</h3>
+            <p>Ngắm nhìn dòng sông, kênh rạch và khung cảnh đặc trưng của miền Tây.</p>
+        </div>
+
+        <div class="highlight-card">
+            <i class="fa-solid fa-house"></i>
+            <h3>Văn hóa miệt vườn</h3>
+            <p>Tìm hiểu nếp sống, sinh hoạt và sự thân thiện của người dân địa phương.</p>
+        </div>
+
+        <div class="highlight-card">
+            <i class="fa-solid fa-bowl-food"></i>
+            <h3>Ẩm thực dân dã</h3>
+            <p>Khám phá những món ăn mang hương vị đặc trưng của vùng đất Nam Bộ.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= TRẢI NGHIỆM ================= -->
+<section class="experience-section section">
+    <div class="section-heading">
+        <span class="section-label">HOẠT ĐỘNG DU LỊCH</span>
+        <h2>Trải nghiệm không thể bỏ lỡ</h2>
+        <p>Mỗi hoạt động là một cách riêng để cảm nhận vẻ đẹp Cù lao An Bình.</p>
+    </div>
+
+    <div class="experience-grid">
+        <article class="experience-card">
+            <img src="Images/trai-nghiem-cheo-thuyen-tren-song.jpg" alt="Trải nghiệm đi thuyền">
+            <div class="experience-info">
+                <span>TRẢI NGHIỆM SÔNG NƯỚC</span>
+                <h3>Đi thuyền khám phá kênh rạch</h3>
+                <p>Ngắm cảnh sông nước và khám phá những tuyến rạch nhỏ giữa vùng miệt vườn.</p>
+            </div>
+        </article>
+
+        <article class="experience-card">
+            <img src="Images/vuon_trai_cay.jpg" alt="Vườn trái cây">
+            <div class="experience-info">
+                <span>DU LỊCH MIỆT VƯỜN</span>
+                <h3>Tham quan vườn trái cây</h3>
+                <p>Tìm hiểu hoạt động làm vườn và thưởng thức trái cây theo mùa tại địa phương.</p>
+            </div>
+        </article>
+
+        <article class="experience-card">
+            <img src="Images/am-thuc-cu-lao-an-binh.webp" alt="Ẩm thực miền Tây">
+            <div class="experience-info">
+                <span>ẨM THỰC ĐỊA PHƯƠNG</span>
+                <h3>Thưởng thức món ngon miền Tây</h3>
+                <p>Khám phá hương vị dân dã qua những món ăn đặc trưng của vùng sông nước.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- ================= THƯ VIỆN ẢNH ================= -->
+<section class="gallery-section">
+    <div class="section-heading">
+        <span class="section-label">HÌNH ẢNH ĐIỂM ĐẾN</span>
+        <h2>Vẻ đẹp Cù lao An Bình</h2>
+        <p>Một góc nhìn về thiên nhiên và cuộc sống bình dị nơi đây.</p>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="gallery-item gallery-large">
+            <img src="Images/cu-lao-an-binh.jpg" alt="Toàn cảnh Cù lao An Bình">
+        </div>
+        <div class="gallery-item">
+            <img src="Images/du-lich-xanh-tren-cu-lao-an-binh.jpg" alt="Thuyền trên sông">
+        </div>
+        <div class="gallery-item">
+            <img src="Images/chom-chom-cu-lao-an-binh.jpg" alt="Vườn cây ăn trái">
+        </div>
+        <div class="gallery-item">
+            <img src="Images/lau-cu-lao.jpg" alt="Ẩm thực miền Tây">
+        </div>
+        <div class="gallery-item">
+            <img src="Images/khong-gian-miet-vuon-clab.jpg" alt="Không gian miệt vườn">
+        </div>
+    </div>
+</section>
+
+<!-- ================= DỊCH VỤ ================= -->
+<section class="service-section" id="dich-vu">
+    <div class="section-heading">
+        <span class="section-label">DỊCH VỤ DU LỊCH</span>
+        <h2>Khám phá dịch vụ tại Cù lao An Bình</h2>
+        <p>Lựa chọn trải nghiệm phù hợp cho hành trình của bạn.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <article class="service-card">
+            <div class="service-image">
+                <img src="Images/kham-pha-khong-gian-miet-vuon-clab.jpg" alt="Tour khám phá miệt vườn">
+                <span class="service-badge">TRẢI NGHIỆM</span>
+            </div>
+            <div class="service-body">
+                <h3>Tour khám phá miệt vườn</h3>
+                <p class="service-desc">Khám phá cảnh quan sông nước, vườn cây và đời sống địa phương.</p>
+                <div class="service-price">Giá dịch vụ: <strong>Liên hệ</strong></div>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Tham quan khu vực miệt vườn</li>
+                    <li><i class="fa-solid fa-check"></i> Tìm hiểu đời sống địa phương</li>
+                    <li><i class="fa-solid fa-check"></i> Trải nghiệm cảnh quan sông nước</li>
+                </ul>
+                <a href="#dat-tour" class="service-button">CHỌN DỊCH VỤ</a>
+            </div>
+        </article>
+
+        <article class="service-card featured">
+            <div class="service-image">
+                <img src="Images/tour-trai-nghiem-mien-tay-song-nuoc.jpg" alt="Trải nghiệm thuyền">
+                <span class="service-badge">ĐƯỢC QUAN TÂM</span>
+            </div>
+            <div class="service-body">
+                <h3>Trải nghiệm đi thuyền</h3>
+                <p class="service-desc">Ngắm cảnh sông nước và khám phá những tuyến kênh rạch địa phương.</p>
+                <div class="service-price">Giá dịch vụ: <strong>Liên hệ</strong></div>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Trải nghiệm đường thủy</li>
+                    <li><i class="fa-solid fa-check"></i> Ngắm cảnh miệt vườn</li>
+                    <li><i class="fa-solid fa-check"></i> Chụp ảnh lưu niệm</li>
+                </ul>
+                <a href="#dat-tour" class="service-button">CHỌN DỊCH VỤ</a>
+            </div>
+        </article>
+
+        <article class="service-card">
+            <div class="service-image">
+                <img src="Images/vuon-sau-rieng-tai-clab.png" alt="Tham quan vườn trái cây">
+                <span class="service-badge">THƯ GIÃN</span>
+            </div>
+            <div class="service-body">
+                <h3>Tham quan vườn trái cây</h3>
+                <p class="service-desc">Tìm hiểu hoạt động làm vườn và thưởng thức trái cây theo mùa.</p>
+                <div class="service-price">Giá dịch vụ: <strong>Liên hệ</strong></div>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Tham quan vườn cây</li>
+                    <li><i class="fa-solid fa-check"></i> Tìm hiểu cây ăn trái</li>
+                    <li><i class="fa-solid fa-check"></i> Trải nghiệm không gian xanh</li>
+                </ul>
+                <a href="#dat-tour" class="service-button">CHỌN DỊCH VỤ</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- ================= TOUR GỢI Ý ================= -->
+<section class="tour-section section">
+    <div class="section-heading">
+        <span class="section-label">GỢI Ý HÀNH TRÌNH</span>
+        <h2>Tour trải nghiệm Cù lao An Bình</h2>
+        <p>Tham khảo những hành trình gợi ý để lên kế hoạch khám phá.</p>
+    </div>
+
+    <div class="tour-grid">
+        <article class="tour-card">
+            <img src="Images/dap-xe-dap-clab.jpg" alt="Tour một ngày">
+            <div class="tour-content">
+                <span class="tour-type">DU LỊCH SINH THÁI</span>
+                <h3>Tour khám phá miệt vườn trong ngày</h3>
+                <p>Tham quan vườn cây, tìm hiểu đời sống địa phương và trải nghiệm không gian xanh.</p>
+                <div class="tour-meta">
+                    <span><i class="fa-regular fa-clock"></i> Trong ngày</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Cù lao An Bình</span>
+                </div>
+                <div class="tour-bottom">
+                    <strong>Liên hệ báo giá</strong>
+                    <a href="#dat-tour">Đặt tour</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="tour-card">
+            <img src="Images/kham-pha-cu-lao-an-binh-voi-khong-gian-miet-vuon.jpg" alt="Tour sông nước">
+            <div class="tour-content">
+                <span class="tour-type">KHÁM PHÁ SÔNG NƯỚC</span>
+                <h3>Tour trải nghiệm sông nước miệt vườn</h3>
+                <p>Khám phá cảnh quan sông rạch và tìm hiểu sinh hoạt của người dân vùng cù lao.</p>
+                <div class="tour-meta">
+                    <span><i class="fa-regular fa-clock"></i> Theo lịch đặt</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Cù lao An Bình</span>
+                </div>
+                <div class="tour-bottom">
+                    <strong>Liên hệ báo giá</strong>
+                    <a href="#dat-tour">Đặt tour</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="tour-card">
+            <img src="Images/thit-chuot-dong-clab.jpg" alt="Tour văn hóa ẩm thực">
+            <div class="tour-content">
+                <span class="tour-type">VĂN HÓA - ẨM THỰC</span>
+                <h3>Tour khám phá văn hóa và ẩm thực</h3>
+                <p>Tìm hiểu văn hóa địa phương và thưởng thức những món ăn dân dã miền Tây.</p>
+                <div class="tour-meta">
+                    <span><i class="fa-regular fa-clock"></i> Theo lịch đặt</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Cù lao An Bình</span>
+                </div>
+                <div class="tour-bottom">
+                    <strong>Liên hệ báo giá</strong>
+                    <a href="#dat-tour">Đặt tour</a>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- ================= TIỆN ÍCH ================= -->
+<section class="facility-section">
+    <div class="section-heading">
+        <span class="section-label">ĐỒNG HÀNH CÙNG BẠN</span>
+        <h2>Tiện ích và hỗ trợ</h2>
+        <p>Những thông tin hữu ích cho chuyến tham quan thuận tiện hơn.</p>
+    </div>
+
+    <div class="facility-grid">
+        <div class="facility-card">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <h3>Hỗ trợ tìm đường</h3>
+            <p>Tra cứu vị trí và hướng di chuyển đến Cù lao An Bình.</p>
+        </div>
+        <div class="facility-card">
+            <i class="fa-solid fa-calendar-check"></i>
+            <h3>Hỗ trợ đặt lịch</h3>
+            <p>Gửi yêu cầu để được tư vấn lịch trình và dịch vụ.</p>
+        </div>
+        <div class="facility-card">
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Thông tin ẩm thực</h3>
+            <p>Tham khảo trải nghiệm ẩm thực và đặc sản địa phương.</p>
+        </div>
+        <div class="facility-card">
+            <i class="fa-solid fa-headset"></i>
+            <h3>Hỗ trợ khách hàng</h3>
+            <p>Tiếp nhận câu hỏi và hỗ trợ thông tin chuyến đi.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= ĐÁNH GIÁ ================= -->
+<section class="review-section section">
+    <div class="section-heading">
+        <span class="section-label">CẢM NHẬN CỦA DU KHÁCH</span>
+        <h2>Trải nghiệm đáng nhớ tại miền Tây</h2>
+        <p>Không gian miệt vườn, sông nước và văn hóa địa phương tạo nên sức hút riêng.</p>
+    </div>
+
+    <div class="review-grid">
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Không gian xanh mát, cảnh sông nước rất yên bình. Đây là điểm đến phù hợp để thư giãn cùng gia đình.”</p>
+            <strong>Du khách tham quan</strong>
+            <span>Trải nghiệm miệt vườn</span>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Mình thích trải nghiệm khám phá những con rạch và tìm hiểu cuộc sống của người dân địa phương.”</p>
+            <strong>Du khách tham quan</strong>
+            <span>Trải nghiệm sông nước</span>
+        </div>
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Một chuyến đi nhẹ nhàng, gần gũi thiên nhiên và có cơ hội thưởng thức món ăn miền Tây.”</p>
+            <strong>Du khách tham quan</strong>
+            <span>Trải nghiệm ẩm thực</span>
+        </div>
+    </div>
+    <p class="review-note">Các nội dung trên là nhận xét minh họa cho giao diện website.</p>
+</section>
+
+<!-- ================= BÀI VIẾT ================= -->
+<section class="news-section" id="bai-viet">
+    <div class="section-heading">
+        <span class="section-label">GÓC KHÁM PHÁ</span>
+        <h2>Bài viết về Cù lao An Bình</h2>
+        <p>Tìm hiểu thêm về văn hóa, thiên nhiên và đời sống miền sông nước.</p>
+    </div>
+
+    <div class="news-grid">
+        <article class="news-card">
+            <img src="Images/khong-gian-miet-vuon-clab.jpg" alt="Văn hóa miệt vườn">
+            <div class="news-content">
+                <span class="news-date">VĂN HÓA ĐỊA PHƯƠNG</span>
+                <h3>Nét đẹp văn hóa miệt vườn Cù lao An Bình</h3>
+                <p>Khám phá nếp sống bình dị, sự thân thiện và những nét văn hóa đặc trưng của người dân vùng cù lao.</p>
+                <a href="bai-viet-cu-lao-an-binh.html?id=van-hoa">
+                      Đọc thêm <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="Images/chom-chom-clab.jpg" alt="Vườn trái cây">
+            <div class="news-content">
+                <span class="news-date">DU LỊCH SINH THÁI</span>
+                <h3>Khám phá vườn cây ăn trái miền Tây</h3>
+                <p>Những trải nghiệm thú vị khi tham quan vườn cây và tìm hiểu hoạt động làm vườn tại địa phương.</p>
+                <a href="bai-viet-cu-lao-an-binh.html?id=vuon-trai-cay">
+                      Đọc thêm <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="Images/cu-lao-an-binh8.jpg" alt="Ẩm thực địa phương">
+            <div class="news-content">
+                <span class="news-date">ẨM THỰC</span>
+                <h3>Hương vị dân dã của vùng đất Vĩnh Long</h3>
+                <p>Gợi ý khám phá những món ăn mang đậm hương vị miền Tây trong hành trình du lịch.</p>
+               <a href="bai-viet-cu-lao-an-binh.html?id=am-thuc">
+                     Đọc thêm <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- ================= THÔNG TIN VÀ ĐẶT TOUR ================= -->
+<section class="booking-section section" id="dat-tour">
+    <div class="booking-info">
+        <span class="section-label">LÊN KẾ HOẠCH NGAY</span>
+        <h2>Đặt trải nghiệm Cù lao An Bình</h2>
+        <p>
+            Gửi thông tin để được tư vấn về lịch trình, dịch vụ
+            tham quan và các trải nghiệm phù hợp.
+        </p>
+
+        <div class="contact-line">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Cù lao An Bình, khu vực Long Hồ, tỉnh Vĩnh Long</span>
+        </div>
+        <div class="contact-line">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>Giá và lịch phục vụ cần xác nhận với đơn vị cung cấp dịch vụ.</span>
+        </div>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+        <h3>Gửi yêu cầu tư vấn</h3>
+
+        <label for="fullname">Họ và tên</label>
+        <input type="text" id="fullname" placeholder="Nhập họ và tên" required>
+
+        <label for="phone">Số điện thoại</label>
+        <input type="tel" id="phone" placeholder="Nhập số điện thoại" required>
+
+        <label for="service">Dịch vụ quan tâm</label>
+        <select id="service" required>
+            <option value="">-- Chọn dịch vụ --</option>
+            <option>Tour khám phá miệt vườn</option>
+            <option>Trải nghiệm đi thuyền</option>
+            <option>Tham quan vườn trái cây</option>
+            <option>Tour văn hóa và ẩm thực</option>
+            <option>Tư vấn lịch trình khác</option>
+        </select>
+
+        <label for="visitDate">Ngày dự kiến tham quan</label>
+        <input type="date" id="visitDate" required>
+
+        <label for="quantity">Số lượng khách</label>
+        <input type="number" id="quantity" min="1" value="2" required>
+
+        <label for="note">Ghi chú</label>
+        <textarea id="note" rows="3" placeholder="Nội dung cần tư vấn thêm..."></textarea>
+
+        <button type="submit" class="submit-button">
+            GỬI YÊU CẦU TƯ VẤN
+            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+
+        <p class="form-note">Đây là biểu mẫu minh họa giao diện; yêu cầu chưa được gửi đến máy chủ.</p>
+    </form>
+</section>
+
+<!-- BẢN ĐỒ CÙ LAO AN BÌNH -->
+<section class="anbinh-map-section" id="ban-do">
+    <div class="anbinh-map-container">
+
+        <div class="anbinh-map-heading">
+            <span class="anbinh-map-label">
+                <i class="fa-solid fa-location-dot"></i>
+                KHÁM PHÁ VỊ TRÍ
+            </span>
+
+            <h2>Bản Đồ Cù Lao An Bình</h2>
+
+            <p>
+                Khám phá vị trí Cù Lao An Bình và lên kế hoạch
+                cho chuyến tham quan miền Tây sông nước.
+            </p>
+        </div>
+
+        <div class="anbinh-map-card">
+
+            <div class="anbinh-map-frame">
+                <iframe
+                    src="https://www.google.com/maps?q=C%C3%B9%20Lao%20An%20B%C3%ACnh%2C%20Long%20H%E1%BB%93%2C%20V%C4%A9nh%20Long%2C%20Vi%E1%BB%87t%20Nam&output=embed"
+                    width="100%"
+                    height="100%"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Bản đồ Cù Lao An Bình">
+                </iframe>
+            </div>
+
+            <div class="anbinh-map-info">
+                <div class="anbinh-map-address">
+                    <span class="anbinh-map-icon">
+                        <i class="fa-solid fa-map-pin"></i>
+                    </span>
+
+                    <div>
+                        <strong>Cù Lao An Bình</strong>
+                        <p>📍 Tỉnh Vĩnh Long, Việt Nam</p>
+                    </div>
+                </div>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Cu+Lao+An+Binh+Vinh+Long+Vietnam"
+                    target="_blank"
+                    rel="noopener"
+                    class="anbinh-map-button">
+                    <i class="fa-solid fa-diamond-turn-right"></i>
+                    Xem đường đi
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CHÍNH SÁCH VÀ ĐIỀU KHOẢN -->
+<section class="policy-section" id="chinh-sach">
+    <div class="policy-container">
+
+        <div class="policy-heading">
+            <span>THÔNG TIN MINH BẠCH</span>
+            <h2>Chính Sách & Điều Khoản</h2>
+            <p>Minh bạch, rõ ràng, bảo vệ quyền lợi khách hàng</p>
+        </div>
+
+        <div class="policy-grid">
+
+            <details class="policy-card">
+                <summary>
+                    <span class="policy-icon">🛡️</span>
+                    <strong>CHÍNH SÁCH BẢO MẬT</strong>
+                    <span class="policy-arrow">＋</span>
+                </summary>
+                <div class="policy-content">
+                    <h3>Chính sách bảo mật thông tin</h3>
+                    <p>
+                        Vĩnh Long Travel tôn trọng và bảo vệ quyền riêng tư
+                        của khách tham quan. Các thông tin cá nhân được cung
+                        cấp qua biểu mẫu trên website chỉ được sử dụng nhằm
+                        hỗ trợ tư vấn và phản hồi yêu cầu của khách hàng.
+                    </p>
+                    <p>
+                        Chúng tôi không tự ý chia sẻ hoặc công khai thông tin
+                        cá nhân cho bên thứ ba khi chưa có sự đồng ý của khách,
+                        trừ trường hợp pháp luật có quy định khác.
+                    </p>
+                </div>
+            </details>
+
+            <details class="policy-card">
+                <summary>
+                    <span class="policy-icon">💳</span>
+                    <strong>PHƯƠNG THỨC THANH TOÁN</strong>
+                    <span class="policy-arrow">＋</span>
+                </summary>
+                <div class="policy-content">
+                    <h3>Phương thức thanh toán dịch vụ</h3>
+                    <p>
+                        Khách tham quan cần xác nhận giá vé, chi phí ăn uống,
+                        lưu trú và các dịch vụ trải nghiệm với đơn vị cung cấp
+                        trước khi sử dụng.
+                    </p>
+                    <p>
+                        Việc thanh toán được thực hiện trực tiếp theo hướng dẫn
+                        của cơ sở du lịch hoặc đơn vị tổ chức tour.
+                        Vĩnh Long Travel là website giới thiệu thông tin,
+                        không trực tiếp thu tiền đặt dịch vụ.
+                    </p>
+                </div>
+            </details>
+
+            <details class="policy-card">
+                <summary>
+                    <span class="policy-icon">↩️</span>
+                    <strong>CHÍNH SÁCH HỦY – HOÀN TIỀN</strong>
+                    <span class="policy-arrow">＋</span>
+                </summary>
+                <div class="policy-content">
+                    <h3>Chính sách hủy và hoàn tiền</h3>
+                    <p>
+                        Khi có nhu cầu thay đổi hoặc hủy lịch tham quan,
+                        khách hàng cần liên hệ trực tiếp với đơn vị cung cấp
+                        dịch vụ để được hỗ trợ.
+                    </p>
+                    <p>
+                        Điều kiện hủy, mức phí phát sinh và việc hoàn tiền
+                        sẽ phụ thuộc vào quy định của đơn vị cung cấp dịch vụ
+                        tại thời điểm khách hàng đăng ký.
+                    </p>
+                </div>
+            </details>
+
+            <details class="policy-card">
+                <summary>
+                    <span class="policy-icon">📄</span>
+                    <strong>CHÍNH SÁCH – QUY ĐỊNH CHUNG</strong>
+                    <span class="policy-arrow">＋</span>
+                </summary>
+                <div class="policy-content">
+                    <h3>Quy định chung khi tham quan Cù Lao An Bình</h3>
+                    <p>
+                        Du khách cần tuân thủ hướng dẫn của đơn vị quản lý
+                        tại các điểm tham quan, giữ gìn vệ sinh môi trường,
+                        không xả rác xuống sông rạch và vườn cây.
+                    </p>
+                    <p>
+                        Khi tham quan nhà cổ, vườn trái cây và các công trình
+                        văn hóa, du khách cần tôn trọng không gian sinh hoạt
+                        của người dân địa phương, không tự ý làm hư hỏng
+                        tài sản hoặc hiện vật.
+                    </p>
+                    <p>
+                        Thông tin về giá vé, giờ hoạt động và dịch vụ có thể
+                        thay đổi. Du khách nên xác nhận trước khi khởi hành.
+                    </p>
+                </div>
+            </details>
+
+        </div>
+
+        <p class="policy-note">
+            Tất cả chính sách tuân thủ theo quy định của pháp luật Việt Nam.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= QUAY LẠI ================= -->
+<div class="back-section">
+    <a href="tim-kiem.html" class="back-button">
+        <i class="fa-solid fa-arrow-left"></i> Quay lại tìm kiếm
+    </a>
+    <a href="kham-pha.html" class="back-button light-button">
+        Khám phá thêm địa điểm <i class="fa-solid fa-arrow-right"></i>
+    </a>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <h2>🌿 VĨNH LONG TRAVEL</h2>
+    <p>Đồng hành cùng bạn khám phá vẻ đẹp thiên nhiên, văn hóa và con người Vĩnh Long.</p>
+
+    <div class="footer-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="tim-kiem.html">Tìm kiếm</a>
+        <a href="kham-pha.html">Khám phá</a>
+        <a href="blog-du-lich.html">Blog du lịch</a>
+        <a href="gioi-thieu.html">Giới thiệu</a>
+    </div>
+
+    <p class="copyright">© 2026 Vĩnh Long Travel. All rights reserved.</p>
+</footer>
+
+<script>
+    // Biểu mẫu minh họa: chưa kết nối máy chủ đặt tour
+    document.getElementById("bookingForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const fullname = document.getElementById("fullname").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const service = document.getElementById("service").value;
+
+        if (!fullname || !phone || !service) {
+            alert("Vui lòng điền đầy đủ thông tin bắt buộc.");
+            return;
+        }
+
+        alert("Cảm ơn bạn đã gửi yêu cầu! Đây là bản demo, biểu mẫu chưa được kết nối hệ thống đặt tour.");
+        this.reset();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,728 @@
+
+/* =========================================
+   VĨNH LONG TRAVEL - NHÀ CỔ CAI CƯỜNG
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background: #fff;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.site-header {
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1300px;
+    min-height: 76px;
+    margin: auto;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: #176b3a;
+    font-size: 21px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.main-nav a,
+.favorite-link {
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.favorite-link:hover {
+    color: #198754;
+}
+
+/* BANNER */
+
+.hero {
+    height: 570px;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.55)),
+        url("../Images/nha-co-cai-cuong.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    padding: 30px;
+    max-width: 900px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #f6d98b;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 13px 30px;
+    border-radius: 30px;
+    background: #198754;
+    color: white;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #115c35;
+    transform: translateY(-3px);
+}
+
+/* CẤU TRÚC CHUNG */
+
+.section-padding {
+    padding: 85px 25px;
+}
+
+.section-container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-tag {
+    display: inline-block;
+    color: #198754;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2,
+.intro-content h2,
+.visit-grid h2 {
+    color: #176b3a;
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* GIỚI THIỆU */
+
+.intro-section {
+    background: #fff;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.intro-image {
+    position: relative;
+}
+
+.intro-image img {
+    height: 440px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.image-note {
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+    right: 18px;
+    padding: 12px;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.65);
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+.intro-content h2 {
+    margin-bottom: 22px;
+}
+
+.intro-content p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 17px;
+    text-align: justify;
+}
+
+.intro-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.intro-facts div {
+    background: #f0f7f1;
+    padding: 18px 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.intro-facts strong {
+    display: block;
+    color: #176b3a;
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.intro-facts span {
+    color: #666;
+    font-size: 12px;
+}
+
+/* LỊCH SỬ */
+
+.history-section {
+    background: #f5f8f4;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.history-image img {
+    height: 420px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.history-content {
+    padding: 15px 0;
+}
+
+.history-content h3 {
+    color: #176b3a;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.history-content p {
+    color: #666;
+    margin-bottom: 17px;
+    text-align: justify;
+}
+
+/* KIẾN TRÚC */
+
+.architecture-section {
+    background: #fff;
+}
+
+.architecture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.architecture-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(0,0,0,0.09);
+    transition: 0.3s;
+}
+
+.architecture-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.13);
+}
+
+.architecture-card img {
+    height: 250px;
+}
+
+.architecture-info {
+    padding: 25px;
+}
+
+.architecture-info span {
+    color: #198754;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.architecture-info h3 {
+    color: #176b3a;
+    font-size: 21px;
+    margin: 8px 0 12px;
+}
+
+.architecture-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* TRẢI NGHIỆM */
+
+.experience-section {
+    background: #f5f8f4;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.experience-card {
+    background: #fff;
+    padding: 32px 22px;
+    border-radius: 13px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.experience-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.experience-card h3 {
+    color: #176b3a;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.experience-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* THƯ VIỆN ẢNH */
+
+.gallery-section {
+    background: #fff;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery-grid img {
+    height: 270px;
+    border-radius: 12px;
+    transition: 0.35s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.025);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+}
+
+/* BẢN ĐỒ */
+
+.location-map-section {
+    background: #f5f8f4;
+}
+
+.location-map-section .section-heading h2 {
+    color: #176b3a !important;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.map-frame {
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #e8eee8;
+    box-shadow: 0 7px 25px rgba(0,0,0,0.1);
+}
+
+.map-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.map-information {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.map-information p {
+    color: #555;
+}
+
+.map-information a {
+    color: #198754;
+    font-weight: 700;
+}
+
+.map-information a:hover {
+    color: #105b34;
+}
+
+/* LƯU Ý */
+
+.visit-section {
+    background: #fff;
+}
+
+.visit-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.visit-grid h2 {
+    margin-bottom: 18px;
+}
+
+.visit-grid p {
+    color: #777;
+}
+
+.visit-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.visit-tips div {
+    background: #f1f7f1;
+    padding: 16px 20px;
+    border-radius: 9px;
+    color: #555;
+    font-size: 14px;
+    border-left: 4px solid #198754;
+}
+
+/* BÀI VIẾT */
+
+.article-section {
+    background: #f5f8f4;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.article-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.article-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+}
+
+.article-card img {
+    height: 230px;
+}
+
+.article-content {
+    padding: 23px;
+}
+
+.article-content span {
+    color: #198754;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.article-content h3 {
+    color: #176b3a;
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 12px 0;
+}
+
+.article-content p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.article-content a {
+    color: #198754;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.article-content a:hover {
+    color: #105b34;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #123d2a;
+    color: #fff;
+    padding: 55px 25px 0;
+}
+
+.footer-container {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 35px;
+    padding-bottom: 40px;
+}
+
+.footer-logo {
+    color: #fff;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.footer-about p {
+    color: #d2e0d6;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.site-footer h3 {
+    color: #f3d995;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a,
+.footer-contact p {
+    color: #d2e0d6;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f3d995;
+    padding-left: 4px;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    text-align: center;
+    padding: 20px 10px;
+    color: #d2e0d6;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+    .header-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 55px 18px;
+    }
+
+    .hero {
+        height: 430px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .intro-grid,
+    .history-grid,
+    .visit-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .intro-image img,
+    .history-image img {
+        height: 300px;
+    }
+
+    .section-heading h2,
+    .intro-content h2,
+    .visit-grid h2 {
+        font-size: 27px;
+    }
+
+    .architecture-grid,
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .architecture-card img,
+    .article-card img {
+        height: 240px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid img {
+        height: 190px;
+    }
+
+    .map-frame {
+        height: 350px;
+    }
+
+    .map-information {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-nav {
+        gap: 12px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .intro-facts {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 230px;
+    }
+}

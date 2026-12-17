@@ -1,0 +1,824 @@
+
+/* =========================================
+   CÀI ĐẶT CHUNG
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #176b3a;
+    --dark-green: #10542d;
+    --light-green: #eaf5ed;
+    --text: #26352b;
+    --muted: #718078;
+    --border: #e2e9e3;
+    --white: #ffffff;
+    --danger: #c0392b;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Be Vietnam Pro", sans-serif;
+    color: var(--text);
+    background: #f7f9f7;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--white);
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.06);
+}
+
+.header-container {
+    max-width: 1200px;
+    min-height: 76px;
+    margin: auto;
+    padding: 0 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: var(--green);
+    font-size: 20px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar a {
+    color: #344239;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--green);
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: var(--green);
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* =========================================
+   BANNER
+========================================= */
+
+.account-banner {
+    min-height: 300px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 20px;
+    text-align: center;
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            rgba(10, 49, 27, 0.76),
+            rgba(10, 49, 27, 0.76)
+        ),
+        url("../Images/phong-canh-ao-ba-om.jpg")
+        center/cover no-repeat;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+}
+
+.banner-content span {
+    color: #d6e9d9;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.banner-content h1 {
+    margin: 12px 0;
+    font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.25;
+}
+
+.banner-content p {
+    color: #edf5ee;
+    font-size: 14px;
+}
+
+/* =========================================
+   KHU VỰC TÀI KHOẢN
+========================================= */
+
+.account-section {
+    padding: 75px 20px 90px;
+}
+
+.account-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================================
+   FORM ĐĂNG NHẬP / ĐĂNG KÝ
+========================================= */
+
+.auth-card {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    padding: 40px 48px;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(23, 75, 42, 0.08);
+}
+
+.auth-heading {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.auth-heading h2 {
+    margin: 8px 0;
+    color: var(--dark-green);
+    font-size: 25px;
+}
+
+.auth-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* TAB ĐĂNG NHẬP / ĐĂNG KÝ */
+
+.auth-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+
+    margin: 28px 0;
+    padding: 6px;
+
+    background: #f0f5f1;
+    border-radius: 11px;
+}
+
+.auth-tab {
+    min-height: 52px;
+    padding: 10px;
+
+    border: 0;
+    border-radius: 8px;
+
+    background: transparent;
+    color: #647268;
+
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.auth-tab.active {
+    color: var(--white);
+    background: var(--green);
+
+    box-shadow: 0 3px 10px rgba(23, 107, 58, 0.18);
+}
+
+.auth-tab:not(.active):hover {
+    color: var(--green);
+    background: #e5eee7;
+}
+
+/* =========================================
+   CÁC Ô NHẬP LIỆU
+========================================= */
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+
+    color: #35463a;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.input-wrap {
+    position: relative;
+    width: 100%;
+}
+
+/* ICON BÊN TRÁI */
+
+.input-wrap .input-icon {
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    z-index: 2;
+
+    transform: translateY(-50%);
+
+    color: #829187;
+    font-size: 15px;
+
+    pointer-events: none;
+}
+
+/* Ô INPUT */
+
+.input-wrap input {
+    display: block;
+    width: 100%;
+    min-height: 54px;
+
+    padding: 12px 48px 12px 48px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    outline: none;
+    background: var(--white);
+    color: var(--text);
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.input-wrap input::placeholder {
+    color: #87928b;
+    opacity: 1;
+}
+
+.input-wrap input:focus,
+.form-group > input:focus {
+    border-color: var(--green);
+
+    box-shadow:
+        0 0 0 3px rgba(23, 107, 58, 0.09);
+}
+
+/* NÚT HIỆN / ẨN MẬT KHẨU */
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    z-index: 3;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    transform: translateY(-50%);
+
+    border: 0;
+    background: transparent;
+
+    color: #7c8b80;
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    color: var(--green);
+}
+
+/* INPUT TRONG PHẦN HỒ SƠ */
+
+.form-group > input {
+    display: block;
+    width: 100%;
+    min-height: 50px;
+
+    padding: 11px 14px;
+
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    outline: none;
+    background: var(--white);
+    color: var(--text);
+
+    font-size: 14px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group > input:disabled {
+    background: #f1f4f1;
+    color: #758078;
+    cursor: not-allowed;
+}
+
+/* THÔNG BÁO */
+
+.form-message {
+    min-height: 22px;
+    margin: 7px 0 10px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-message.success {
+    color: #168447;
+}
+
+.form-message.error {
+    color: var(--danger);
+}
+
+/* =========================================
+   NÚT ĐĂNG NHẬP / ĐĂNG KÝ
+========================================= */
+
+.submit-btn {
+    width: 100%;
+    min-height: 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 12px 20px;
+
+    border: 0;
+    border-radius: 10px;
+
+    background: var(--green);
+    color: var(--white);
+
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.submit-btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+.switch-text {
+    margin-top: 22px;
+
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+}
+
+.switch-text button {
+    border: 0;
+    background: transparent;
+
+    color: var(--green);
+    font-weight: 800;
+
+    cursor: pointer;
+}
+
+.switch-text button:hover {
+    text-decoration: underline;
+}
+
+/* ẨN PHẦN KHÔNG SỬ DỤNG */
+
+.hidden {
+    display: none !important;
+}
+
+/* =========================================
+   KHU VỰC HỒ SƠ SAU ĐĂNG NHẬP
+========================================= */
+
+.profile-section {
+    width: 100%;
+}
+
+.profile-welcome {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    margin-bottom: 25px;
+    padding: 26px 30px;
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    background: var(--white);
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+.avatar {
+    width: 68px;
+    height: 68px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--green);
+    color: var(--white);
+
+    font-size: 26px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.profile-welcome h2 {
+    margin: 3px 0;
+    color: var(--dark-green);
+    font-size: 23px;
+}
+
+.profile-welcome p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* BỐ CỤC HỒ SƠ */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.profile-sidebar,
+.profile-content {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    background: var(--white);
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+/* MENU BÊN TRÁI */
+
+.profile-sidebar {
+    padding: 12px;
+}
+
+.profile-menu {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 3px 0;
+    padding: 15px 13px;
+
+    border: 0;
+    border-radius: 9px;
+
+    background: transparent;
+    color: #536157;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.profile-menu i {
+    width: 18px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.profile-menu:hover,
+.profile-menu.active {
+    background: var(--light-green);
+    color: var(--green);
+}
+
+.profile-menu.logout-menu {
+    margin-top: 12px;
+    padding-top: 18px;
+
+    border-top: 1px solid var(--border);
+    border-radius: 0;
+
+    color: var(--danger);
+}
+
+/* NỘI DUNG BÊN PHẢI */
+
+.profile-content {
+    min-height: 400px;
+    padding: 30px;
+}
+
+.profile-panel {
+    width: 100%;
+}
+
+.panel-heading {
+    margin-bottom: 25px;
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.panel-heading h3 {
+    color: var(--dark-green);
+    font-size: 21px;
+}
+
+.panel-heading p {
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.profile-panel .form-group {
+    max-width: 570px;
+}
+
+.profile-save-btn {
+    max-width: 210px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    padding: 50px 20px 0;
+
+    background: #103f29;
+    color: var(--white);
+}
+
+.footer-container {
+    max-width: 1100px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 45px;
+
+    margin: auto;
+    padding-bottom: 35px;
+}
+
+.footer h3 {
+    margin-bottom: 13px;
+    font-size: 19px;
+}
+
+.footer h4 {
+    margin-bottom: 13px;
+    font-size: 15px;
+}
+
+.footer p,
+.footer a {
+    display: block;
+    margin-bottom: 8px;
+
+    color: #d2e2d7;
+    font-size: 12px;
+}
+
+.footer a:hover {
+    color: var(--white);
+}
+
+.footer-bottom {
+    padding: 17px 10px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    color: #d2e2d7;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+    }
+
+    .profile-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+    }
+}
+
+/* =========================================
+   RESPONSIVE - ĐIỆN THOẠI
+========================================= */
+
+@media (max-width: 760px) {
+
+    .header-container {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+
+        display: none;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0;
+
+        padding: 14px 22px;
+
+        background: var(--white);
+
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .navbar a {
+        width: 100%;
+        padding: 8px 0;
+        font-size: 13px;
+    }
+
+    .account-section {
+        padding: 45px 15px 60px;
+    }
+
+    .auth-card {
+        padding: 30px 24px;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-sidebar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .profile-menu.logout-menu {
+        margin-top: 3px;
+        padding-top: 15px;
+        border-top: 0;
+    }
+
+    .profile-content {
+        padding: 24px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - MÀN HÌNH NHỎ
+========================================= */
+
+@media (max-width: 450px) {
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .banner-content h1 {
+        font-size: 29px;
+    }
+
+    .auth-card {
+        padding: 26px 18px;
+    }
+
+    .auth-heading h2 {
+        font-size: 21px;
+    }
+
+    .profile-welcome {
+        align-items: flex-start;
+        gap: 13px;
+        padding: 20px;
+    }
+
+    .avatar {
+        width: 52px;
+        height: 52px;
+        font-size: 21px;
+    }
+
+    .profile-welcome h2 {
+        font-size: 18px;
+    }
+
+    .profile-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-content {
+        padding: 20px 16px;
+    }
+
+    .profile-save-btn {
+        max-width: 100%;
+    }
+}

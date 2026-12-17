@@ -1,0 +1,975 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #343a35;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1160px;
+    margin: auto;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+:root {
+    --green: #294b3b;
+    --dark-green: #1c352a;
+    --brick: #b65b3c;
+    --gold: #d6a66b;
+    --cream: #f7f4ed;
+}
+
+/* BANNER */
+
+.hero {
+    min-height: 680px;
+    height: 90vh;
+    position: relative;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(17, 32, 25, 0.82),
+            rgba(17, 32, 25, 0.35)
+        ),
+        url("../Images/lo-gach.jpg")
+        center 55% / cover no-repeat;
+}
+
+/* MENU */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+}
+
+.logo {
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.logo i {
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    padding-top: 145px;
+}
+
+.hero-label {
+    color: #e7b58b;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero-content h1 span {
+    color: #d99a70;
+}
+
+.hero-content p {
+    max-width: 570px;
+    color: rgba(255,255,255,0.85);
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+    display: inline-block;
+    padding: 13px 22px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--brick);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #91452e;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    color: white;
+    border: 1px solid white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--green);
+}
+
+/* SECTION CHUNG */
+
+.section {
+    padding: 95px 0;
+}
+
+.section-soft {
+    background: var(--cream);
+}
+
+.section-label {
+    color: var(--brick);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+h2 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    line-height: 1.25;
+    margin: 15px 0 22px;
+}
+
+h2 span {
+    color: var(--brick);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* GIỚI THIỆU */
+
+.intro-grid,
+.history-grid,
+.tips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.intro-image {
+    position: relative;
+    padding: 0 20px 20px 0;
+}
+
+.intro-image::before {
+    content: "";
+    position: absolute;
+    background: #e6d4c2;
+    width: 75%;
+    height: 75%;
+    right: 0;
+    bottom: 0;
+}
+
+.intro-image img {
+    position: relative;
+    height: 450px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 45px;
+    left: 20px;
+    background: white;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-caption strong {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+}
+
+.image-caption span {
+    color: #777;
+    font-size: 11px;
+}
+
+.intro-content p,
+.history-content p {
+    color: #6e756f;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--brick);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* LỊCH SỬ */
+
+.history {
+    background: var(--cream);
+}
+
+.history-image img {
+    height: 430px;
+}
+
+/* KHÁM PHÁ */
+
+.discover-grid,
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.discover-card,
+.experience-card {
+    background: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.discover-card:hover,
+.experience-card:hover {
+    transform: translateY(-8px);
+}
+
+.discover-card img,
+.experience-card img {
+    height: 240px;
+}
+
+.card-content,
+.experience-content {
+    padding: 24px;
+}
+
+.card-content span,
+.experience-content span {
+    color: var(--brick);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.card-content h3,
+.experience-content h3 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.card-content p,
+.experience-content p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* TRẢI NGHIỆM */
+
+.experience {
+    background: #f8f5ef;
+}
+
+/* THƯ VIỆN */
+
+.gallery {
+    background: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-template-rows: 220px 220px;
+    gap: 15px;
+}
+
+.gallery-grid img {
+    height: 100%;
+    transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    filter: brightness(0.8);
+}
+
+.gallery-grid img:first-child {
+    grid-row: span 2;
+}
+
+.gallery-grid img:last-child {
+    grid-column: span 2;
+}
+
+/* KINH NGHIỆM */
+
+.tips {
+    background: var(--cream);
+}
+
+.tip-item {
+    display: flex;
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.tip-item i {
+    color: var(--brick);
+    font-size: 20px;
+    margin-top: 5px;
+    width: 25px;
+}
+
+.tip-item h3 {
+    color: var(--green);
+    font-size: 15px;
+}
+
+.tip-item p {
+    color: #777;
+    font-size: 13px;
+}
+
+.tips-image img {
+    height: 480px;
+}
+
+/* LIÊN HỆ */
+
+.contact {
+    text-align: center;
+    padding: 90px 0;
+    color: white;
+
+    background:
+        linear-gradient(rgba(20,45,32,0.85), rgba(20,45,32,0.85)),
+        url("../Images/images/lo-gach-mang-thit-banner.jpg")
+        center / cover no-repeat;
+}
+
+.contact .section-label {
+    color: #e7b58b;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact h2 span {
+    color: #d99a70;
+}
+
+.contact p {
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #17291f;
+    color: white;
+    text-align: center;
+    padding: 35px 0;
+}
+
+.footer p {
+    color: #bbb;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.footer span {
+    color: #aaa;
+    font-size: 11px;
+}
+
+/* NÚT LÊN ĐẦU */
+
+#backToTop {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    background: var(--brick);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: none;
+    z-index: 10;
+}
+
+#backToTop.show {
+    display: block;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .experience-grid,
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .hero {
+        height: auto;
+        min-height: 650px;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        right: 0;
+        background: var(--green);
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero-content {
+        padding-top: 110px;
+        padding-bottom: 80px;
+    }
+
+    .intro-grid,
+    .history-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .discover-grid,
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 180px 180px 180px;
+    }
+
+    .gallery-grid img:first-child {
+        grid-row: span 2;
+    }
+
+    .gallery-grid img:last-child {
+        grid-column: span 1;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+}
+/* QUY TRÌNH LÀM GẠCH */
+.process-section,
+.checkin-section,
+.map-section,
+.review-section {
+    padding: 80px 0;
+}
+
+.process-section {
+    background: #fffaf3;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.process-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+.process-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.process-card h3,
+.process-card p {
+    margin: 12px 18px;
+}
+
+.process-card h3 {
+    color: #8b4328;
+}
+
+.process-card p {
+    line-height: 1.7;
+    color: #666;
+}
+
+.process-number {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #a84d2c;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* VĂN HÓA VÀ ĐỜI SỐNG LÀNG NGHỀ */
+.checkin-section {
+    background: #fff;
+}
+
+.checkin-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.checkin-card {
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.checkin-card:hover {
+    transform: translateY(-8px);
+}
+
+.checkin-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.checkin-info {
+    padding: 18px;
+}
+
+.checkin-info h3 {
+    color: #8b4328;
+    margin-bottom: 8px;
+}
+
+.checkin-info p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* BẢN ĐỒ */
+.map-section {
+    background: #fffaf3;
+}
+
+.map-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.map-info h3 {
+    color: #8b4328;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.map-info p {
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.map-button {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #a84d2c;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.map-button:hover {
+    background: #71351f;
+}
+
+.map-frame {
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* ĐÁNH GIÁ */
+.review-section {
+    background: white;
+}
+
+.review-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.review-form,
+.review-list {
+    padding: 25px;
+    border-radius: 15px;
+    background: #fffaf3;
+}
+
+.review-form h3,
+.review-list h3 {
+    color: #8b4328;
+    margin-bottom: 20px;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.review-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.review-form button {
+    border: none;
+    padding: 13px 25px;
+    background: #a84d2c;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.review-form button:hover {
+    background: #71351f;
+}
+
+.review-item {
+    padding: 17px;
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.review-item h4 {
+    color: #8b4328;
+    margin-bottom: 5px;
+}
+
+.review-stars {
+    color: #e5a000;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.review-item p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .map-content,
+    .review-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .process-grid,
+    .checkin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-section,
+    .checkin-section,
+    .map-section,
+    .review-section {
+        padding: 50px 0;
+    }
+}
+/* ĐẶT TOUR THAM QUAN */
+.booking-section {
+    padding: 85px 0;
+    background: #fffaf3;
+}
+
+.booking-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: stretch;
+    margin-top: 35px;
+}
+
+.booking-info,
+.booking-form {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.booking-info img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.booking-info-text {
+    padding: 25px;
+}
+
+.booking-info-text h3,
+.booking-form h3 {
+    color: #8b4328;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.booking-info-text p,
+.booking-info-text li {
+    color: #666;
+    line-height: 1.8;
+}
+
+.booking-info-text ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.booking-form {
+    padding: 28px;
+}
+
+.booking-form label {
+    display: block;
+    color: #444;
+    font-weight: 600;
+    margin: 13px 0 7px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    border-color: #a84d2c;
+}
+
+.booking-people {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.booking-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.booking-total {
+    margin-top: 20px;
+    padding: 18px;
+    background: #fff3e8;
+    border-radius: 10px;
+}
+
+.booking-total span,
+.booking-total strong,
+.booking-total small {
+    display: block;
+}
+
+.booking-total strong {
+    color: #a84d2c;
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+.booking-total small {
+    color: #777;
+}
+
+.booking-submit {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #a84d2c;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-submit:hover {
+    background: #71351f;
+}
+
+.booking-message {
+    margin-top: 15px;
+    color: #287a3c;
+    line-height: 1.6;
+}
+
+@media (max-width: 850px) {
+    .booking-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .booking-section {
+        padding: 55px 0;
+    }
+
+    .booking-form {
+        padding: 20px;
+    }
+
+    .booking-people {
+        grid-template-columns: 1fr 1fr;
+    }
+}
