@@ -51,50 +51,55 @@ Website giới thiệu các địa điểm như Chùa Âng, Cù Lao An Bình, Nh
 
 ### 3.1. Cấu trúc thư mục dự án
 
+```text
 Vinh-Long-Travel/
 │
-├── css/                                  # Các tệp CSS
-├── Images/                               # Hình ảnh website
+├── css/                              # Các tệp CSS
 │
-├── js/                                   # Các tệp JavaScript
+├── Images/                           # Hình ảnh website
+│
+├── js/                               # Các tệp JavaScript
 │   ├── ao-ba-om.js
 │   ├── dang-nhap.js
 │   ├── dat-tour.js
 │   └── lo-gach-mang-thit.js
 │
-├── index.html                            # Trang chủ
-├── tim-kiem.html                         # Trang tìm kiếm
-├── kham-pha.html                         # Trang khám phá
-├── ban-do.html                           # Trang bản đồ
-├── blog-du-lich.html                     # Trang blog
-├── gioi-thieu.html                       # Trang giới thiệu
-├── dang-nhap.html                        # Trang đăng nhập
+├── index.html                        # Trang chủ
+├── tim-kiem.html                     # Trang tìm kiếm
+├── kham-pha.html                     # Trang khám phá
+├── ban-do.html                       # Trang bản đồ
+├── blog-du-lich.html                 # Trang blog du lịch
+├── gioi-thieu.html                   # Trang giới thiệu
+├── dang-nhap.html                    # Trang đăng nhập
 │
-├── ao-ba-om.html                         # Trang Ao Bà Om
-├── bien-ba-dong.html                     # Trang Biển Ba Động
-├── chua-ang.html                         # Trang Chùa Âng
-├── con-phung.html                        # Trang Cồn Phụng
-├── cu-lao-an-binh.html                   # Trang Cù Lao An Bình
-├── lo-gach-mang-thit.html                # Trang Lò gạch Mang Thít
-├── nha-co-cai-cuong.html                 # Trang Nhà cổ Cai Cường
-├── van-thanh-mieu.html                   # Trang Văn Thánh Miếu
-├── khu-luu-niem-Nguyen-Dinh-Chieu.html   # Trang Khu lưu niệm Nguyễn Đình Chiểu
+├── ao-ba-om.html                     # Trang Ao Bà Om
+├── bien-ba-dong.html                 # Trang Biển Ba Động
+├── chua-ang.html                     # Trang Chùa Âng
+├── con-phung.html                    # Trang Cồn Phụng
+├── cu-lao-an-binh.html               # Trang Cù Lao An Bình
+├── lo-gach-mang-thit.html            # Trang Lò gạch Mang Thít
+├── nha-co-cai-cuong.html             # Trang Nhà cổ Cai Cường
+├── van-thanh-mieu.html               # Trang Văn Thánh Miếu
+├── khu-luu-niem-Nguyen-Dinh-Chieu.html # Trang Khu lưu niệm Nguyễn Đình Chiểu
 │
-├── bai-viet.html                         # Trang bài viết
+├── bai-viet.html                     # Trang bài viết
 ├── bai-viet-cu-lao-an-binh.html
 ├── bai-viet-nha-co-cai-cuong.html
 ├── huong-vi-mien-tay.html
 ├── kinh-nghiem-du-lich.html
 ├── kham-pha-net-dep-van-hoa-mtay.html
 │
-└── README.md                           
+└── README.md                         # Tài liệu giới thiệu dự án
+```
 
 ## 4. TIẾN ĐỘ THỰC HIỆN 📅
-Tuần	Thời gian	Nội dung	Trạng thái
-1	12/10/2026 – 18/10/2026	Khảo sát các địa điểm du lịch tại Vĩnh Long sau sáp nhập; thu thập thông tin, hình ảnh và xác định yêu cầu, chức năng chính của website.	✅ Hoàn thành
-2	02/11/2026 – 08/11/2026	Xây dựng cấu trúc website; thiết kế giao diện các trang chính, chuẩn bị nội dung và dữ liệu địa điểm du lịch.	✅ Hoàn thành
-3	23/11/2026 – 29/11/2026	Phát triển các trang nội dung, xây dựng chức năng tìm kiếm, lọc địa điểm và hoàn thiện giao diện website.	✅ Hoàn thành
-4	14/12/2026 – 20/12/2026	Hoàn thiện các chức năng còn lại, kiểm thử, chỉnh sửa giao diện và hoàn thiện báo cáo đồ án.	🔄 Đang hoàn thiện
+
+| Tuần | Thời gian | Nội dung thực hiện | Trạng thái |
+|:---:|:---:|---|:---:|
+| 1 | 12/10/2026 – 18/10/2026 | Khảo sát địa điểm du lịch, thu thập thông tin và hình ảnh, xác định yêu cầu website. | ✅ Hoàn thành |
+| 2 | 02/11/2026 – 08/11/2026 | Xây dựng cấu trúc website, thiết kế giao diện và chuẩn bị dữ liệu địa điểm. | ✅ Hoàn thành |
+| 3 | 23/11/2026 – 29/11/2026 | Phát triển các trang nội dung, chức năng tìm kiếm và lọc địa điểm. | ✅ Hoàn thành |
+| 4 | 14/12/2026 – 20/12/2026 | Hoàn thiện chức năng, kiểm thử website, chỉnh sửa giao diện và báo cáo. | 🔄 Đang hoàn thiện |
 Kết quả tuần 1
 - Khảo sát và tìm hiểu các địa điểm du lịch thuộc địa bàn tỉnh Vĩnh Long sau sáp nhập, bao gồm Vĩnh Long, Bến Tre và Trà Vinh trước đây.
 - Thu thập thông tin, hình ảnh và nội dung giới thiệu các địa điểm du lịch để làm dữ liệu cho website.
