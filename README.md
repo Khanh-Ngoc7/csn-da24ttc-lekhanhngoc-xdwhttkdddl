@@ -100,19 +100,25 @@ Vinh-Long-Travel/
 | 2 | 02/11/2026 – 08/11/2026 | Xây dựng cấu trúc website, thiết kế giao diện và chuẩn bị dữ liệu địa điểm. | ✅ Hoàn thành |
 | 3 | 23/11/2026 – 29/11/2026 | Phát triển các trang nội dung, chức năng tìm kiếm và lọc địa điểm. | ✅ Hoàn thành |
 | 4 | 14/12/2026 – 20/12/2026 | Hoàn thiện chức năng, kiểm thử website, chỉnh sửa giao diện và báo cáo. | 🔄 Đang hoàn thiện |
-Kết quả tuần 1
+
+### Kết quả tuần 1
+
 - Khảo sát và tìm hiểu các địa điểm du lịch thuộc địa bàn tỉnh Vĩnh Long sau sáp nhập, bao gồm Vĩnh Long, Bến Tre và Trà Vinh trước đây.
 - Thu thập thông tin, hình ảnh và nội dung giới thiệu các địa điểm du lịch để làm dữ liệu cho website.
 - Phân loại địa điểm theo các nhóm như sinh thái – miệt vườn, văn hóa – lịch sử, làng nghề, tâm linh và du lịch cộng đồng.
 - Xác định các chức năng chính của website gồm trang chủ, tìm kiếm địa điểm, khám phá, xem thông tin chi tiết và bản đồ.
 - Xác định công nghệ dự kiến sử dụng gồm HTML, CSS và JavaScript.
-Kết quả tuần 2
+
+### Kết quả tuần 2
+
 - Xây dựng cấu trúc website với các trang chính: Trang chủ, Tìm kiếm, Khám phá, Bản đồ, Blog du lịch và Giới thiệu.
 - Tạo các trang HTML và bố trí nội dung cơ bản cho từng trang.
 - Thiết kế giao diện website theo chủ đề du lịch miền Tây, lựa chọn màu sắc, hình ảnh và bố cục phù hợp.
 - Chuẩn bị dữ liệu và nội dung giới thiệu cho các địa điểm như Chùa Âng, Cù Lao An Bình, Nhà cổ Cai Cường, Biển Ba Động và Văn Thánh Miếu.
 - Xây dựng các trang chi tiết địa điểm để trình bày hình ảnh, địa chỉ và thông tin giới thiệu.
-Kết quả tuần 3
+
+### Kết quả tuần 3
+
 - Hoàn thiện và bổ sung nội dung cho các trang giới thiệu địa điểm du lịch.
 - Xây dựng chức năng tìm kiếm địa điểm theo từ khóa bằng JavaScript.
 - Xây dựng chức năng lọc địa điểm theo loại hình du lịch và khu vực.
