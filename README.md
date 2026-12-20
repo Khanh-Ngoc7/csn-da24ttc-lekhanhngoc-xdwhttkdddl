@@ -157,12 +157,6 @@ Mở file `index.html`, nhấn chuột phải và chọn Open with Live Server n
 
 Truy cập các chức năng thông qua thanh điều hướng trên trang chủ.
 
-### 5.3. Lưu ý
-
-- Không tự ý di chuyển các thư mục tài nguyên.
-- Kiểm tra đường dẫn hình ảnh, CSS và JavaScript khi chỉnh sửa.
-- Kiểm tra lại website trên trình duyệt sau khi cập nhật mã nguồn.
-
 ## 6. PHẠM VI VÀ HƯỚNG PHÁT TRIỂN
 
 ### 6.1. Phạm vi dự án
