@@ -222,6 +222,3 @@ Thông qua quá trình thực hiện, sinh viên có cơ hội vận dụng ki�
 
 ---
 
-**Sinh viên thực hiện: Lê Khánh Ngọc**  
-**Lớp: DA24TTC**  
-**Đề tài: Vĩnh Long Travel**
