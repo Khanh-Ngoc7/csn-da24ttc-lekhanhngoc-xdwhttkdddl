@@ -19,6 +19,7 @@
 - **Mã số sinh viên:** 110124130.
 - **Lớp:** DA24TTC.
 - **Giảng viên hướng dẫn:** Ths. Võ Thành C
+- **Ngành:** Công nghệ thông tin.
 
 ## 2. GIỚI THIỆU ĐỀ TÀI
 
@@ -221,4 +222,3 @@ Trong thời gian tới, website có thể được phát triển thêm các ch�
 Thông qua quá trình thực hiện, sinh viên có cơ hội vận dụng kiến thức HTML, CSS, JavaScript và các công nghệ liên quan vào việc xây dựng một website thực tế. Đây cũng là nền tảng để tiếp tục cải tiến và phát triển website trong tương lai.
 
 ---
-
